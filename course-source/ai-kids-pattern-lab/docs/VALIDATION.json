@@ -1,0 +1,16 @@
+{
+  "revision": "NYTC purple mechanical robot + interactive space redesign",
+  "model_tests": "5 passed",
+  "browser_flow": "Training2/4, improvement4/4, three quiz questions, evidence and badge passed after redesign, before final robot material update",
+  "robot_interactions": "Drag visually changes orientation; wave and shape selection update text. Input code unchanged in final mesh revision. Final mesh renders successfully in browser.",
+  "audio": "Five Kokoro af_heart clips, speed1.06; valid18\u201321s media; chapter4 played without browser error. Synthetic voice preset matched to existing NYTC configuration; not a human voice recording.",
+  "visual_review": "Independent 3D finish reviewer: ship at supplied desktop/mobile screenshot and code scope. Face unobstructed, NYTC family colors, no material visible blocker.",
+  "limits": [
+    "No full listening review of every clip",
+    "No classroom hardware performance benchmark",
+    "No screen-reader test",
+    "Only selected NYS standards, no NYSED endorsement",
+    "Remaining eight weeks are curriculum outline"
+  ],
+  "publication": "Update in progress; GitHub PR remains draft, not merged."
+}
