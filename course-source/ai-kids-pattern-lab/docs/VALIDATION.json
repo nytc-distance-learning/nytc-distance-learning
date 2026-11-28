@@ -12,5 +12,6 @@
     "Only selected NYS standards, no NYSED endorsement",
     "Remaining eight weeks are curriculum outline"
   ],
-  "publication": "Update in progress; GitHub PR remains draft, not merged."
+  "publication": "Update in progress; GitHub PR remains draft, not merged.",
+  "background_interaction": "Browser verified: pointer movement changes background transform; pause resets translation to zero; planet/star discoveries update visible status. At390px no horizontal overflow or controls/story overlap."
 }

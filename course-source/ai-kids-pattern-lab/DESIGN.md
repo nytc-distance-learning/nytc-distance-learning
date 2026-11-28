@@ -25,3 +25,6 @@ Teacher-led grades 4–5, 40-minute demo within NYS grades 4–6 CSDF band; prop
 
 ## Provenance and review boundary
 Retain font OFL/software notices, NYTC branding and source credits, including Damir Sokolovsky’s Unslop guidance (CC BY 4.0). The independent reviewer’s “ship” disposition was limited to screenshot/CSS review of the prior character/theme and mobile separation at 390px; it is not approval of the subsequent robot/theme or exhaustive device, accessibility, curriculum or deployment validation. The hand-authored .impeccable/design.json records actual CSS tokens; the CLI context runner was permission-denied, so no native generated-schema claim is made.
+
+## Interactive background
+The existing still scenery now responds through pointer and scroll parallax, an independently moving star layer, and click-triggered shooting-star trails. Planet and star discovery buttons support keyboard/touch and update the live feedback. Pause/reduced-motion freezes decorative background movement; discovery text still works. Rendering stops offscreen or while hidden. The scenery remains a raster backdrop rather than a fully modeled planet.

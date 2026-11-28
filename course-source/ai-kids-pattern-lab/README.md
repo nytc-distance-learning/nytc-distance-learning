@@ -27,3 +27,6 @@ The opening screen now includes a real Three.js NYTC robot. Drag to rotate; move
 Narration uses Kokoro af_heart at speed 1.06, matching the preset in existing NYTC course videos. Scripts were rewritten into short conversational teaching prompts. It remains synthetic narration. See dist/audio/voice.json and transcripts.json. A fresh local kokoro-onnx runtime generated the clips because the older NYTC Python environment stalled during import.
 
 Optional narration regeneration: install kokoro-onnx and soundfile in Python 3.12, download the official model and voices files from the kokoro-onnx model-files-v1.1 release, then run tools/generate-narration.py with the model, voice file, transcript JSON and output folder. Convert the resulting WAV files to AAC/M4A for delivery. No model weights are included in this repository.
+
+## Interactive background
+The existing still scenery now responds through pointer and scroll parallax, an independently moving star layer, and click-triggered shooting-star trails. Planet and star discovery buttons support keyboard/touch and update the live feedback. Pause/reduced-motion freezes decorative background movement; discovery text still works. Rendering stops offscreen or while hidden. The scenery remains a raster backdrop rather than a fully modeled planet.
