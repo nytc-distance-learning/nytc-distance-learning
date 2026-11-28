@@ -1,0 +1,2 @@
+# NYTC Pattern Lab design
+User selected playful science lab. Original procedural white-and-purple robot, lavender stage, blue/orange shapes, yellow mission accents. Use the actual NYTC logo from the Distance Learning repository. Desktop: side-by-side scene and task panel; small screens: scene above tasks. Semantic controls, visible focus, shape labels independent of color, optional narration with text, reduced motion, low graphics and fallback. Game goal: cooperate to train/test/improve and explain evidence. No speed ranking, no punitive lives.
