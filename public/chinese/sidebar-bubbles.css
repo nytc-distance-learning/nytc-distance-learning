@@ -1,0 +1,22 @@
+/* Grayson-inspired rounded bubble navigation. Scoped to classroom sidebar. */
+.shell>.learning-sidebar{background:linear-gradient(165deg,#fffaf1,#fff4df 65%,#fff9f4);border-right:1px solid #ead7bd}
+.learning-sidebar .sidebar-section{color:#805b42;font-size:11px;letter-spacing:.5px}
+.learning-sidebar .sidebar-class strong{color:#713044}.learning-sidebar .sidebar-class small{color:#805e4e}
+.learning-sidebar .navbtn,.learning-sidebar .sidebar-cooperation .navbtn{position:relative;isolation:isolate;min-height:46px;margin-block:7px;padding:10px 12px;border:1px solid #eed8b8!important;border-radius:21px!important;background:linear-gradient(155deg,#fffefa 12%,#fff0cc 100%)!important;color:#75452f!important;box-shadow:inset 0 2px 1px #ffffff,0 4px 0 #e6cba4,0 7px 12px #8e5a2010;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;overflow:visible}
+.learning-sidebar .navbtn:nth-child(3n+2){background:linear-gradient(155deg,#fffdf9,#ffe2bb)!important}.learning-sidebar .navbtn:nth-child(3n){background:linear-gradient(155deg,#fffdfb,#f9e4df)!important}
+.learning-sidebar .navbtn.active,.learning-sidebar .sidebar-cooperation .navbtn.active{background:linear-gradient(135deg,#914357,#713044)!important;color:#fff!important;border-color:#713044!important;box-shadow:inset 0 2px 0 #c9879660,0 4px 0 #512334,0 7px 14px #71304425}
+.learning-sidebar .navbtn>.kid-icon{width:26px!important;height:26px!important;padding:3px;border-radius:50%;background:#fff8e6;box-shadow:inset 0 1px 0 #fff,0 2px 3px #8e5a2020;stroke:#75523d;flex-shrink:0}
+.learning-sidebar .navbtn.active>.kid-icon{background:#ffe3a4;stroke:#713044}
+.learning-sidebar .navbtn:focus-visible{outline:3px solid #ad5a16;outline-offset:4px}
+@media(hover:hover){.learning-sidebar .navbtn:hover{transform:translateY(-2px);box-shadow:inset 0 2px 1px #fff,0 6px 0 #e6cba4,0 10px 15px #8e5a2020}.learning-sidebar .navbtn.active:hover{box-shadow:inset 0 2px 0 #c9879660,0 6px 0 #512334,0 10px 15px #71304425}}
+.learning-sidebar .navbtn:active{transform:translateY(3px);box-shadow:inset 0 1px 0 #ffffff60,0 1px 0 #b79670}
+body[data-companion-motion=true] .learning-sidebar .navbtn>.kid-icon{animation:grayson-bubble-bob 4s ease-in-out infinite}
+.learning-sidebar .navbtn:nth-child(2n)>.kid-icon{animation-delay:-1.4s!important}.learning-sidebar .navbtn:nth-child(3n)>.kid-icon{animation-delay:-2.7s!important}
+@keyframes grayson-bubble-bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-2px) rotate(3deg)}}
+html[data-motion=off] .learning-sidebar .navbtn>.kid-icon,body[data-companion-motion=false] .learning-sidebar .navbtn>.kid-icon{animation:none!important}
+@media(prefers-reduced-motion:reduce){.learning-sidebar .navbtn,.learning-sidebar .navbtn>.kid-icon{animation:none!important;transition:none!important;transform:none!important}}
+@media(max-width:850px){.learning-sidebar .navbtn{min-height:44px;margin:4px 3px}.shell>.learning-sidebar{padding-bottom:14px}}
+/* Public footer matches the warm white header; retain original logo colors. */
+body[data-learning-page=login] .topbar,.public-home .public-footer{background:#fffdf8}
+.public-home .public-footer{background-image:none;border-top:1px solid #e8dfd3}
+.public-footer .footer-foundation p,.public-footer .footer-university,.public-footer>a{color:#713044}.public-footer .footer-foundation p>span,.public-footer .footer-university>span,.public-footer .footer-university>small,.public-footer .companion-credits,.public-footer .companion-credits a{color:#655a53}.public-footer .footer-partner-divider{color:#b36d23}.public-footer .footer-foundation:focus-visible{outline-color:#914357}
