@@ -23,3 +23,11 @@ body[data-learning-page=login]{background:#fff9e8}
 @media(max-width:750px){.public-home .learning-explainer,.public-home .public-curriculum,.public-home .public-footer{padding-inline:24px}}
 
 .footer-foundation{text-decoration:none}.footer-partner-logo{display:block;width:148px;height:44px;object-fit:contain;background:#fff;border-radius:6px;padding:5px;margin-bottom:8px}.public-footer .footer-foundation:focus-visible{outline:3px solid #ffdc35;outline-offset:5px}
+
+/* Colorful gradients use neighboring hues, with solid high-contrast text. */
+.kids-hero{background:linear-gradient(125deg,#183eb6 0%,#315de1 58%,#247dbd 100%)}
+.public-home .learning-explainer{background:linear-gradient(120deg,#fff0a0 0%,#ffdf64 65%,#ffd45b 100%)}
+.family-explainer{background:linear-gradient(120deg,#ad254c 0%,#c72e50 60%,#b53743 100%)}
+.public-home .public-curriculum{background:linear-gradient(120deg,#d3f5dd 0%,#a9e8d4 60%,#96dfd4 100%)}
+.public-home .public-footer{background:linear-gradient(115deg,#162b64 0%,#203e78 65%,#15485c 100%)}
+.kids-hero::after{background:#fff0a0}.public-footer .companion-credits{opacity:1}
