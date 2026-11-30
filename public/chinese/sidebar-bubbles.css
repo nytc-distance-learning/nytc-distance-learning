@@ -20,3 +20,5 @@ html[data-motion=off] .learning-sidebar .navbtn>.kid-icon,body[data-companion-mo
 body[data-learning-page=login] .topbar,.public-home .public-footer{background:#fffdf8}
 .public-home .public-footer{background-image:none;border-top:1px solid #e8dfd3}
 .public-footer .footer-foundation p,.public-footer .footer-university,.public-footer>a{color:#713044}.public-footer .footer-foundation p>span,.public-footer .footer-university>span,.public-footer .footer-university>small,.public-footer .companion-credits,.public-footer .companion-credits a{color:#655a53}.public-footer .footer-partner-divider{color:#b36d23}.public-footer .footer-foundation:focus-visible{outline-color:#914357}
+/* Official university artwork is white: retain a burgundy contrast plate. */
+.public-footer .footer-partner-logo,.class-partner-footer .footer-partner-logo{background:#8e2f45;width:168px;height:48px;padding:9px 10px;border-radius:6px;object-fit:contain}
