@@ -22,8 +22,10 @@ The `dist/` folder is the static site. The workflow publishes it through GitHub 
 
 Code licensed MIT. NYTC name/logo remain brand assets and are not granted under the code license. No Seesaw/Canvas code, illustration or curriculum was copied. Those products were functional references only.
 
-
-## Extended prototype
-Final Capstone Project has topic, script and recorded-presentation stages, teacher feedback and a four-criterion rubric. Also knowledge checks, grade records, class announcements, course guide and a feature-boundary page. Paper-cut stop-motion effects are locally implemented CSS, with an FX toggle and reduced-motion support. No MotionSites paid code/assets were copied.
-
-This folder is mirrored under `public/chinese/` and `docs/chinese/` in the NYTC hub repository so later Vite builds preserve it. It does not replace the hub homepage. GitHub Pages is a code/demo mirror, not a promise of mainland China accessibility or commercial platform hosting.
+## Grayson classroom integration (2026-11-30)
+- Public Jitsi Meet IFrame API loads only after explicit connection acknowledgement. Uses meet.jit.si; room code is a locator, not authentication. Public room creators may need provider login. No custom JWT roles or self-hosting is configured.
+- Meeting dock survives in-app assignment/progress navigation; leaving or signing out disposes it. No assignment records, grades or feedback are included in API userInfo. No attendance grades are inferred.
+- Emoji Mart 5.6.0 with a curated 78-emoji subset of @emoji-mart/data 1.2.1, both MIT. Browser bundle, data and license notices are served from vendor/. System native emoji rendering; fonts belong to the device.
+- glfx 0.0.4 (MIT) renders optional local camera-preview filters, throttled to 15 fps and capped at 640px. WebGL failure falls back to raw preview. It does not replace Jitsi video tracks. Camera hardware / remote outbound filtering remain unverified.
+- Browser verified locally: picker opens and inserts emoji; Jitsi remote pre-join screen renders with a test nickname; meeting iframe remains mounted when assignments open. No two-party or China-US call was performed.
+- Bubble sidebar uses local CSS; reduced motion and existing FX switch respected. No purple UI.
