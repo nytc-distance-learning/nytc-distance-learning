@@ -1,6 +1,6 @@
 'use strict';
 const $=s=>document.querySelector(s), app=$('#app');
-let lang=localStorage.getItem('nytc-language')||'zh',role=sessionStorage.getItem('nytc-role')||'',view='home',currentId=null,filter='all',recording=false,recorder=null,stream=null,timer=null,seconds=0,draftBlob=null,audioURL=null,liveStream=null;
+let lang=localStorage.getItem('nytc-language')||'zh',role='',view='home',currentId=null,filter='all',recording=false,recorder=null,stream=null,timer=null,seconds=0,draftBlob=null,audioURL=null,liveStream=null;
 // Explicit homepage entry always starts at the code form, preserving saved work.
 if(new URLSearchParams(location.search).get('page')==='homepage')role='';
 let motionEnabled=localStorage.getItem('nytc-motion')!=='off';
