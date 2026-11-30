@@ -49,9 +49,9 @@ async function graysonJoinMeeting(){
  }catch{graysonEndMeeting();graysonMeetingStatus(L('会议服务未能加载。请检查网络；大陆访问尚未验证。','Meeting service could not load. Check the network; mainland access is not verified.'))}
 }
 // glfx canvas is for local preview only. It does not alter Jitsi's outbound track.
-function graysonStopFx(){cancelAnimationFrame(graysonFxFrame);graysonFxFrame=0;if(graysonFxTexture){graysonFxTexture.destroy();graysonFxTexture=null}if(graysonFx){graysonFx.width=1;graysonFx.height=1;graysonFx.remove();graysonFx=null}}
+function graysonStopFx(){const original=document.querySelector('#localvideo');if(original)original.style.display='';cancelAnimationFrame(graysonFxFrame);graysonFxFrame=0;if(graysonFxTexture){graysonFxTexture.destroy();graysonFxTexture=null}if(graysonFx){graysonFx.width=1;graysonFx.height=1;graysonFx.remove();graysonFx=null}}
 async function graysonStartFx(){
- graysonStopFx();const video=document.querySelector('#localvideo');if(!video?.srcObject)return;
+ graysonStopFx();const video=document.querySelector('#localvideo');if(!video?.srcObject)return;if((document.querySelector('#camera-filter')?.value||'natural')==='natural')return;
  try{if(!window.fx)await graysonLoadScript('vendor/glfx.js');if(!video.isConnected||!video.srcObject)return;
   const canvas=fx.canvas();graysonFx=canvas;canvas.className='filtered-preview';video.after(canvas);let last=0;
   function draw(now){if(!video.isConnected||!video.srcObject){graysonStopFx();return}if(video.readyState>=2&&now-last>66){last=now;try{
@@ -77,8 +77,8 @@ document.addEventListener('click',async event=>{const button=event.target.closes
  case'meeting-end':graysonEndMeeting();break;
  case'meeting-emoji':graysonPicker(null,true);break;
  case'meeting-work':case'meeting-progress':document.querySelector('#grayson-meeting-dock')?.classList.add('collapsed');go(button.dataset.act==='meeting-work'?'assignments':'progress');break;
- case'camera':{let attempts=0;const poll=setInterval(()=>{attempts++;if(document.querySelector('#localvideo')?.srcObject){clearInterval(poll);graysonStartFx()}else if(attempts>100||!document.querySelector('#localvideo'))clearInterval(poll)},100);break}
- case'stopcamera':graysonStopFx();if(document.querySelector('#localvideo'))document.querySelector('#localvideo').style.display='';break;
  case'logout':graysonEndMeeting();break;
 }});
 window.addEventListener('pagehide',()=>{graysonStopFx();graysonEndMeeting()});
+
+document.addEventListener('change',event=>{if(event.target.id==='camera-filter'&&document.querySelector('#localvideo')?.srcObject)graysonStartFx()});
