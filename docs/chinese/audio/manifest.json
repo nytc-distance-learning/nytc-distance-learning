@@ -1,0 +1,10 @@
+{
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-5%",
+  "phrases": {
+    "greeting": "你好",
+    "hello": "你好！我叫小星。",
+    "numbers": "一、二、三、四、五",
+    "fruit": "我喜欢苹果。"
+  }
+}
