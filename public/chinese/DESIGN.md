@@ -1,0 +1,8 @@
+# NYTC Learning prototype
+Approved reference: Seesaw-style clear classroom and assignment structure with official NYTC purple and logo; original UI, no copied Seesaw assets.
+Palette: #63358C primary, #F5F2FA canvas, #FFFFFF cards, #252137 text, #696277 secondary, #19715A success. Sans system type, body16px, labels14px. Sidebar / central assignment feed / right classroom summary. Rounded white cards, strong hierarchy, restrained purple, recording workspace primary.
+Responsive: sidebar becomes top nav, cards single column, controls wrap on narrow screens. Visible focus, labelled controls, reduced motion. Demo identity switch always marked; browser-local data only; never claim authentication.
+
+Updated scope: original NYTC cartoon learning companions drawn as SVG; bilingual UI; Canvas-inspired course modules and observer flow only, no copied layout or assets. No drawing tool. Mobile nav is a horizontally scrollable strip, never a full-height menu. Progress counts actual teacher-approved tasks, not proficiency.
+
+Paper-cut stop motion: user-triggered stepped movement, local CSS, no purchased MotionSites assets. FX toggle + prefers-reduced-motion support. Capstone uses a three-stage paper path and teacher-scored rubric. Newly edited prerequisites invalidate later reviewed stages.
