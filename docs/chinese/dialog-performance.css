@@ -1,0 +1,1 @@
+body.has-learning-dialog #app,body.has-learning-dialog #app *,body.has-learning-dialog #app *::before,body.has-learning-dialog #app *::after{animation-play-state:paused!important}body.has-learning-dialog .topbar{backdrop-filter:none!important}dialog::backdrop{backdrop-filter:none!important;background:rgba(32,44,62,.65)}
