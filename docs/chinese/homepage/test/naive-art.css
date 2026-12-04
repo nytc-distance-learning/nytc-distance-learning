@@ -44,3 +44,17 @@ html body .shell>aside.learning-sidebar button.navbtn[class]:after{border:1.5px 
 html body .shell>aside.learning-sidebar button.navbtn[class].active:after{border-color:#fff7ad}
 @media(hover:hover) and (pointer:fine){html body .shell>aside.learning-sidebar button.navbtn[class]:hover{box-shadow:4px 8px 0 #34404c!important}}
 @media(max-width:600px){main>.headline{box-shadow:4px 5px 0 #6dc8e1!important}}
+
+/* High-contrast dashboard and visible picture-book illustration. */
+.shell>main,main.learning-main,body:has(.lucian-map) main{background-color:#a5dfed!important;background-image:url("naive-art-background.svg?v=garden2"),linear-gradient(155deg,#9ddcec 0%,#d5eff6 48%,#ffc8ac 100%)!important;background-blend-mode:multiply,normal!important}
+.storybook-children-scene{margin:16px 0 24px;border:2px solid #29394a;border-radius:27px 17px 26px 15px;overflow:hidden;box-shadow:5px 6px 0 #29394a;background:#70c8e7;pointer-events:none;max-width:100%}.storybook-children-scene svg{display:block;width:100%;height:auto;min-height:150px;object-fit:cover}
+.lucian-map{background:#fffdf3!important;border:2px solid #29394a!important;border-radius:20px!important}
+.lms-workspace .lms-heading{padding:26px!important;margin:15px 0 22px;background:#146b79!important;border:2px solid #26394a;border-radius:24px 17px 26px 15px;box-shadow:5px 6px 0 #ffcc50;color:#fff!important}
+.lms-workspace .lms-heading h1,.lms-workspace .lms-heading p,.lms-workspace .lms-heading .lms-eyebrow{color:#fff!important}
+.lms-workspace .lms-heading>.btn{background:#ffdf3d!important;color:#26394a!important;border:2px solid #26394a!important}
+.lms-workspace .lms-shortcuts button{background:#ffdf3d!important;border:2px solid #26394a!important;box-shadow:3px 4px 0 #26394a;color:#26394a!important}.lms-workspace .lms-shortcuts button:nth-child(2){background:#ffab96!important}.lms-workspace .lms-shortcuts button:nth-child(3){background:#a9db70!important}.lms-workspace .lms-shortcuts button:nth-child(4){background:#8bd3ec!important}
+.lms-workspace .lms-shortcuts svg,.lms-workspace .lms-shortcuts b{color:#26394a!important}
+.lms-workspace .lms-metrics>div{padding:18px 12px;background:#ffdf3d;border:2px solid #26394a;border-radius:18px;box-shadow:3px 4px 0 #26394a;color:#26394a}.lms-workspace .lms-metrics>div:nth-child(2){background:#ffab96}.lms-workspace .lms-metrics>div:nth-child(3){background:#b7df6c}.lms-workspace .lms-metrics>div:nth-child(4){background:#8bd3ec}.lms-workspace .lms-metrics span{color:#26394a!important}
+.lms-workspace .lms-panel{background:#fffdf5!important;border:2px solid #49606a;border-radius:18px;box-shadow:3px 4px 0 #46606a22}.lms-workspace .lms-module{background:#ffed91!important;border:1.5px solid #56616b!important;color:#26394a!important}.lms-workspace .lms-module:nth-child(4n+2){background:#b7e4f2!important}.lms-workspace .lms-module:nth-child(4n+3){background:#cde89c!important}.lms-workspace .lms-module:nth-child(4n){background:#ffc6b6!important}.lms-workspace .lms-module p,.lms-workspace .lms-module-number{color:#374b5b!important}
+html body .shell>aside.learning-sidebar{background-color:#ffd4b8!important}
+@media(max-width:600px){.storybook-children-scene{box-shadow:3px 4px 0 #29394a}.storybook-children-scene svg{min-height:110px}.lms-workspace .lms-heading{padding:18px!important}.lms-workspace .lms-metrics>div{padding:12px 8px}}
