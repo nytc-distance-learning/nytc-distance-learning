@@ -1,0 +1,88 @@
+/* Lucian UX/UI Prompt theme tokens · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/ */
+.ux{--ux-page:#fff;--ux-surface:#fff;--ux-surface-2:#fffaf2;--ux-surface-3:#eaf3ff;--ux-ink:#25364e;--ux-ink-2:#4c6079;--ux-ink-3:#657184;--ux-line:#dce5ee;--ux-line-2:#bbcddd;--ux-accent:#2459ad;--ux-accent-soft:#eaf3ff;--ux-accent-ink:#fff;--ux-mint:#28724c;--ux-warn:#956316;--ux-danger:#aa354e;--ux-shadow:#24365015;--ux-shadow-strong:#24365035;--ux-ease:cubic-bezier(.2,.8,.2,1);--ux-spring:cubic-bezier(.34,1.45,.64,1)}
+.ux,.ux *,.ux *::before,.ux *::after{box-sizing:border-box}
+.ux{
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",Roboto,"Noto Sans KR",sans-serif;
+  color:var(--ux-ink);-webkit-font-smoothing:antialiased;letter-spacing:-.01em;
+  -webkit-tap-highlight-color:transparent;
+  word-break:keep-all;overflow-wrap:break-word;
+}
+
+:where(.ux) :is(button,input,textarea,select){font:inherit;color:inherit}
+:where(.ux) button{cursor:pointer}
+.ux :focus-visible{outline:2px solid var(--ux-accent);outline-offset:3px}
+.ux [hidden]{display:none!important}
+
+@media (prefers-reduced-motion:reduce){
+  .ux,.ux *,.ux *::before,.ux *::after{
+    animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important;scroll-behavior:auto!important;
+  }
+}
+
+/* Lucian UX/UI Prompt #039 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#039 */
+
+.u039{position:relative;width:340px;height:380px}
+.u039-tabs{position:relative;display:flex;padding:5px;border-radius:999px;background:var(--ux-surface);box-shadow:0 0 0 1px var(--ux-line)}
+.u039-pill{position:absolute;left:0;top:5px;bottom:5px;width:var(--w,80px);border-radius:999px;background:var(--ux-ink);transform:translateX(var(--x,5px));box-shadow:0 8px 16px -10px var(--ux-shadow-strong);transition:transform .5s var(--ux-spring),width .5s var(--ux-spring)}
+.u039-tab{position:relative;flex:1;height:42px;border:0;padding:0;border-radius:999px;background:none;font-size:14px;font-weight:680;color:var(--ux-ink-2);white-space:nowrap;transition:color .35s var(--ux-ease)}
+.u039-tab[aria-selected="true"]{color:var(--ux-page)}
+.u039-tab:focus-visible{outline:2px solid var(--ux-accent);outline-offset:2px}
+.u039-panel{position:relative;height:312px;margin-top:14px;overflow:hidden;border-radius:22px}
+.u039-list{position:absolute;inset:0;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.u039-row{display:flex;align-items:center;gap:12px;padding:10px;border-radius:18px;background:var(--ux-surface);box-shadow:0 0 0 1px var(--ux-line);transition:transform .55s var(--ux-spring),opacity .35s var(--ux-ease)}
+.u039-art{position:relative;width:52px;height:52px;flex:none;border-radius:14px;background:var(--g);overflow:hidden}
+.u039-art::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.45),transparent 55%)}
+.u039-row b{display:block;font-size:15px;font-weight:700;letter-spacing:-.02em}
+.u039-row small{display:block;margin-top:3px;font-size:12.5px;color:var(--ux-ink-3)}
+.u039-row em{margin-left:auto;font-style:normal;font-size:12.5px;font-weight:650;color:var(--ux-ink-3);font-variant-numeric:tabular-nums}
+.u039-badge{margin-left:6px;padding:2px 6px;border-radius:6px;font-size:10.5px;font-weight:800;background:var(--ux-accent-soft);color:var(--ux-accent);vertical-align:2px}
+
+/* Lucian UX/UI Prompt #025 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#025 */
+
+.u025{position:relative;width:340px;height:268px;display:flex;flex-direction:column;gap:14px}
+.u025-btn{margin-top:auto}
+.u025-f{position:relative}
+.u025-box{position:relative;height:62px}
+.u025-in{position:absolute;inset:0;width:100%;height:100%;padding:18px 48px 0 18px;border:0;outline:0;border-radius:16px;background:var(--ux-surface);font-size:16.5px;font-weight:560;color:var(--ux-ink);letter-spacing:-.01em}
+
+.u025-line{position:absolute;inset:0;display:flex;pointer-events:none;border-radius:16px}
+.u025-line i{display:block;border:1.5px solid var(--ux-line-2);transition:border-color .3s var(--ux-ease)}
+.u025-line .l{width:14px;border-right:0;border-radius:16px 0 0 16px}
+.u025-line .g{width:var(--gap,0px);border-left:0;border-right:0;transition:width .35s var(--ux-ease),border-color .3s var(--ux-ease)}
+.u025-line .r{flex:1;border-left:0;border-radius:0 16px 16px 0}
+.u025-f.is-up .u025-line .g{border-top-color:transparent!important}
+.u025-f.is-focus .u025-line i{border-color:var(--ux-accent);border-width:2px}
+.u025-f.is-bad .u025-line i{border-color:var(--ux-danger)}
+.u025-f.is-ok .u025-line i{border-color:var(--ux-mint)}
+.u025-lab{position:absolute;left:18px;top:21px;padding:0 4px;margin-left:-4px;font-size:16px;font-weight:560;color:var(--ux-ink-3);transform-origin:0 0;pointer-events:none;white-space:nowrap;
+  transition:transform .35s var(--ux-ease),color .3s var(--ux-ease)}
+.u025-f.is-up .u025-lab{transform:translate(0,-30px) scale(.8);color:var(--ux-ink-2);font-weight:650}
+.u025-f.is-focus .u025-lab{color:var(--ux-accent)}
+.u025-f.is-bad .u025-lab{color:var(--ux-danger)}
+.u025-f.is-up .u025-in{padding-top:0}
+.u025-ok{position:absolute;right:16px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;display:grid;place-items:center;background:var(--ux-mint);color:var(--ux-accent-ink);transform:scale(0);transition:transform .45s var(--ux-spring)}
+.u025-ok svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.u025-ok path{stroke-dasharray:16;stroke-dashoffset:16;transition:stroke-dashoffset .35s var(--ux-ease) .15s}
+.u025-f.is-ok .u025-ok{transform:none}
+.u025-f.is-ok .u025-ok path{stroke-dashoffset:0}
+.u025-f.is-shake .u025-box{animation:u025-shake .42s var(--ux-ease)}
+@keyframes u025-shake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+.u025-help{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ux-ease)}
+.u025-help>span{overflow:hidden;min-height:0;display:flex;align-items:center;gap:6px;padding-left:4px;font-size:13px;font-weight:600;color:var(--ux-danger)}
+.u025-help>span::before{content:"!";display:grid;place-items:center;width:16px;height:16px;flex:none;border-radius:50%;background:var(--ux-danger);color:var(--ux-accent-ink);font-size:11px;font-weight:800}
+.u025-f.is-bad .u025-help{grid-template-rows:1fr}
+.u025-f.is-bad .u025-help>span{padding-top:8px}
+.u025-btn{height:56px;border:0;border-radius:16px;background:var(--ux-ink);color:var(--ux-page);font-size:16px;font-weight:700;transition:transform .4s var(--ux-spring),opacity .3s var(--ux-ease)}
+.u025-btn:active{transform:scale(.97)}
+.u025-btn:focus-visible{outline:2px solid var(--ux-accent);outline-offset:3px}
+.u025-btn[aria-disabled="true"]{opacity:.35}
+.u025-in:focus-visible{outline:none}
+/* Project adapters: real lesson content replaces gallery lists; container sizes follow the app. */
+.ux{font-family:inherit;word-break:normal}.lucian-classroom{max-width:1220px}.lucian-classroom .studio-heading{background:transparent;border:0;border-radius:0;padding:8px 0 20px;margin:8px 0 12px;align-items:flex-end}.lucian-classroom .studio-heading h1{font-size:30px;color:#25364e;margin:8px 0 10px}.lucian-classroom .studio-heading p{color:#7b654d;font-size:11px;letter-spacing:1px}.lucian-classroom .studio-heading span{font-size:14px;color:#596b80}.lucian-learning-tabs.u039{width:100%;height:auto;margin-bottom:22px;--ux-ink:#2459ad;--ux-page:#fff}.lucian-learning-tabs .u039-tabs{display:flex;margin:0;padding:5px;gap:0;border:0;border-radius:999px;background:#fff;overflow:visible;box-shadow:0 0 0 1px #dce5ee}.lucian-learning-tabs .u039-tab{display:block;position:relative;height:44px;min-height:44px;padding:0 10px;border:0;box-shadow:none;background:none;border-radius:999px;color:#4c6079;font-size:14px;font-weight:680;white-space:nowrap;z-index:1}.lucian-learning-tabs .u039-tab:nth-child(n){background:none;color:#4c6079}.lucian-learning-tabs .u039-tab[aria-selected=true]{background:none;color:white;box-shadow:none}.lucian-learning-tabs .u039-tab small{display:none}.lucian-learning-tabs .u039-pill{top:0;bottom:auto;height:44px;transform:translate(var(--x,5px),var(--y,5px));z-index:0}.lucian-classroom .lx-workspace{grid-template-columns:minmax(0,1fr) 240px;gap:24px;align-items:start}.lucian-classroom .studio-main{padding:28px;border:1px solid #e0e5eb;border-radius:20px;box-shadow:0 8px 28px #263b5210}.lucian-classroom .studio-expression{margin:14px auto;padding:28px 20px;max-width:680px;background:#fffdf7;border-radius:18px}.lucian-classroom .studio-expression h2{font-size:72px}.lucian-classroom .studio-expression .studio-sentence-text{font-size:36px}.lucian-classroom .studio-card-heading{border-bottom:0;padding:18px 0 0;font-size:12px}.lucian-classroom .studio-progress{display:block;grid-column:auto;position:sticky;top:18px}.lucian-classroom .studio-progress>section{margin-bottom:18px;padding:22px;box-shadow:none}.lucian-classroom .studio-card-footer{margin-top:24px}.lucian-classroom .studio-card-footer>span{max-width:260px}.lx-course-picker{background:#f5f9fd;border:1px solid #dce8f2;border-radius:12px;margin:0 0 8px}.lx-course-picker>summary{display:flex;gap:12px;align-items:center;cursor:pointer;min-height:66px;padding:12px 16px;list-style:none}.lx-course-picker>summary::-webkit-details-marker{display:none}.lx-picker-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#ffedb8;color:#79571a;flex:none}.lx-course-picker>summary>span:nth-child(2){flex:1;min-width:0}.lx-course-picker small{font-size:10px;color:#657184;display:block;margin-bottom:3px}.lx-course-picker b{font-size:15px;color:#334e6b}.lx-picker-action{display:flex;align-items:center;gap:12px;font-size:12px;color:#2459ad;white-space:nowrap}.lx-picker-action i{display:block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .25s var(--ux-ease,cubic-bezier(.2,.8,.2,1))}.lx-course-picker[open] .lx-picker-action i{transform:rotate(225deg)}.lucian-classroom .lx-course-options.studio-library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px;border:0;border-top:1px solid #dce8f2;border-radius:0 0 12px 12px;background:white}.lucian-classroom .lx-course-options.studio-library>button{width:100%;min-width:0;min-height:56px;padding:10px;background:#f8fafd}.lucian-classroom .lx-course-options.studio-library>button[aria-pressed=true]{background:#e2efff}.lucian-classroom .lx-course-options.studio-library>button b{font-size:14px}.lucian-classroom .lx-course-options.studio-library>button small{font-size:11px;overflow-wrap:anywhere}.lucian-classroom .lx-course-options .studio-book-foot{grid-column:1/-1;margin:8px 0 0}.lx-field.u025{width:100%;height:auto;display:grid;grid-template-columns:minmax(0,1fr) 140px;align-items:start;gap:10px;background:#edf5ff;padding:24px 18px 16px;border:1px solid #d8e7f6;border-radius:14px}.lx-field>.u025-f{display:block;min-width:0}.lx-field .u025-in{padding:18px 48px 0 18px;border:0;border-radius:16px;min-height:0;background:white;box-shadow:none;outline:0;font-size:16.5px}.lx-field .u025-f.is-up .u025-in{padding-top:0}.lx-field .u025-lab{font-size:16px;color:#657184;margin-bottom:0;display:block}.lx-field .u025-f.is-up .u025-lab{color:#4c6079}.lx-field .u025-f.is-focus .u025-lab{color:#2459ad}.lx-field .u025-btn{height:62px;min-height:44px;margin:0;border-radius:16px;background:#2459ad;color:white;font-size:14px;border:0;box-shadow:none}.lx-field .lx-word-hint{grid-column:1/-1;font-size:12px;color:#596b80;padding-left:4px}.lucian-classroom button:focus-visible,.lx-course-picker>summary:focus-visible{outline:3px solid #2459ad;outline-offset:3px}.lx-field .u025-in:focus-visible{outline:none}.lx-field .u025-f.is-focus .u025-line i{border-color:#2459ad}.lucian-classroom .studio-answer label{position:absolute;top:21px;left:18px}.lucian-classroom .studio-recorder{border-radius:14px}.lucian-classroom .studio-steps{gap:12px}.lucian-classroom .studio-six-body{padding:18px 2px}.lucian-classroom .studio-video-wrap{border-radius:14px}.lucian-classroom .studio-local{text-align:left;margin-top:20px}.lucian-classroom .studio-main{animation:none!important}
+@media(min-width:1450px){.lucian-classroom .lx-workspace{grid-template-columns:minmax(0,1fr) 260px;gap:28px}.lucian-classroom .studio-main{padding:32px}}
+@media(max-width:1100px){.lucian-classroom .lx-workspace{grid-template-columns:minmax(0,1fr)}.lucian-classroom .studio-progress{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.lucian-classroom .studio-progress>section{margin:0;padding:18px}.lucian-classroom .studio-progress p{font-size:13px}}
+@media(max-width:750px){.lucian-classroom .studio-main{padding:18px;border-radius:16px}.lucian-classroom .studio-heading h1{font-size:26px}.lucian-classroom .studio-heading{gap:14px;align-items:flex-start}.lucian-classroom .studio-heading span{font-size:13px}.lucian-learning-tabs .u039-tab{font-size:12px;white-space:normal;line-height:1.2;padding:0 7px}.lucian-classroom .studio-expression{padding:24px 12px}.lucian-classroom .studio-expression h2{font-size:60px}.lucian-classroom .studio-expression .studio-sentence-text{font-size:28px}.lx-field.u025{grid-template-columns:1fr;padding:24px 12px 14px}.lx-field .u025-btn{height:48px}.lucian-classroom .studio-progress{grid-template-columns:1fr}.lucian-classroom .studio-progress>section{padding:18px}.lucian-classroom .lx-course-options.studio-library{grid-template-columns:repeat(2,minmax(0,1fr))}.lucian-classroom .lx-course-options.studio-library>button small,.lucian-classroom .lx-course-options.studio-library>button>span{display:block}.lx-picker-action{font-size:11px;gap:7px}.lx-course-picker>summary{padding:10px;gap:9px}.lx-course-picker b{font-size:14px}.lx-picker-icon{width:30px;height:34px}.lucian-classroom .lx-course-options .studio-book-foot{display:block}.lucian-classroom .studio-card-footer>span{width:100%;max-width:none}.lucian-classroom .studio-heading>button{min-height:44px}}
+@media(max-width:360px){.lucian-learning-tabs .u039-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.lucian-learning-tabs .u039-tab{width:100%}.lucian-learning-tabs .u039-pill{height:44px}.lx-picker-icon{display:none}}
+@media(prefers-reduced-motion:reduce){.lucian-learning-tabs .u039-pill{transition:none!important}.lx-picker-action i{transition:none}.lx-field *{animation:none!important;transition:none!important}}html[data-motion=off] .lucian-learning-tabs .u039-pill{transition:none!important}
+#open-demo-access{padding:10px 24px!important;gap:10px!important;min-width:0;align-items:center!important}#open-demo-access strong{font-size:12px}#open-demo-access label{width:auto!important;margin:0!important;font-size:12px}#open-demo-access #demo-role-switch{width:auto!important;min-width:110px;max-width:150px;flex:0 0 auto!important;margin:0!important;font-size:13px;min-height:44px}#open-demo-access>a{margin-left:auto;font-size:12px}body:has(.shell)>.demo{padding-top:7px;padding-bottom:7px}@media(max-width:600px){#open-demo-access{padding:10px 16px!important;gap:8px!important}#open-demo-access strong{width:100%}#open-demo-access>a{padding:10px 0!important}}
