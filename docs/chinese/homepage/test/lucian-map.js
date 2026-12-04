@@ -1,7 +1,7 @@
 /* Grayson: test-only index of the previously requested Lucian interactions.
    Uses existing MIT-attributed Lucian components; no external demo catalog or learner uploads. */
 (()=>{'use strict';
-if(!/\/homepage\/test\/?$/.test(location.pathname)&&new URLSearchParams(location.search).get('lucian')!=='1')return;
+// Function navigation is available after code entry on official, and directly on test.
 const entries=[
 ['410','隐私与存储偏好','Privacy & storage','settings','.pending-preferences-dialog','settings','管理可选本机存储；不会删除作业。','Manage optional local storage without deleting homework.'],
 ['428','师生收件箱','Class inbox','inbox','.u428','communication','文字消息在本机保存；不发送外部邮件。','Local messages; no external email.'],

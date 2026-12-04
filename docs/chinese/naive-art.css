@@ -1,0 +1,63 @@
+/* Original Grayson naive-art treatment. Decorative SVG is authored for this project. */
+body{background:#fffdf5}
+.shell>main,main.learning-main,body:has(.lucian-map) main{background-color:#fffdf5!important;background-image:url("naive-art-background.svg?v=storybook1")!important;background-repeat:repeat!important;background-size:1000px auto!important;background-position:center top!important}
+main>.headline{background:rgba(255,253,245,.96);padding:25px 28px;border:1.7px solid #746458;border-radius:8px 22px 12px 19px;box-shadow:6px 6px 0 #f8da65;margin-bottom:30px}
+main>.headline h1{color:#332b37}main>.headline p{max-width:740px}
+.lucian-map{background:rgba(255,253,245,.78)!important;border-color:transparent!important;box-shadow:none!important}
+.lucian-map .notice{background:#fff9db;border:1px dashed #927c55;border-radius:11px 6px 12px 8px}
+.lucian-map-item{background:rgba(255,255,251,.97)!important;border:1.6px solid #87715f!important;border-radius:15px 7px 18px 10px;box-shadow:3px 4px 0 #f0e5ce}
+.lucian-map-item:nth-child(3n+1){}.lucian-map-item:nth-child(3n+2){}.lucian-map-item:nth-child(3n){}
+html body .shell>.learning-sidebar{background-color:#fff9e8!important;background-image:radial-gradient(#a38c6d22 .65px,transparent .65px)!important;background-size:9px 11px!important;border-right:2px solid #d0b88c!important}
+html body .shell>.learning-sidebar .navbtn{position:relative;isolation:isolate;overflow:visible!important;border:1.7px solid #75614e!important;border-radius:42px 33px 38px 31px / 31px 35px 28px 38px!important;background:#fff2b8!important;color:#513b30!important;box-shadow:3px 5px 0 #dbc59f!important;transition:transform .18s ease,box-shadow .18s ease!important}
+html body .shell>.learning-sidebar .navbtn:nth-of-type(3n+2){background:#f9dce2!important;border-radius:34px 43px 32px 40px / 35px 29px 37px 31px!important}
+html body .shell>.learning-sidebar .navbtn:nth-of-type(3n){background:#dfecc9!important}
+html body .shell>.learning-sidebar .navbtn:after{content:"";position:absolute;right:12px;top:10px;width:10px;height:10px;border:1.5px solid #93765c;transform:rotate(14deg);border-radius:2px 6px 1px 4px;opacity:.48;pointer-events:none}
+html body .shell>.learning-sidebar .navbtn.active{background:#743e51!important;color:#fffaf0!important;border-color:#4b2837!important;box-shadow:3px 5px 0 #c69b81!important}
+html body .shell>.learning-sidebar .navbtn.active:after{border-color:#ffe7ad;opacity:.8}
+@media(hover:hover) and (pointer:fine){html body .shell>.learning-sidebar .navbtn:hover{transform:translate(-1px,-3px) rotate(-.7deg)!important;box-shadow:4px 8px 0 #dbc59f!important}html body .shell>.learning-sidebar .navbtn:nth-of-type(even):hover{transform:translate(-1px,-3px) rotate(.7deg)!important}}
+html body .shell>.learning-sidebar .navbtn:focus-visible{outline:3px solid #206779!important;outline-offset:4px}
+@media(max-width:600px){main>.headline{padding:19px 17px;margin-bottom:24px;box-shadow:4px 4px 0 #f8da65}.shell>main,body:has(.lucian-map) main{background-size:700px auto!important}.lucian-map{padding:12px!important}.lucian-map-grid{gap:18px}}
+@media(prefers-reduced-motion:reduce){html body .shell>.learning-sidebar .navbtn{transition:none!important}html body .shell>.learning-sidebar .navbtn:hover{transform:none!important}}
+@media(prefers-color-scheme:dark){html:not([data-theme=light]) .shell>main,html:not([data-theme=light]) body:has(.lucian-map) main{background-color:#fffdf5!important;color:#332b37}html:not([data-theme=light]) .lucian-map-item{color:#332b37!important}html:not([data-theme=light]) .lucian-map-item a{color:#754255!important}}
+
+html[data-motion=off] body .shell>.learning-sidebar .navbtn:hover{transform:none!important;transition:none!important}
+
+/* Bolder children's storybook direction requested by the user. */
+:root{--storybook-ink:#26394a;--storybook-sun:#ffdf3d;--storybook-sky:#78d2eb;--storybook-coral:#ff9e93;--storybook-leaf:#b7df6c}
+main>.headline{background:#ffdf3d!important;border:2.5px solid #26394a;border-radius:17px 34px 18px 29px;box-shadow:7px 8px 0 #6dc8e1!important;color:#26394a!important}
+main>.headline h1,main>.headline p{color:#26394a!important}.headline .tag{background:#fffdf6!important;color:#26394a!important;border:1.5px solid #26394a}
+.lucian-map{background:rgba(255,253,241,.64)!important}.lucian-map .notice{background:#e4f6ff;color:#26394a;border:1.5px dashed #397895}
+.lucian-map-item{border:2px solid #3a4553!important;box-shadow:4px 5px 0 #3a4553!important;color:#26394a!important}
+.lucian-map-item:nth-child(4n+1){background:#fff0a4!important;}
+.lucian-map-item:nth-child(4n+2){background:#d5f2ff!important;}
+.lucian-map-item:nth-child(4n+3){background:#ffdcd8!important;}
+.lucian-map-item:nth-child(4n){background:#e3f2bd!important;}
+.lucian-map-item h2,.lucian-map-item p{color:#26394a!important}.lucian-map-item a{color:#54354b!important}
+.lucian-map-item .btn{background:#fffef8!important;border:1.7px solid #26394a!important;color:#26394a!important;box-shadow:2px 3px 0 #26394a}
+html body .shell>aside.learning-sidebar{background-color:#fff4b5!important;background-image:radial-gradient(#9a77332b .8px,transparent .8px)!important;border-right:2px solid #3f4651!important}
+html body .shell>aside.learning-sidebar button.navbtn[class]{--storybook-bubble:var(--storybook-sun);background-color:var(--storybook-bubble)!important;background-image:none!important;border:2px solid #34404c!important;color:#26394a!important;box-shadow:3px 5px 0 #34404c!important;font-weight:750!important}
+html body .shell>aside.learning-sidebar button.navbtn[class]:nth-of-type(4n+2){--storybook-bubble:var(--storybook-sky)}
+html body .shell>aside.learning-sidebar button.navbtn[class]:nth-of-type(4n+3){--storybook-bubble:var(--storybook-coral)}
+html body .shell>aside.learning-sidebar button.navbtn[class]:nth-of-type(4n){--storybook-bubble:var(--storybook-leaf)}
+html body .shell>aside.learning-sidebar button.navbtn[class].active{background-color:#146b79!important;background-image:none!important;color:#fff!important;box-shadow:3px 5px 0 #26394a!important}
+html body .shell>aside.learning-sidebar button.navbtn[class]:after{border:1.5px solid #26394a;opacity:.7}
+html body .shell>aside.learning-sidebar button.navbtn[class].active:after{border-color:#fff7ad}
+@media(hover:hover) and (pointer:fine){html body .shell>aside.learning-sidebar button.navbtn[class]:hover{box-shadow:4px 8px 0 #34404c!important}}
+@media(max-width:600px){main>.headline{box-shadow:4px 5px 0 #6dc8e1!important}}
+
+/* High-contrast dashboard and visible picture-book illustration. */
+.shell>main,main.learning-main,body:has(.lucian-map) main{background-color:#a5dfed!important;background-image:url("naive-art-background.svg?v=garden2"),linear-gradient(155deg,#9ddcec 0%,#d5eff6 48%,#ffc8ac 100%)!important;background-blend-mode:multiply,normal!important}
+.storybook-children-scene{margin:16px 0 24px;border:2px solid #29394a;border-radius:27px 17px 26px 15px;overflow:hidden;box-shadow:5px 6px 0 #29394a;background:#70c8e7;pointer-events:none;max-width:100%}.storybook-children-scene svg{display:block;width:100%;height:auto;min-height:150px;object-fit:cover}
+.lucian-map{background:#fffdf3!important;border:2px solid #29394a!important;border-radius:20px!important}
+.lms-workspace .lms-heading{padding:26px!important;margin:15px 0 22px;background:#146b79!important;border:2px solid #26394a;border-radius:24px 17px 26px 15px;box-shadow:5px 6px 0 #ffcc50;color:#fff!important}
+.lms-workspace .lms-heading h1,.lms-workspace .lms-heading p,.lms-workspace .lms-heading .lms-eyebrow{color:#fff!important}
+.lms-workspace .lms-heading>.btn{background:#ffdf3d!important;color:#26394a!important;border:2px solid #26394a!important}
+.lms-workspace .lms-shortcuts button{background:#ffdf3d!important;border:2px solid #26394a!important;box-shadow:3px 4px 0 #26394a;color:#26394a!important}.lms-workspace .lms-shortcuts button:nth-child(2){background:#ffab96!important}.lms-workspace .lms-shortcuts button:nth-child(3){background:#a9db70!important}.lms-workspace .lms-shortcuts button:nth-child(4){background:#8bd3ec!important}
+.lms-workspace .lms-shortcuts svg,.lms-workspace .lms-shortcuts b{color:#26394a!important}
+.lms-workspace .lms-metrics>div{padding:18px 12px;background:#ffdf3d;border:2px solid #26394a;border-radius:18px;box-shadow:3px 4px 0 #26394a;color:#26394a}.lms-workspace .lms-metrics>div:nth-child(2){background:#ffab96}.lms-workspace .lms-metrics>div:nth-child(3){background:#b7df6c}.lms-workspace .lms-metrics>div:nth-child(4){background:#8bd3ec}.lms-workspace .lms-metrics span{color:#26394a!important}
+.lms-workspace .lms-panel{background:#fffdf5!important;border:2px solid #49606a;border-radius:18px;box-shadow:3px 4px 0 #46606a22}.lms-workspace .lms-module{background:#ffed91!important;border:1.5px solid #56616b!important;color:#26394a!important}.lms-workspace .lms-module:nth-child(4n+2){background:#b7e4f2!important}.lms-workspace .lms-module:nth-child(4n+3){background:#cde89c!important}.lms-workspace .lms-module:nth-child(4n){background:#ffc6b6!important}.lms-workspace .lms-module p,.lms-workspace .lms-module-number{color:#374b5b!important}
+html body .shell>aside.learning-sidebar{background-color:#ffd4b8!important}
+@media(max-width:600px){.storybook-children-scene{box-shadow:3px 4px 0 #29394a}.storybook-children-scene svg{min-height:110px}.lms-workspace .lms-heading{padding:18px!important}.lms-workspace .lms-metrics>div{padding:12px 8px}}
+
+/* Chinese paper-cut accents, preserving the readable classroom UI. */
+.storybook-children-scene{border-color:#ae3934;box-shadow:5px 6px 0 #ad654344}.storybook-children-scene svg>g{filter:drop-shadow(1px 2px 0 #953b2926)}.paper-topic-art{margin:-4px -4px 16px;border:1px solid #ca8d67;border-radius:16px;overflow:hidden;background:#fff1d1}.paper-topic-art svg{display:block;width:100%;height:auto;max-height:190px}.paper-project-credit{padding:20px;background:#fff8df;border:1px solid #cb9c6a;border-radius:12px;color:#6d3031;font-weight:650;line-height:1.8;overflow-wrap:anywhere}.proposal-grid>article{background:#fffdf4!important;border:1.5px solid #8e7864!important;color:#26394a}
