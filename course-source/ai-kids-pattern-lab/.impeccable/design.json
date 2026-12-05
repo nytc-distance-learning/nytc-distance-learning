@@ -1,0 +1,132 @@
+{
+  "schema": "project-design-record/v1",
+  "provenance": {
+    "authoring": "Hand-authored from final dist/style.css overrides; robot details confirmed by implementation owner",
+    "nativeImpeccableSchema": false,
+    "reason": "CLI context runner permission denied"
+  },
+  "direction": "Original cosmic world with mechanical NYTC robot; previous peach astronaut direction superseded",
+  "tokens": {
+    "color": {
+      "night": "#54308c",
+      "moon": "#fffaff",
+      "mist": "#f0e7fb",
+      "peach": "#ead9ff",
+      "ink": "#34204d",
+      "purple": "#54308c",
+      "lavender": "#eee6f7",
+      "paper": "#fcf9ff",
+      "muted": "#66537e",
+      "line": "#d8c8e9",
+      "yellow": "#ffe4bd",
+      "blue": "#487cf1",
+      "orange": "#ec8440",
+      "green": "#21694d",
+      "labSurface": "#654397",
+      "deepPanel": "#492777",
+      "header": "#e3d7f4",
+      "hover": "#8056b5",
+      "sourceBrandLavender": "#c8b5e2",
+      "documentSurface": "#fbfcfa",
+      "documentInk": "#263248",
+      "focus": "#df9a65"
+    },
+    "semanticNotes": {
+      "peach": "Legacy CSS variable name; current value is pale purple, not peach",
+      "sourceBrandLavender": "Existing Distance Learning reference value; not current --lavender token"
+    },
+    "font": {
+      "display": {
+        "family": "Anton",
+        "weight": 400,
+        "source": "assets/fonts/Anton-Regular.ttf",
+        "selfHosted": true
+      },
+      "body": {
+        "family": "Manrope",
+        "weightRange": [
+          200,
+          800
+        ],
+        "source": "assets/fonts/Manrope.ttf",
+        "selfHosted": true
+      }
+    },
+    "typography": {
+      "bodySize": "16px",
+      "bodyLineHeight": 1.6,
+      "heroDesktop": "clamp(110px,16.7vw,260px)",
+      "heroMobile": "18vw",
+      "chapterTitle": "30px"
+    },
+    "layout": {
+      "mainMaxWidth": "1320px",
+      "desktopHeroHeight": "100svh",
+      "desktopHeroMinHeight": "760px",
+      "desktopHeroMaxHeight": "1100px",
+      "mobileHeroHeight": "980px",
+      "breakpoints": {
+        "wide": "1700px",
+        "tablet": "1050px",
+        "mobile": "700px"
+      },
+      "labColumns": "1fr 1fr",
+      "mobileLab": "stacked",
+      "labRadius": "20px",
+      "mobileLabRadius": "16px",
+      "primaryControlMinHeight": "44px",
+      "heroCharacterMobileInset": "160px -20px 390px -20px",
+      "heroInteractionMobileTop": "535px",
+      "heroStoryMobileBottom": "90px"
+    },
+    "motion": {
+      "heroEntrance": ".9s cubic-bezier(.16,1,.3,1)",
+      "localTransition": ".15s\u2013.18s ease-out",
+      "reducedMotion": true,
+      "pause": true,
+      "lowGraphics": true
+    }
+  },
+  "assets": {
+    "brand": "assets/nytc-logo.jpg",
+    "background": {
+      "path": "assets/moon-garden.jpg",
+      "type": "still raster",
+      "cssFilter": "hue-rotate(35deg) saturate(.75)"
+    },
+    "robot": {
+      "renderer": "Three.js 170",
+      "geometry": "RoundedBoxGeometry",
+      "environment": "RoomEnvironment",
+      "appearance": "Porcelain mechanical head, dark glass visor, emissive capsule eyes/smile, violet hardware, NYTC chest badge, shadows"
+    }
+  },
+  "guardrails": [
+    "Keep light task and printable document surfaces",
+    "Keep mobile controls/story separated with purple scrims",
+    "Preserve original assets and notices",
+    "Preserve pointer, keyboard and button interaction paths",
+    "No full K\u201312 compliance claim"
+  ],
+  "review": {
+    "priorDisposition": "ship",
+    "scope": "Screenshot/CSS review before final robot/theme replacement",
+    "mobileWidthPx": 390,
+    "priorMobileControlStoryOverlap": false,
+    "finalRobotThemeReviewed": false,
+    "exhaustiveValidation": false
+  },
+  "interactive_background": {
+    "raster": "Original moon-garden JPEG remains the base image",
+    "layers": [
+      "pointer and scroll parallax",
+      "65-star depth layer",
+      "click-triggered shooting-star trails"
+    ],
+    "discoveries": [
+      "planet",
+      "stars"
+    ],
+    "accessibility": "Button labels, keyboard/touch actions, shared motion pause and reduced-motion; text works while paused"
+  }
+}
