@@ -7,3 +7,18 @@ html body footer .companion-credits{margin:0!important;padding:0!important;borde
 @media(max-width:600px){header.topbar{padding:6px 16px!important}.compact-footer-brands{column-gap:10px;row-gap:5px}.compact-footer-brands>a{font-size:11px}.compact-footer-brands>a small{font-size:9px}html body footer.public-footer,html body footer.class-partner-footer{padding:8px 0!important;gap:5px!important}.compact-footer-x{display:none}}
 
 .compact-footer-brands>a img.compact-university-logo{width:96px;height:22px;filter:brightness(0) saturate(100%);background:transparent}
+
+/* Compact institutional footer: official-logo burgundy and orange on warm ivory. */
+html body footer.public-footer,html body footer.class-partner-footer{--footer-brand:#77344e;--footer-gold:#db8b2d;--footer-text:#4c3740;background:#fbf6e9!important;background-image:none!important;border-top:2px solid #db8b2d!important;padding:16px 24px!important;margin-top:30px!important;color:var(--footer-text)!important;gap:12px 24px!important}
+html body footer .compact-footer-brands{gap:20px;align-items:center;flex:1;min-width:0}
+html body footer .compact-footer-brands>a{min-height:44px;gap:12px;color:#77344e!important;font-size:14px;line-height:1.45;font-weight:750;padding:2px 0}
+html body footer .compact-footer-brands>a small{font-size:12px;font-weight:500;color:#66565b;line-height:1.5}
+html body footer .compact-footer-brands>a img{width:42px;height:42px;flex-shrink:0;object-fit:contain;border-radius:7px;background:#fbfaf5}
+html body footer .compact-footer-brands>a img.compact-university-logo{box-sizing:content-box;width:108px;height:24px;padding:8px 10px;background:#77344e;border-radius:7px;filter:none}
+html body footer .compact-footer-x{color:#986620;font-size:19px;font-weight:500}
+html body footer .compact-footer-brands>a:hover{text-decoration:underline;text-decoration-color:#bd7624;text-underline-offset:4px}
+html body footer .compact-footer-brands>a:focus-visible,html body footer .companion-credits summary:focus-visible{outline:3px solid #77344e;outline-offset:5px;border-radius:4px}
+html body footer .companion-credits,html body footer .companion-credits summary,html body footer .companion-credits a{color:#66565b!important;font-size:12px!important}
+html body footer .companion-credits summary{min-height:44px!important;cursor:pointer}
+@media(max-width:850px){html body footer .compact-footer-brands{column-gap:16px;row-gap:14px}html body footer .compact-footer-brands>a{font-size:13px}html body footer .compact-footer-brands>a small{font-size:12px}html body footer .compact-footer-x{display:none}}
+@media(max-width:600px){html body footer.public-footer,html body footer.class-partner-footer{padding:14px 16px!important;gap:10px!important}html body footer .compact-footer-brands{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;width:100%}html body footer .compact-footer-brands>a{gap:12px;min-width:0}html body footer .compact-footer-brands>a span{min-width:0;overflow-wrap:anywhere}html body footer .compact-footer-brands>a img.compact-university-logo{width:108px;height:24px}}
