@@ -1,0 +1,10 @@
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1);--motion-fast:160ms;--motion-enter:200ms}
+body.subpage-motion-active.subpage-pointer-input .shell>main button:not(:disabled):not([aria-disabled=true]),body.subpage-motion-active.subpage-pointer-input .shell>main summary{transition:transform var(--motion-fast) var(--ease-out)}
+body.subpage-motion-active.subpage-pointer-input .shell>main button:not(:disabled):not([aria-disabled=true]):active{transform:scale(.985)!important}
+@media(hover:hover) and (pointer:fine){body.subpage-motion-active.subpage-pointer-input .shell>main :is(.lms-module,.proposal-grid>article,.curriculum-units>.card){transition:transform var(--motion-fast) var(--ease-out)}body.subpage-motion-active.subpage-pointer-input .shell>main :is(.lms-module,.proposal-grid>article,.curriculum-units>.card):hover{transform:translateY(-2px)}body.subpage-motion-active.subpage-pointer-input .shell>main summary:hover{transform:translateX(2px)}}
+html[data-motion=off] .shell>main :is(.atlas-art,.culture-art){animation-play-state:paused!important}
+body.has-learning-dialog .shell>main :is(.atlas-art,.culture-art){animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){body .shell>main :is(.atlas-art,.culture-art){animation:none!important}body .shell>main :is(button,summary,.lms-module,.proposal-grid>article,.curriculum-units>.card){transition-duration:0s!important}}
+html[data-motion=off] .shell>main :is(.atlas-art,.culture-art){animation:none!important;transition:none!important}
+html[data-motion=off] .shell>main :is(.lms-module,.proposal-grid>article,.curriculum-units>.card):hover{transform:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){body .shell>main :is(.lms-module,.proposal-grid>article,.curriculum-units>.card):hover{transform:none!important}}
