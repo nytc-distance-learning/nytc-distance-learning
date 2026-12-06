@@ -1,0 +1,2 @@
+/* Load React/Astryx only when the public code-entry form is present. */
+(()=>{const src=new URL('astryx-entry.js?v=astryx1',document.currentScript?.src||document.baseURI).href;let loaded=false;function load(){if(loaded||!document.querySelector('.public-home #loginform'))return;loaded=true;const script=document.createElement('script');script.src=src;script.async=true;document.head.append(script)}document.addEventListener('grayson-render',load);const app=document.getElementById('app');if(app)new MutationObserver(load).observe(app,{childList:true,subtree:true});load()})();

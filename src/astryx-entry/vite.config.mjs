@@ -1,0 +1,3 @@
+import {defineConfig} from 'vite';
+import react from '@vitejs/plugin-react';
+export default defineConfig({define:{'process.env.NODE_ENV':JSON.stringify('production')},plugins:[react(),{name:'shadow-root-token-scope',generateBundle(_options,bundle){for(const file of Object.values(bundle))if(file.type==='asset'&&file.fileName.endsWith('.css'))file.source=String(file.source).replaceAll(':root',':host')}}],build:{lib:{entry:'src/main.jsx',name:'GraysonAstryxEntry',formats:['iife'],fileName:()=> 'astryx-entry.js',cssFileName:'astryx-entry'},outDir:'dist',emptyOutDir:true,sourcemap:false,cssCodeSplit:false}});
