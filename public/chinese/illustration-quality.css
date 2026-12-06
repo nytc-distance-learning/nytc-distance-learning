@@ -1,0 +1,21 @@
+/* Preserve the native 3:2 scene ratio. Never stretch a tile to fill a tall box. */
+.clear-scene{display:block!important;width:100%;max-width:360px!important;aspect-ratio:3/2!important;height:auto!important;min-height:0!important;max-height:none!important;background-size:200% auto!important;background-position:var(--scene-x) var(--scene-y)!important;background-repeat:no-repeat!important;border-radius:14px;flex-shrink:0;filter:none!important;image-rendering:auto!important;pointer-events:none}
+.illustrated-page-banner>.clear-scene{width:100%;max-width:360px!important;margin-inline:auto}
+.culture-feature>.clear-scene{align-self:center;justify-self:center}
+.home-topic-tile>.clear-scene{max-width:none!important}
+.proposal-grid>article>.clear-scene,.curriculum-units>.card>.clear-scene{margin:0 0 16px}
+.curriculum-units>.card>.clear-scene{max-width:320px!important}
+.cooperation-illustrated-directions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;margin:20px 0}
+.cooperation-illustrated-directions article{padding:14px;background:#fffdf5;border:1px solid #ded8c6;border-radius:16px;min-width:0}
+.cooperation-illustrated-directions h3{font-size:16px;line-height:1.6;margin:14px 0 0;color:#2e4850}
+.cooperation-illustrated-directions .clear-scene{max-width:none!important}
+/* Keep one page lead; the React dashboard already contains its own original scene. */
+.astryx-workspace>.illustrated-page-banner{display:none!important}
+@media(max-width:700px){.illustrated-page-banner>.clear-scene{max-width:320px!important}.culture-feature>.clear-scene{max-width:320px!important}}
+
+.proposal-grid>section:has(.cooperation-illustrated-directions){grid-column:1/-1}
+.shell>main{padding-bottom:max(24px,env(safe-area-inset-bottom))}
+@media(prefers-reduced-motion:reduce){.clear-scene{animation:none!important;transform:none!important}}
+html[data-motion=off] .clear-scene{animation:none!important;transform:none!important}
+.illustrated-page-banner{border:1px solid #ded8c6!important;box-shadow:none!important;background:#fffdf6!important;padding:12px!important}
+.home-topic-tile[hidden]{display:none!important}

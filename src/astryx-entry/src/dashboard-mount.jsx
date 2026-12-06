@@ -23,6 +23,6 @@ export function mountDashboard(assetBase){
   old.forEach(n=>n.style.setProperty('display','none','important'));workspace.classList.add('astryx-workspace');
   const navigate=id=>{if(id==='assignments'){filter='all';lmsQuery=''}go(id)},filterWork=s=>{filter=s;lmsQuery='';go('assignments')};
   const onNext=()=>{if(next){currentId=next.id;go('work')}else if(role==='parent')go('portfolio');else if(role==='teacher')go('assignments');else if(practice){const panel=workspace.querySelector('.studio-tabs');panel?.scrollIntoView({block:'start',behavior:'instant'});panel?.querySelector('button')?.focus()}else{studioOverview=false;go('home')}};
-  const root=createRoot(container);entry.root=root;root.render(<DashboardBoundary restore={restore}><Dashboard model={model} onNavigate={navigate} onFilter={filterWork} onNext={onNext} artUrl={new URL('learning-illustrations.jpg?v=illustrations1',assetBase).href}/></DashboardBoundary>);
+  const scene=window.GraysonIllustrations?.entry(window.GraysonIllustrations.pages[role]);const root=createRoot(container);entry.root=root;root.render(<DashboardBoundary restore={restore}><Dashboard model={model} onNavigate={navigate} onFilter={filterWork} onNext={onNext} artUrl={new URL(scene?.src||'illustrations/scene-r.webp',assetBase).href} artIndex={scene?.index||0}/></DashboardBoundary>);
  };
 }
