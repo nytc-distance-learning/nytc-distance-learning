@@ -35,7 +35,7 @@ export const graysonTheme = {
     "--text-heading-1-weight": "var(--font-weight-semibold)",
     "--text-heading-1-leading": "1.4194",
     "--text-heading-2-size": "var(--font-size-xl)",
-    "--text-heading-2-weight": "var(--font-weight-semibold)",
+    "--text-heading-2-weight": 700,
     "--text-heading-2-leading": "1.44",
     "--text-heading-3-size": "var(--font-size-lg)",
     "--text-heading-3-weight": "var(--font-weight-semibold)",
@@ -70,8 +70,8 @@ export const graysonTheme = {
     "--text-display-2-size": "var(--font-size-4xl)",
     "--text-display-2-weight": "var(--font-weight-normal)",
     "--text-display-2-leading": "1.2245",
-    "--text-display-3-size": "var(--font-size-3xl)",
-    "--text-display-3-weight": "var(--font-weight-normal)",
+    "--text-display-3-size": "clamp(1.625rem,2.4vw,2.125rem)",
+    "--text-display-3-weight": 700,
     "--text-display-3-leading": "1.2308",
     "--duration-fast-min": "95ms",
     "--duration-fast": "125ms",
@@ -231,7 +231,10 @@ export const graysonTheme = {
     "--shadow-inset-selected": "inset 0px 0px 0px 2px #3e481d50",
     "--shadow-inset-success": "inset 0px 0px 0px 2px #4d990050",
     "--shadow-inset-warning": "inset 0px 0px 0px 2px #f2c00050",
-    "--shadow-inset-error": "inset 0px 0px 0px 2px #fd000050"
+    "--shadow-inset-error": "inset 0px 0px 0px 2px #fd000050",
+    "--color-learning-line": "light-dark(#d7dfd5, #d7dfd5)",
+    "--color-learning-lead": "light-dark(#fff0bd, #fff0bd)",
+    "--radius-card": "1.25rem"
   },
   components: {
     "heading": {
@@ -336,8 +339,9 @@ export const graysonTheme = {
     },
     "card": {
       "base": {
-        "borderRadius": "var(--radius-page)",
-        "padding": "var(--spacing-3)"
+        "borderRadius": "var(--radius-card)",
+        "padding": "var(--spacing-3)",
+        "borderColor": "var(--color-learning-line)"
       },
       "variant:blue": {
         "--color-text-secondary": "light-dark(#3e481d, #a8bf6a)"
@@ -367,7 +371,8 @@ export const graysonTheme = {
         "--color-text-secondary": "light-dark(#3e481d, #c0cba9)"
       },
       "variant:yellow": {
-        "--color-text-secondary": "light-dark(#4c5924, #c0cba9)"
+        "--color-text-secondary": "light-dark(#4c5924, #c0cba9)",
+        "backgroundColor": "var(--color-learning-lead)"
       },
       "variant:muted": {
         "--color-text-primary": "light-dark(#3e481d, #cdd8b9)",
@@ -376,7 +381,9 @@ export const graysonTheme = {
     },
     "section": {
       "base": {
-        "padding": "var(--spacing-3)"
+        "padding": "var(--spacing-3)",
+        "borderRadius": "var(--radius-card)",
+        "backgroundColor": "var(--color-background-surface)"
       }
     },
     "text-input": {

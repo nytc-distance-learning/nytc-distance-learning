@@ -1,0 +1,23 @@
+/* Existing learning tools remain in flow under the Astryx daily-work summary. */
+.astryx-workspace>#astryx-dashboard{display:block;margin-bottom:28px;min-width:0}
+.astryx-workspace{min-width:0}
+.dashboard-user-home:has(.astryx-workspace) main{padding-top:24px!important}
+.astryx-workspace .lms-columns{gap:24px!important}
+.astryx-workspace .lms-panel{box-shadow:none!important;border-color:#d7dfd5!important;background:#fffef9!important}
+.astryx-workspace .lms-module{background:#fff9e8!important;border-color:#e4dcc8!important}
+.astryx-workspace .lms-module h3{font-size:16px!important;color:#2e4850!important}
+.astryx-workspace .lms-work-row{padding-block:16px!important;border-bottom-color:#e0e5da!important}
+.astryx-workspace .lms-side .lms-panel{background:#edf3e8!important}
+.astryx-workspace .lms-module-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.astryx-workspace .lms-module>.module-illustration{max-height:150px;aspect-ratio:3/2}
+.astryx-workspace .dashboard-phrase{margin-bottom:24px!important;background:#e5f0f3!important;border-color:#bed3d6!important}
+.astryx-workspace .lms-section-title h2{font-size:21px!important}
+.studio.astryx-workspace{max-width:1240px;margin-inline:auto}
+.studio.astryx-workspace .studio-tabs{scroll-margin-top:24px}
+@media(max-width:700px){.astryx-workspace>#astryx-dashboard{margin-bottom:22px}.astryx-workspace .lms-module>.module-illustration{max-height:120px}}
+@media(max-width:370px){.astryx-workspace .lms-module-grid{grid-template-columns:1fr!important}}
+
+.shell>main:has(.astryx-workspace)>.studio-back{display:none}
+
+/* Do not animate an empty command panel across the page during navigation. */
+.lx-tools .u046.is-closed .u046-pal{height:56px;clip-path:inset(0 round 28px);transition:none}
