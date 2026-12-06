@@ -1,0 +1,13 @@
+.atlas-art{display:block;aspect-ratio:3/2;background-image:url('learning-illustrations.jpg?v=illustrations1');background-size:400% 400%;background-position:var(--art-x) var(--art-y);background-repeat:no-repeat;border-radius:14px;pointer-events:none;flex-shrink:0}
+.atlas-art[data-atlas="1"]{background-image:url('classroom-illustrations.jpg?v=illustrations1')}.atlas-art[data-atlas="2"]{background-image:url('topic-illustrations.jpg?v=illustrations1')}
+.lms-module>.module-illustration{width:100%;margin:0 0 14px;border-radius:12px}.dashboard-user-home .lms-module{min-height:0!important}.curriculum-units>.card>.unit-illustration{width:100%;max-width:420px;margin:0 0 18px}
+.lms-shortcuts>button>.shortcut-illustration{width:64px;border-radius:9px}.lms-shortcuts>button:has(.shortcut-illustration)>svg{display:none}.lms-shortcuts>button:has(.shortcut-illustration){flex-wrap:wrap!important;gap:8px!important}.lms-shortcuts>button:has(.shortcut-illustration)>span:not(.atlas-art){flex:1;min-width:75px}
+.lms-metrics>div>.status-illustration{width:64px;border-radius:10px}.lms-metrics>div:has(.status-illustration){flex-wrap:wrap!important;gap:8px!important}
+.lms-panel>.panel-illustration{float:right;width:110px;margin:0 0 12px 14px}.lms-panel:has(>.panel-illustration):after{content:'';display:block;clear:both}
+.lms-work-row>.work-illustration{width:72px;border-radius:10px}.lms-work-row:has(.work-illustration)>.lms-work-icon{display:none}
+.proposal-grid>article>.topic-illustration{width:100%;margin-bottom:16px}
+.illustrated-page-banner{display:flex!important;align-items:center;justify-content:center;width:100%;max-height:none!important;min-height:0!important;padding:14px!important;background:#fff8e9;border:1px solid #e0d6bd;border-radius:20px;box-sizing:border-box;overflow:hidden;margin:18px 0 24px!important}
+.illustrated-page-banner>.page-illustration{width:min(100%,300px);border-radius:14px}.dashboard-user-home .lms-workspace>.illustrated-page-banner{max-height:none!important}
+@media(max-width:700px){.lms-shortcuts>button>.shortcut-illustration{width:54px}.lms-metrics>div>.status-illustration{width:48px}.lms-panel>.panel-illustration{width:88px}.lms-work-row>.work-illustration{width:58px}.illustrated-page-banner{padding:10px!important}.illustrated-page-banner>.page-illustration{width:min(100%,240px)}}
+@media(max-width:390px){.lms-shortcuts>button>.shortcut-illustration{width:100%;max-width:115px}.lms-metrics>div>.status-illustration{width:44px}.lms-work-row>.work-illustration{width:48px}}
+.atlas-art[data-atlas="2"]{aspect-ratio:4/3}
