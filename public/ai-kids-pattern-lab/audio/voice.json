@@ -1,0 +1,11 @@
+{
+  "engine": "Kokoro-82M via kokoro-onnx",
+  "voice": "af_heart",
+  "locale": "en-US",
+  "speed": 1.06,
+  "model": "kokoro-v1.0.int8.onnx",
+  "model_license": "Apache-2.0",
+  "runtime_license": "MIT",
+  "configuration_source": "NYTC course video audio-neural/voice.json",
+  "script_note": "New conversational narration; not a cloned individual voice."
+}

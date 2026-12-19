@@ -1,0 +1,22 @@
+export function createInteractiveBackground(hero,{onDiscover=()=>{}}={}){
+ const landscape=hero.querySelector('.hero-landscape'),canvas=hero.querySelector('.interactive-sky'),ctx=canvas.getContext('2d');
+ let width=1,height=1,ratio=1,enabled=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=true,disposed=false,raf=0,targetX=0,targetY=0,x=0,y=0,scroll=0,clock=0,previous=0;
+ const stars=Array.from({length:65},(_,i)=>({x:((i*73+19)%997)/997,y:((i*137+31)%601)/1000,size:i%6===0?1.4:.65,depth:.3+(i%5)*.16})),trails=[];
+ function draw(now){raf=0;if(disposed||!visible)return;clock=now*.001;const easing=enabled?.07:1;x+=(targetX-x)*easing;y+=(targetY-y)*easing;
+ landscape.style.transform=enabled?`translate3d(${x*-15}px,${y*-10+scroll*20}px,0) scale(1.055)`:'scale(1.055)';
+ ctx.clearRect(0,0,width,height);for(const star of stars){const sx=star.x*width+x*star.depth*22,sy=star.y*height+y*star.depth*15+scroll*star.depth*25;const alpha=enabled?.45+Math.sin(clock*.8+star.x*20)*.18:.5;ctx.fillStyle=`rgba(245,234,255,${alpha})`;ctx.beginPath();ctx.arc(sx,sy,star.size,0,Math.PI*2);ctx.fill();}
+ for(let i=trails.length-1;i>=0;i--){const t=trails[i],age=(now-t.start)/1000;if(age>1.1){trails.splice(i,1);continue;}const progress=enabled?age/.8:0,tx=t.x+progress*120,ty=t.y+progress*65,alpha=Math.max(0,1-age/1.1);const gradient=ctx.createLinearGradient(tx-65,ty-32,tx,ty);gradient.addColorStop(0,'rgba(234,217,255,0)');gradient.addColorStop(1,`rgba(255,250,255,${alpha})`);ctx.strokeStyle=gradient;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(tx-65,ty-32);ctx.lineTo(tx,ty);ctx.stroke();}
+ if(enabled||trails.length)raf=requestAnimationFrame(draw);
+ }
+ function request(){if(!raf&&visible&&!disposed)raf=requestAnimationFrame(draw);}
+ function resize(){width=hero.clientWidth;height=hero.clientHeight;ratio=Math.min(devicePixelRatio,1.5);canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);ctx.setTransform(ratio,0,0,ratio,0,0);request();}
+ function move(e){if(!enabled)return;targetX=(e.clientX/width-.5)*2;targetY=((e.clientY+window.scrollY)/height-.5)*2;request();}
+ function leave(){targetX=targetY=0;request();}
+ function scrolled(){scroll=Math.min(window.scrollY/height,1);request();}
+ function click(e){if(e.target.closest('a,button,#hero-scene'))return;const rect=hero.getBoundingClientRect();trails.push({x:e.clientX-rect.left,y:e.clientY-rect.top,start:performance.now()});onDiscover('You found a shooting-star effect! Move around the sky to explore its layers.');request();}
+ function discover(e){const b=e.target.closest('[data-discovery]');if(!b)return;const messages={planet:'You found the moon garden! Imagine teaching Pip to sort space objects. Which features would help it tell a planet from a star?',stars:'Move around the sky: nearby layers shift more than distant ones. That depth effect is called parallax.'};onDiscover(messages[b.dataset.discovery]);hero.querySelectorAll('[data-discovery]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));if(enabled){const rect=b.getBoundingClientRect();trails.push({x:rect.left+rect.width/2,y:rect.top+window.scrollY+rect.height/2,start:performance.now()});}request();}
+ const observer=new ResizeObserver(resize);observer.observe(hero);const intersection=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting&&!document.hidden;if(!visible&&raf){cancelAnimationFrame(raf);raf=0;}else request();});intersection.observe(hero);
+ function visibility(){visible=!document.hidden&&hero.getBoundingClientRect().bottom>0;if(!visible&&raf){cancelAnimationFrame(raf);raf=0;}else request();}
+ hero.addEventListener('pointermove',move,{passive:true});hero.addEventListener('pointerleave',leave);hero.addEventListener('click',click);hero.querySelector('.background-discoveries').addEventListener('click',discover);window.addEventListener('scroll',scrolled,{passive:true});document.addEventListener('visibilitychange',visibility);resize();
+ return{setMotion(v){enabled=v;if(!v){targetX=targetY=x=y=scroll=0;trails.length=0;if(raf)cancelAnimationFrame(raf);raf=0;}request();},dispose(){disposed=true;if(raf)cancelAnimationFrame(raf);observer.disconnect();intersection.disconnect();hero.removeEventListener('pointermove',move);hero.removeEventListener('pointerleave',leave);hero.removeEventListener('click',click);window.removeEventListener('scroll',scrolled);document.removeEventListener('visibilitychange',visibility);}};
+}
