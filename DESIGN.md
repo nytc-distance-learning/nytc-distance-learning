@@ -21,7 +21,7 @@ Institution logos, UI icons and existing videos are not instructional illustrati
 Retain the requested softly beveled 3D navigation, real native page buttons, aria-current and pointer/focus/press feedback. Disable movement for both the app motion-off setting and prefers-reduced-motion. Mobile uses a native navigation disclosure. Decorative illustration never intercepts controls.
 
 ## Publication and product boundaries
-Publish all site changes to both docs/chinese and public/chinese, official and test routes. Official keeps code entry; test defaults to teacher preview. Preserve bilingual behavior and all three role workflows. Records remain browser-local; no invented backend, student records or testimonials. Never publish learner storage. Header has no institution logos; compact footer keeps linked bilingual institutional artwork.
+Publish all site changes to both docs/chinese and public/chinese, official and test routes. Official keeps code entry; test defaults to teacher preview. Default to English on login and in all three roles, including previews. Keep a manual language choice for the current tab. Preserve bilingual Mandarin lesson content and all role workflows. Records remain browser-local; no invented backend, student records or testimonials. Never publish learner storage. The entry and classroom headers show the Grayson and Jiangxi Normal University marks, linked bilingual names and a multiplication sign between them. The compact footer retains the linked partner artwork.
 
 
 ## Learning Adventures motion

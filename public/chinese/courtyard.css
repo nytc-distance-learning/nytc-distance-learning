@@ -21,8 +21,6 @@
   display:flex!important;align-items:center;gap:clamp(12px,1.9vw,30px)!important;padding:12px clamp(18px,4vw,60px)!important;
   margin:0 auto;flex-wrap:wrap;max-width:1392px!important;justify-content:flex-end!important;border:0!important
 }
-#app .public-links .garden-name {color:var(--ink);font-size:clamp(19px,1.75vw,26px);line-height:1.35;letter-spacing:.04em;margin-right:auto;font-weight:900}
-#app .public-links .garden-name:after {content:"";display:block;height:7px;margin-top:4px;background:var(--lattice-art) repeat-x left/auto 100%}
 #app .public-home.welcome-storybook .public-links :is(a,.langbtn) {
   min-height:44px;display:inline-flex!important;align-items:center;font-size:14px!important;line-height:1.4;
   text-decoration:none;color:var(--ink)!important;font-weight:700!important;white-space:normal;text-align:center
@@ -167,10 +165,7 @@ html body #app .shell main>.headline {background:var(--paper)!important;border-r
 }
 @media(max-width:940px){
   #app .public-home.welcome-storybook .public-links{justify-content:center!important}
-  #app .public-links .garden-name{flex:1 1 auto;font-size:20px}
-  #app .public-links .garden-name:after{max-width:126px}
   #app .public-links .langbtn{order:-1}
-  #app .public-links .garden-name{order:-2}
   #app .public-home.welcome-storybook .public-links a:not(.public-enter,.public-demo-tab){order:2}
   #app .pattern-picks{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 }
@@ -190,7 +185,6 @@ html body #app .shell main>.headline {background:var(--paper)!important;border-r
 }
 @media(max-width:700px){
   #app .public-home.welcome-storybook .public-links{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;padding:10px 16px 14px!important}
-  #app .public-links .garden-name{font-size:18px;letter-spacing:0}
   #app .public-links .langbtn{justify-self:end}
   #app .public-home.welcome-storybook .public-links a:not(.public-enter,.public-demo-tab){display:none!important}
   #app .public-home .mobile-links{display:block;grid-column:1/-1;order:3}
@@ -339,5 +333,77 @@ html body #app .learning-sidebar.sidebar-refined .sidebar-mobile-toggle{
   #app .public-home.welcome-storybook .kids-hero,#app .shell>main,html body:has(.learning-sidebar) #app .shell>main.learning-main{
     background-size:455px 294px!important
   }
+}
+
+
+/* Shared bilingual signature. Both links use the original institutional marks. */
+#app .partner-signature{
+  display:flex;align-items:center;gap:clamp(12px,1.2vw,20px);
+  flex:0 0 auto;max-width:100%;min-width:0;line-height:1.2;text-align:left
+}
+#app .partner-signature>a{
+  display:inline-flex;align-items:center;justify-content:flex-start;gap:10px;min-width:0;min-height:48px;
+  color:var(--ink)!important;text-decoration:none;border-radius:8px;white-space:normal;letter-spacing:normal
+}
+#app .partner-mark{position:relative;display:block;width:48px;aspect-ratio:1;flex:none;overflow:hidden;border-radius:50%}
+#app .partner-signature .partner-mark img{
+  display:block!important;position:absolute;inset:0;width:100%;height:100%;max-width:none;
+  object-fit:cover;object-position:left center;pointer-events:none;border:0;border-radius:0;box-shadow:none
+}
+/* The SVG supplies the white seal on the left of the university wordmark. */
+#app .partner-jiangxi .partner-mark{background:#8b1029;box-shadow:0 0 0 1px #8b1029}
+#app .partner-grayson .partner-mark img{width:140%;height:140%;inset:-14% auto auto -25%;object-position:center}
+#app .partner-text{display:grid;gap:4px;min-width:0;text-wrap:balance}
+#app .partner-text strong{font-size:17px;line-height:1.28;font-weight:800;letter-spacing:.025em}
+#app .partner-text small{font:600 12px/1.32 system-ui,sans-serif;color:#334155}
+#app .partner-cross{font:500 23px/1 system-ui,sans-serif;color:var(--slate);flex:none}
+#app .partner-signature>a:hover strong{text-decoration:underline;text-decoration-color:var(--porcelain);text-underline-offset:4px}
+#app .partner-signature>a:focus-visible{outline:3px solid var(--porcelain);outline-offset:4px}
+html body #app>header.topbar:has(.partner-signature){
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  height:auto!important;min-height:0!important;gap:10px 18px!important;flex-wrap:wrap!important;
+  padding:14px clamp(18px,3vw,44px)!important;background:white!important
+}
+#app>header.topbar:has(.partner-signature)>.row{margin-left:auto;min-width:0;max-width:100%}
+#app .public-home .entry-masthead{
+  display:flex;align-items:center;justify-content:space-between;gap:14px 22px;max-width:1512px;margin:auto;
+  background:#fff;padding:14px clamp(18px,2.5vw,42px)
+}
+#app .public-home.welcome-storybook .entry-masthead .public-links{
+  margin:0!important;min-width:0!important;max-width:none!important;padding:0!important;
+  gap:8px clamp(10px,1.1vw,20px)!important
+}
+@media(min-width:701px){
+  #app .public-home .entry-masthead{flex-wrap:wrap;gap:10px;position:relative}
+  #app .public-home.welcome-storybook .entry-masthead .public-links{width:100%;justify-content:space-between!important;flex-wrap:nowrap;gap:6px 10px!important}
+  #app .public-home .entry-masthead .public-links .langbtn{position:absolute;right:24px;top:16px}
+  #app .public-home .entry-masthead .public-links a[href]{order:0}
+  #app .public-home.welcome-storybook .entry-masthead .public-links a[href]{font-size:clamp(12px,1.4vw,14px)!important}
+}
+@media(max-width:940px){
+  #app .entry-masthead .public-links a[href]{min-width:0;justify-content:center;text-wrap:balance}
+  #app .public-home.welcome-storybook .entry-masthead .public-links :is(.public-demo-tab,.public-enter){padding-inline:10px!important;flex-shrink:1}
+  #app .partner-signature{gap:12px}
+  #app .partner-text strong{font-size:16px}
+  #app .partner-text small{font-size:12px}
+  #app .partner-signature>a{gap:8px}
+  #app .partner-mark{width:43px}
+}
+@media(max-width:700px){
+  #app .public-home .entry-masthead{display:block;padding:12px 16px 2px}
+  #app .public-home.welcome-storybook .entry-masthead .public-links{margin-top:10px!important;gap:4px 10px!important}
+  #app .public-home .entry-masthead .public-links .langbtn{order:2;justify-self:center}
+  #app .public-home .entry-masthead .public-links .mobile-links{order:1;grid-column:auto}
+  html body #app>header.topbar:has(.partner-signature){padding:12px 16px 6px!important;gap:6px!important;flex-direction:column!important;align-items:stretch!important}
+  #app>header.topbar:has(.partner-signature)>.row{width:100%;justify-content:space-between}
+}
+@media(max-width:560px){
+  #app .partner-signature{display:grid;width:100%;grid-template-columns:minmax(0,1.14fr) 18px minmax(0,1fr);gap:4px;align-items:start;text-align:center}
+  #app .partner-signature>a{flex-direction:column;gap:6px;justify-content:flex-start;text-align:center}
+  #app .partner-text{gap:3px}
+  #app .partner-text strong{font-size:clamp(14px,3.8vw,16px);letter-spacing:0}
+  #app .partner-text small{font-size:12px;line-height:1.22}
+  #app .partner-mark{width:38px}
+  #app .partner-cross{align-self:center;font-size:21px}
 }
 

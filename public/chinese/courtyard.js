@@ -62,10 +62,13 @@
     if(!home || home.hasAttribute('data-courtyard')) return;
     home.dataset.courtyard = '';
     const links = home.querySelector('.public-links');
-    const title = document.createElement('strong');
-    title.className='garden-name';
-    title.textContent=L('格行中文课堂','Grayson Chinese');
-    links.prepend(title);
+    const signature = app.querySelector('.topbar .partner-signature');
+    if (signature) {
+      const masthead = document.createElement('header');
+      masthead.className = 'entry-masthead';
+      links.before(masthead);
+      masthead.append(signature,links);
+    }
     const language = app.querySelector('.topbar .langbtn');
     if(language) links.append(language);
     const enter = links.querySelector('.public-enter');
