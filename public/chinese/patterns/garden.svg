@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 120" width="120" height="120">
 <defs>
  <g id="tree">
-   <path d="M9 68C0 68 2 54 9 54C3 43 19 34 24 47Q36 45 34 58V71Z" fill="#E4ECFC"/>
-   <path d="M9 71Q4 60 14 59C15 49 28 51 28 57Q39 54 40 66L16 75Z" fill="#2563EB"/>
+   <path d="M9 68C0 68 2 54 9 54C3 43 19 34 24 47Q36 45 34 58V71Z" fill="#2DD4BF"/>
+   <path d="M9 71Q4 60 14 59C15 49 28 51 28 57Q39 54 40 66L16 75Z" fill="#0D9488"/>
    <path d="M17 63L20 69L26 60" stroke="#FFFFFF" stroke-width="2.2" fill="none"/>
  </g>
 </defs>
@@ -11,14 +11,14 @@
   <path fill="#FFFFFF" d="M5 21Q7 14 13 17C16 9 26 10 29 17Q36 15 38 21Z" stroke-width="2"/>
   <use xlink:href="#tree"/><use xlink:href="#tree" transform="translate(120) scale(-1 1)"/>
   <rect x="34" y="33" width="52" height="30" fill="#FFFFFF"/>
-  <path d="M41 34H79V62H41Z" fill="#E4ECFC"/>
+  <path d="M41 34H79V62H41Z" fill="#2DD4BF"/>
   <path d="M48 56V48Q60 30 72 48V56Z" fill="#FFFFFF"/>
   <path d="M28 33L36 43H43L49 38H71L77 43H84L92 33" fill="#F59E0B"/>
   <path fill="#F59E0B" d="M56 11L60 3L64 11V17H56Z"/>
   <path fill="#2563EB" d="M60 12C51 22 32 31 20 24Q23 37 41 37H79Q97 37 100 24C88 31 69 22 60 12Z"/>
   <path d="M60 20V31M54 24L46 31M66 24L74 31" stroke="#FFFFFF" stroke-width="2.2"/>
   <path d="M5 79Q60 25 115 79V94H93Q60 54 27 94H5Z" fill="#FFFFFF"/>
-  <path d="M11 80L10 85H23L25 79H13M109 80L110 85H97L95 79H107" fill="#E4ECFC" stroke="none"/>
+  <path d="M11 80L10 85H23L25 79H13M109 80L110 85H97L95 79H107" fill="#2DD4BF" stroke="none"/>
   <path d="M5 76Q60 21 115 76V81Q60 31 5 81Z" fill="#F59E0B"/>
   <path d="M20 70V57M37 60V47M60 55V42M83 60V47M100 70V57M10 68Q60 23 110 68" fill="none"/>
   <path fill="#2563EB" d="M19 94Q60 39 101 94H92Q60 55 28 94Z"/>

@@ -3,7 +3,7 @@
 function studentPreviewUrl(){
  const base=new URL(document.baseURI);
  const target=base.pathname.includes('/chinese/')?new URL('homepage/test/',base):new URL(location.pathname,location.origin);
- target.search='?demo=student&v=courtyard1';
+ target.search='?demo=student&v=festival2';
  return target.href;
 }
 window.graysonStudentPreview=studentPreviewUrl;

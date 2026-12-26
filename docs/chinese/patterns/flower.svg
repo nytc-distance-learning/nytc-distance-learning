@@ -6,9 +6,9 @@
     <path d="M0 -24L0 -35" fill="none" stroke-width="2"/>
   </g>
   <g id="petal">
-    <path fill="#2563EB" d="M0 -8C-8 -15 -22 -28 -15 -36C-10 -42 -4 -40 0 -36C4 -40 10 -42 15 -36C22 -28 8 -15 0 -8Z"/>
+    <path fill="#DC2626" d="M0 -8C-8 -15 -22 -28 -15 -36C-10 -42 -4 -40 0 -36C4 -40 10 -42 15 -36C22 -28 8 -15 0 -8Z"/>
     <path stroke="none" fill="#FFFFFF" d="M0 -15Q-19 -39 0 -29Q19 -39 0 -15Z"/>
-    <circle cy="-24" r="3" stroke="none" fill="#2563EB"/>
+    <circle cy="-24" r="3" stroke="none" fill="#DC2626"/>
   </g>
 </defs>
 <g transform="translate(60 60)" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">

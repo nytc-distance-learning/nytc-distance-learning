@@ -41,7 +41,7 @@
     motifs.forEach(([name,zh,pinyin,en],i) => {
       const b = document.createElement('button');
       b.type='button';
-      b.innerHTML = '<img width="84" height="84" decoding="async" src="patterns/'+name+'.svg" alt=""><b lang="zh-CN">'+zh+
+      b.innerHTML = '<img width="84" height="84" decoding="async" src="patterns/'+name+'.svg?v=festival2" alt=""><b lang="zh-CN">'+zh+
         '</b><small lang="zh-Latn">'+pinyin+'</small>'+L('', '<small>'+en+'</small>');
       b.addEventListener('click', () => select(i));
       picks.append(b);

@@ -1,63 +1,207 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 360" width="480" height="360">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="650" height="420" viewBox="0 0 650 420">
 <defs>
-  <path id="cloud" d="M0 0C-5 -6 1 -13 8 -10C13 -23 30 -21 31 -9C39 -14 48 -6 42 0ZM15 -5C9 -12 22 -17 22 -9"/>
-  <path id="spark" d="M0 -6Q1 -1 6 0Q1 1 0 6Q-1 1 -6 0Q-1 -1 0 -6Z"/>
-  <path id="leaf" d="M0 0Q-18 -3 -17 -17Q0 -15 0 0Q2 -17 16 -16Q14 -2 0 0Z"/>
-  <path id="petal" d="M0 -7Q-18 -26 0 -23Q18 -26 0 -7Z"/>
+<path id="spark" d="M0 -9Q2 -2 9 0Q2 2 0 9Q-2 2 -9 0Q-2 -2 0 -9" fill="#F59E0B"/>
+<path id="cloud" d="M0 0C-12 -11 3 -20 13 -15C22 -36 45 -30 46 -14C60 -22 77 -5 63 0ZM22 -5C11 -15 35 -24 36 -11" fill="white" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+<g id="motif-lion"><defs>
+  <g id="lion-ear">
+    <path fill="#F59E0B" d="M31 31Q22 11 7 18Q1 26 7 38L15 44Z"/>
+    <path fill="#FFFFFF" d="M21 31Q14 19 10 25Q8 29 15 36Z"/>
+  </g>
+  <g id="lion-eye">
+    <path fill="#FFFFFF" d="M50 43C45 29 23 25 13 36S5 59 17 68Q33 80 51 62Z"/>
+    <circle cx="32" cy="51" r="16" fill="#F59E0B"/>
+    <circle cx="34" cy="52" r="11" fill="#0F172A"/>
+    <g fill="#FFFFFF" stroke="none"><circle cx="30" cy="48" r="4.8"/><circle cx="38" cy="55" r="2.4"/></g>
+    <path fill="#FFFFFF" d="M48 39C41 32 32 36 26 31Q13 30 9 42Q1 30 14 25C14 17 27 16 31 22C44 15 56 25 48 39Z"/>
+    <path fill="none" stroke="#DC2626" d="M18 28Q29 22 37 28Q42 31 43 27"/>
+    <path fill="#F59E0B" d="M23 70Q13 63 7 70Q2 79 15 82Q14 90 25 90L39 77Z"/>
+    <path stroke="#FFFFFF" fill="none" d="M18 75Q12 70 11 75Q13 79 20 78"/>
+  </g>
+  <g id="lion-silk">
+    <path fill="#F59E0B" d="M25 88L20 104L26 102L28 107L34 93Z"/>
+    <circle cx="29" cy="90" r="4" fill="#FFFFFF"/>
+  </g>
 </defs>
-<g stroke="#2563EB" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" opacity=".115">
-  <g transform="translate(55 50) rotate(-10)">
-    <path d="M-17 15Q-30 11 -25 -8Q-33 -24 -17 -19Q-7 -27 0 -25Q7 -27 17 -19Q33 -24 25 -8Q30 11 17 15L13 20Q0 29 -13 20ZM-17 14Q0 20 17 14M-21 -10Q-16 -19 -7 -12M21 -10Q16 -19 7 -12M-6 2Q0 -2 6 2L0 9ZM0 -19L5 -14L0 -9L-5 -14Z"/>
-    <circle cx="-13" cy="0" r="9"/><circle cx="13" cy="0" r="9"/>
-    <circle cx="12" cy="0" r="4"/><circle cx="-12" cy="0" r="4"/>
+<g fill="#DC2626" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <use xlink:href="#lion-ear"/><use xlink:href="#lion-ear" transform="translate(120) scale(-1 1)"/>
+  <path fill="#F59E0B" d="M52 18Q51 8 60 3Q69 8 68 18Z"/>
+  <path d="M13 54Q10 21 47 16Q60 7 73 16Q110 21 107 54L96 79L77 88H43L24 79Z"/>
+  <path fill="#FFFFFF" d="M36 84Q22 100 40 102Q35 111 50 109Q61 125 70 109Q85 111 80 102Q98 100 84 84Z"/>
+  <path d="M48 99L51 104M60 100V110M72 99L69 104" fill="none" stroke="#DC2626"/>
+  <use xlink:href="#lion-silk"/><use xlink:href="#lion-silk" transform="translate(120) scale(-1 1)"/>
+  <path fill="#F59E0B" d="M60 20C39 23 43 37 60 46C77 37 81 23 60 20Z"/>
+  <path fill="#FFFFFF" d="M60 26L66 31L60 37L54 31Z"/>
+  <use xlink:href="#lion-eye"/><use xlink:href="#lion-eye" transform="translate(120) scale(-1 1)"/>
+  <path d="M27 74Q21 91 45 96Q60 100 75 96Q99 91 93 74Z"/>
+  <path fill="#FFFFFF" d="M32 78Q35 91 60 91Q85 91 88 78Z"/>
+  <path fill="none" stroke-width="2" d="M48 88L49 81M60 90V81M72 88L71 81"/>
+  <path fill="#FFFFFF" d="M60 60C53 63 45 58 37 64C21 62 18 75 29 80Q35 84 42 79Q51 85 60 80Q69 85 78 79Q85 84 91 80C102 75 99 62 83 64C75 58 67 63 60 60Z"/>
+  <path fill="none" stroke="#DC2626" d="M35 75Q30 74 33 70Q38 67 43 72M85 75Q90 74 87 70Q82 67 77 72"/>
+  <path fill="#F59E0B" d="M60 55C46 43 40 65 52 65Q60 76 68 65C80 65 74 43 60 55Z"/>
+  <path fill="none" d="M52 58L55 60M68 58L65 60"/>
+</g></g>
+<g id="motif-porcelain"><defs>
+  <path id="porcelain-body" d="M39 9Q56 30 34 41C7 55 13 85 37 106H83C107 85 113 55 86 41Q64 30 81 9Z"/>
+  <clipPath id="porcelain-v"><use xlink:href="#porcelain-body"/></clipPath>
+  <path id="porcelain-petal" d="M0 -5C-15 -17 -6 -23 0 -19C6 -23 15 -17 0 -5Z"/>
+  <g id="porcelain-leaf">
+    <path d="M38 75Q29 55 23 67C18 79 33 84 31 71M34 85Q39 79 31 74M40 64Q31 55 22 59" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+    <path d="M35 63Q28 52 20 52Q26 64 35 63ZM37 77Q42 83 42 90Q36 86 37 77Z"/>
   </g>
-  <use xlink:href="#cloud" x="125" y="88"/>
-  <use xlink:href="#spark" x="185" y="26"/>
-  <g transform="translate(262 55) rotate(12)">
-    <path d="M-12 -22H12Q2 -13 13 -7Q27 4 12 23H-12Q-27 4 -13 -7Q-2 -13 -12 -22ZM-7 -13H7M-12 -7Q0 -3 12 -7M-14 19Q0 22 14 19"/>
-    <g transform="translate(0 7) scale(.43)" stroke-width="3.8">
-      <circle r="6"/>
-      <use xlink:href="#petal" transform="rotate(0)"/>
-<use xlink:href="#petal" transform="rotate(60)"/>
-<use xlink:href="#petal" transform="rotate(120)"/>
-<use xlink:href="#petal" transform="rotate(180)"/>
-<use xlink:href="#petal" transform="rotate(240)"/>
-<use xlink:href="#petal" transform="rotate(300)"/>
+</defs>
+<g stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="34" y="103" width="52" height="11" rx="4" fill="#2563EB"/>
+  <use xlink:href="#porcelain-body" fill="#FFFFFF"/>
+  <g clip-path="url(#porcelain-v)" stroke="#2563EB">
+    <path fill="#E4ECFC" stroke="none" d="M42 14Q62 32 39 45C13 61 28 94 51 108H25V10ZM100 53Q96 100 49 107H104Z"/>
+    <path fill="#2563EB" d="M33 15Q60 22 87 15V21Q60 29 33 21ZM31 33Q60 39 89 33V38Q60 45 31 38ZM22 91Q60 99 98 91V95Q60 104 22 95Z"/>
+    <path fill="none" d="M40 28Q60 33 80 28M23 41Q60 49 97 41M25 101Q60 107 95 101" stroke-width="2"/>
+    <g transform="translate(60 70)" stroke="none" fill="#2563EB">
+    <use xlink:href="#porcelain-petal" transform="rotate(0)"/>
+<use xlink:href="#porcelain-petal" transform="rotate(45)"/>
+<use xlink:href="#porcelain-petal" transform="rotate(90)"/>
+<use xlink:href="#porcelain-petal" transform="rotate(135)"/>
+<use xlink:href="#porcelain-petal" transform="rotate(180)"/>
+<use xlink:href="#porcelain-petal" transform="rotate(225)"/>
+<use xlink:href="#porcelain-petal" transform="rotate(270)"/>
+<use xlink:href="#porcelain-petal" transform="rotate(315)"/>
+    <circle r="8.5" fill="#FFFFFF"/><circle r="6"/><circle r="3" fill="#FFFFFF"/>
     </g>
+    <g fill="#2563EB" stroke="none"><use xlink:href="#porcelain-leaf"/><use xlink:href="#porcelain-leaf" transform="translate(120) scale(-1 1)"/></g>
   </g>
-  <use xlink:href="#leaf" transform="translate(354 80) rotate(28)"/>
-  <use xlink:href="#cloud" x="415" y="44"/>
-  <use xlink:href="#spark" x="59" y="128"/>
-  <g transform="translate(137 167) rotate(27)">
-    <path d="M-4 -25H4V-10C4 1 17 1 17 13C17 34 -17 34 -17 13C-17 1 -4 1 -4 -10ZM-9 17H9M-8 -21H8M-8 -15H8M-4 -25L-9 -31H2L4 -25M-2 -11V17M2 -11V17M-8 5H8"/>
+  <use xlink:href="#porcelain-body" fill="none"/>
+  <path fill="#2563EB" d="M37 10Q60 14 83 10L86 6Q60 1 34 6Z"/>
+  <path d="M43 7Q60 5 77 7" stroke="#FFFFFF" stroke-width="1.8" fill="none"/>
+</g></g>
+<g id="motif-knot"><defs>
+  <path id="knot-cord" d="M-15 -15H15C38 -15 38 -5 15 -5H-15C-37 -5 -37 5 -15 5H15C38 5 38 15 15 15H-15C-35 15 -35 -15 -15 -15Z"/>
+  <path id="knot-over" d="M-15 -19V-11 M-15 1V9 M-5 -9V-1 M-5 11V19 M5 -19V-11 M5 1V9 M15 -9V-1 M15 11V19"/>
+</defs>
+<g stroke="#0F172A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#DC2626" d="M60 28C28 6 51 1 57 5L60 9L63 5C69 1 92 6 60 28Z"/>
+  <path fill="#FFFFFF" d="M60 21Q46 10 56 11L60 15L64 11Q74 10 60 21Z" stroke-width="1.9"/>
+  <path fill="#DC2626" d="M32 45C11 21 0 52 19 53Q26 53 32 45ZM88 45C109 21 120 52 101 53Q94 53 88 45Z"/>
+  <path fill="#FFFFFF" d="M24 45Q13 36 14 45Q15 51 24 45ZM96 45Q107 36 106 45Q105 51 96 45Z" stroke-width="2"/>
+  <path fill="#F59E0B" d="M56 68L52 79L60 87L68 79L64 68Z"/>
+  <path fill="#DC2626" d="M56 84C46 89 55 105 41 110Q54 121 60 112Q66 121 79 110C65 105 74 89 64 84Z"/>
+  <path fill="none" stroke-width="1.8" d="M60 93V112M55 93Q56 107 50 111M65 93Q64 107 70 111"/>
+  <rect x="52" y="82" width="16" height="7" rx="3.5" fill="#FFFFFF"/>
+  <g transform="translate(60 45) rotate(45)" fill="none" stroke-linecap="butt" stroke-width="8.5">
+    <use xlink:href="#knot-cord"/><use xlink:href="#knot-cord" stroke="#DC2626" stroke-width="4.5"/>
+    <use xlink:href="#knot-cord" transform="rotate(-90)"/><use xlink:href="#knot-cord" transform="rotate(-90)" stroke="#F59E0B" stroke-width="4.5"/>
+    <use xlink:href="#knot-over" transform="rotate(90)"/><use xlink:href="#knot-over" transform="rotate(90)" stroke="#DC2626" stroke-width="4.5"/>
   </g>
-  <use xlink:href="#spark" x="226" y="154"/>
-  <use xlink:href="#cloud" x="277" y="186"/>
-  <g transform="translate(400 151)">
-    <path d="M0 -14C-16 -33 16 -33 0 -14L14 0C33 -16 33 16 14 0L0 14C-16 33 16 33 0 14L-14 0C-33 16 -33 -16 -14 0ZM-7 -7Q-27 -27 -7 -13L12 6Q25 25 7 13L-12 -6Q-16 -11 -7 -7ZM7 -7Q27 -27 7 -13L-12 6Q-25 25 -7 13L12 -6Q16 -11 7 -7ZM0 21L-4 32H4L0 21Z"/>
+  <circle cx="60" cy="45" r="7" fill="#FFFFFF"/><circle cx="60" cy="45" r="3.5" fill="#DC2626" stroke="none"/>
+</g></g>
+<g id="motif-garden"><defs>
+ <g id="garden-tree">
+   <path d="M9 68C0 68 2 54 9 54C3 43 19 34 24 47Q36 45 34 58V71Z" fill="#2DD4BF"/>
+   <path d="M9 71Q4 60 14 59C15 49 28 51 28 57Q39 54 40 66L16 75Z" fill="#0D9488"/>
+   <path d="M17 63L20 69L26 60" stroke="#FFFFFF" stroke-width="2.2" fill="none"/>
+ </g>
+</defs>
+<g stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="87" cy="22" r="14" fill="#F59E0B" stroke="none"/>
+  <path fill="#FFFFFF" d="M5 21Q7 14 13 17C16 9 26 10 29 17Q36 15 38 21Z" stroke-width="2"/>
+  <use xlink:href="#garden-tree"/><use xlink:href="#garden-tree" transform="translate(120) scale(-1 1)"/>
+  <rect x="34" y="33" width="52" height="30" fill="#FFFFFF"/>
+  <path d="M41 34H79V62H41Z" fill="#2DD4BF"/>
+  <path d="M48 56V48Q60 30 72 48V56Z" fill="#FFFFFF"/>
+  <path d="M28 33L36 43H43L49 38H71L77 43H84L92 33" fill="#F59E0B"/>
+  <path fill="#F59E0B" d="M56 11L60 3L64 11V17H56Z"/>
+  <path fill="#2563EB" d="M60 12C51 22 32 31 20 24Q23 37 41 37H79Q97 37 100 24C88 31 69 22 60 12Z"/>
+  <path d="M60 20V31M54 24L46 31M66 24L74 31" stroke="#FFFFFF" stroke-width="2.2"/>
+  <path d="M5 79Q60 25 115 79V94H93Q60 54 27 94H5Z" fill="#FFFFFF"/>
+  <path d="M11 80L10 85H23L25 79H13M109 80L110 85H97L95 79H107" fill="#2DD4BF" stroke="none"/>
+  <path d="M5 76Q60 21 115 76V81Q60 31 5 81Z" fill="#F59E0B"/>
+  <path d="M20 70V57M37 60V47M60 55V42M83 60V47M100 70V57M10 68Q60 23 110 68" fill="none"/>
+  <path fill="#2563EB" d="M19 94Q60 39 101 94H92Q60 55 28 94Z"/>
+  <path fill="none" stroke="#2563EB" stroke-width="3.7" d="M7 101H31M45 101H74M88 101H113M22 108H52M64 108H98M47 115H71"/>
+</g></g>
+<g id="motif-music"><g stroke="#0F172A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+  <g transform="rotate(51 60 61)">
+    <rect x="53" y="-4" width="14" height="131" rx="3" fill="#F59E0B"/>
+    <path d="M58 0V123" stroke="#FFFFFF" stroke-width="2.3" opacity=".7"/>
+    <rect x="52" y="-1" width="16" height="6" fill="#0D9488" rx="1.5" stroke-width="2"/>
+<rect x="52" y="18" width="16" height="6" fill="#0D9488" rx="1.5" stroke-width="2"/>
+<rect x="52" y="41" width="16" height="6" fill="#0D9488" rx="1.5" stroke-width="2"/>
+<rect x="52" y="98" width="16" height="6" fill="#0D9488" rx="1.5" stroke-width="2"/>
+<rect x="52" y="117" width="16" height="6" fill="#0D9488" rx="1.5" stroke-width="2"/>
+    <circle cx="60" cy="11" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="29" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="36" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="54" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="62" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="70" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="78" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="86" r="2.4" fill="#0F172A" stroke="none"/>
+<circle cx="60" cy="110" r="2.4" fill="#0F172A" stroke="none"/>
   </g>
-  <use xlink:href="#leaf" transform="translate(37 222) rotate(-24)"/>
-  <use xlink:href="#cloud" x="69" y="307"/>
-  <g transform="translate(215 263)">
-    <path d="M-33 11Q0 -21 33 11V18H19Q0 -4 -19 18H-33ZM-27 1Q0 -22 27 1M-14 -1V-19M14 -1V-19M-22 -21Q-12 -19 0 -32Q12 -19 22 -21Q19 -16 13 -16H-13Q-19 -16 -22 -21ZM-29 25H-11M3 25H28M-10 31H12"/>
+  <path fill="#0D9488" d="M92 41Q104 45 105 54L111 72L103 69L97 73Q101 49 91 45Z"/>
+  <circle cx="102" cy="52" r="4" fill="#F59E0B"/>
+  <g transform="rotate(-29 60 63)">
+    <path fill="#0D9488" d="M52 11Q50 7 45 6Q45 -3 57 -2Q66 -2 66 8V32Q66 49 78 60C105 85 89 119 60 119C31 119 15 85 42 60Q54 49 54 32Z"/>
+    <path fill="#F59E0B" d="M54 29L66 29Q66 51 78 63C99 86 86 113 60 113C34 113 21 86 42 63Q54 51 54 29Z"/>
+    <path fill="none" d="M45 65Q28 84 42 99" stroke="#FFFFFF" stroke-width="3.4"/>
+    <path fill="#F59E0B" d="M53 6l-8 -2v6l8 -1Z"/>
+<path fill="#F59E0B" d="M66 11l8 -2v6l-8 -1Z"/>
+<path fill="#F59E0B" d="M53 16l-8 -2v6l8 -1Z"/>
+<path fill="#F59E0B" d="M66 21l8 -2v6l-8 -1Z"/>
+    <path fill="#FFFFFF" d="M52 28H68V34H52Z"/>
+    <path fill="none" d="M53 41H67M51 48H69M49 55H71M44 62H76M43 69H77M41 76H79" stroke-width="2.1"/>
+    <path d="M43 100H77L73 93H47Z" fill="#0D9488"/>
+    <path d="M57 33L53 94M59 33L58 94M61 33L62 94M63 33L67 94" stroke-width="1.6" fill="none"/>
+    <path d="M47 85Q41 90 39 83M73 85Q79 90 81 83" fill="none" stroke-width="2.2"/>
   </g>
-  <use xlink:href="#spark" x="148" y="321"/>
-  <g transform="translate(317 291)">
-    <circle r="6"/>
-    <use xlink:href="#petal" transform="rotate(0)"/>
-<use xlink:href="#petal" transform="rotate(45)"/>
-<use xlink:href="#petal" transform="rotate(90)"/>
-<use xlink:href="#petal" transform="rotate(135)"/>
-<use xlink:href="#petal" transform="rotate(180)"/>
-<use xlink:href="#petal" transform="rotate(225)"/>
-<use xlink:href="#petal" transform="rotate(270)"/>
-<use xlink:href="#petal" transform="rotate(315)"/>
+</g></g>
+<g id="motif-flower"><defs>
+  <g id="flower-lace">
+    <path fill="#F59E0B" d="M0 -24C-23 -33 -8 -43 0 -53C8 -43 23 -33 0 -24Z"/>
+    <path fill="#FFFFFF" stroke="none" d="M0 -30C-11 -36 -3 -40 0 -45C3 -40 11 -36 0 -30Z"/>
+    <path d="M0 -24L0 -35" fill="none" stroke-width="2"/>
   </g>
-  <use xlink:href="#spark" x="349" y="231"/>
-  <g transform="translate(422 274) rotate(-36)">
-    <rect x="-34" y="-5" width="68" height="10" rx="2"/>
-    <path d="M-26 -5V5M25 -5V5M-12 0H-11M-5 0H-4M2 0H3M9 0H10M16 0H17M25 5V13L28 19H22L25 13Z"/>
+  <g id="flower-petal">
+    <path fill="#DC2626" d="M0 -8C-8 -15 -22 -28 -15 -36C-10 -42 -4 -40 0 -36C4 -40 10 -42 15 -36C22 -28 8 -15 0 -8Z"/>
+    <path stroke="none" fill="#FFFFFF" d="M0 -15Q-19 -39 0 -29Q19 -39 0 -15Z"/>
+    <circle cy="-24" r="3" stroke="none" fill="#DC2626"/>
   </g>
-  <use xlink:href="#spark" x="405" y="332"/>
+</defs>
+<g transform="translate(60 60)" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <use xlink:href="#flower-lace" transform="rotate(0)"/>
+  <use xlink:href="#flower-lace" transform="rotate(45)"/>
+  <use xlink:href="#flower-lace" transform="rotate(90)"/>
+  <use xlink:href="#flower-lace" transform="rotate(135)"/>
+  <use xlink:href="#flower-lace" transform="rotate(180)"/>
+  <use xlink:href="#flower-lace" transform="rotate(225)"/>
+  <use xlink:href="#flower-lace" transform="rotate(270)"/>
+  <use xlink:href="#flower-lace" transform="rotate(315)"/>
+  <use xlink:href="#flower-petal" transform="rotate(22.5)"/>
+  <use xlink:href="#flower-petal" transform="rotate(67.5)"/>
+  <use xlink:href="#flower-petal" transform="rotate(112.5)"/>
+  <use xlink:href="#flower-petal" transform="rotate(157.5)"/>
+  <use xlink:href="#flower-petal" transform="rotate(202.5)"/>
+  <use xlink:href="#flower-petal" transform="rotate(247.5)"/>
+  <use xlink:href="#flower-petal" transform="rotate(292.5)"/>
+  <use xlink:href="#flower-petal" transform="rotate(337.5)"/>
+  <circle r="13" fill="#FFFFFF"/>
+  <path fill="#F59E0B" d="M0 -9L9 0L0 9L-9 0Z"/>
+  <circle r="2.5" fill="#0F172A" stroke="none"/>
+</g></g>
+</defs>
+<g opacity=".28">
+<use xlink:href="#motif-lion" transform="translate(69 69) rotate(-10) scale(0.825) translate(-60 -60)"/>
+<use xlink:href="#motif-porcelain" transform="translate(344 63) rotate(12) scale(0.750) translate(-60 -60)"/>
+<use xlink:href="#motif-knot" transform="translate(555 122) rotate(-12) scale(0.725) translate(-60 -60)"/>
+<use xlink:href="#motif-garden" transform="translate(193 230) rotate(-4) scale(0.917) translate(-60 -60)"/>
+<use xlink:href="#motif-music" transform="translate(426 249) rotate(13) scale(0.867) translate(-60 -60)"/>
+<use xlink:href="#motif-flower" transform="translate(66 358) rotate(11) scale(0.667) translate(-60 -60)"/>
+</g>
+<g opacity=".45">
+ <use xlink:href="#cloud" x="179" y="80"/><use xlink:href="#cloud" x="527" y="335"/>
+ <use xlink:href="#cloud" x="276" y="393"/><use xlink:href="#cloud" x="24" y="243"/>
+ <use xlink:href="#spark" x="145" y="120"/><use xlink:href="#spark" x="595" y="244"/>
+ <use xlink:href="#spark" x="290" y="184"/><use xlink:href="#spark" x="438" y="90"/>
+ <use xlink:href="#spark" x="629" y="380"/><use xlink:href="#spark" x="210" y="346"/>
+ <path d="M306 306l8 -12m0 17l13 -4M493 384l8 -12m1 15l13 -4" stroke="#EA580C" stroke-width="5" stroke-linecap="round"/>
 </g>
 </svg>

@@ -1,13 +1,16 @@
 # Grayson Chinese learning: GitHub-guided design system
 
 ## Sources and current user direction
-Use the verified UI UX Pro Max `Kids Learning (ABC & Math)` palette, CSV row No. 152, at commit 6ee57c6a2942d0ab868b022229f5a20c306e9f9a. Exact source and values are in design-system/grayson-guidelines/palette.json. Apply shadcn official semantic theming and component composition. Do not invent a new palette or introduce pink. LingoAce remains a broad usability reference, never copied assets, claims or layouts.
+Use the verified UI UX Pro Max `Kids Learning (ABC & Math)` palette, CSV row No. 152, at commit 6ee57c6a2942d0ab868b022229f5a20c306e9f9a. Exact source and values are in design-system/grayson-guidelines/palette.json. Apply shadcn official semantic theming and component composition. Use UI UX Pro Max learning palettes for complementary accents. Keep pink and purple out of the UI. LingoAce remains a broad usability reference, never copied assets, claims or layouts.
 
 ## Color roles
 Blue #2563EB with white #FFFFFF is the learning/navigation color. Gold #F59E0B with dark #0F172A is the primary action. Canvas #EFF6FF; foreground #0F172A; white cards; muted #F1F5FD; muted text #475569; border #E4ECFC; destructive #DC2626. Source row 152's pink accent is deliberately omitted at the user's request; no purple. Green #16A34A from Language Learning row 78 is reserved for progress/portfolio accents, with black on saturated green. Illustration and institution logo colors remain intrinsic.
 
+## Culture and navigation accents
+Use Online Course 43 teal #0D9488 and mint #2DD4BF, Educational App 9 orange #EA580C and Kids Learning gold and blue for buttons and tiles. Use Music Instrument Learning 153 red #DC2626 in the lion and knot artwork. Use tints on controls with dark text, keep the active page blue with a white label and arrow, and reserve clear space for reading.
+
 ## Design principles
-One clear next task per role. Group related learning content with consistent spacing and names. Keep four recognizable shortcuts to courses, work, portfolios and messages. Use softly dimensional buttons, generous white work surfaces, a blue task hero and gold actions. Three clickable learning-journey steps connect existing routes. Milestones show only teacher-approved work counts, not invented points or certificates. Search and learning tools remain in a keyboard-accessible disclosure. Show six cultural topics initially; native disclosure reveals all remaining topics. Retain every existing course and learning function.
+One clear next task per role. Group related learning content with consistent spacing and names. Keep four recognizable shortcuts to courses, work, portfolios and messages. Use softly dimensional buttons, generous white work surfaces, a blue task hero and gold actions. Three clickable learning-journey steps connect existing routes. Milestones show only teacher-approved work counts, not invented points or certificates. Search and learning tools remain in a keyboard-accessible disclosure. Show all 25 cultural topics in one responsive grid, keeping the featured topic available. Do not use a disclosure for these cards. Retain every existing course and learning function.
 Use the existing shadcn Maia geometry and local Nunito/CJK font stack. 16px mobile inputs, 44px minimum touch controls, visible keyboard focus, inline validation, real empty states and text labels for status. Keep readable neutral work areas around colorful picture-book imagery.
 
 ## Images

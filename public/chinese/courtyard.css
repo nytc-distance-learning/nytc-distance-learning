@@ -1,17 +1,19 @@
 /* A garden gate for the classroom. Detail is confined to uninterrupted margins. */
 #app {
   --porcelain:#2563EB; --amber:#F59E0B; --ink:#0F172A; --paper:#fff;
+  --jade:#0D9488; --turquoise:#2DD4BF; --tangerine:#EA580C; --cinnabar:#DC2626;
+  --leaf:#16A34A; --sun-paper:#FFFBEB;
   --sky:#EFF6FF; --mist:#E4ECFC; --slate:#475569;
   --cloud-art:url('patterns/cloud.svg'); --wave-art:url('patterns/wave.svg');
-  --lattice-art:url('patterns/lattice.svg'); --field-art:url('patterns/field.svg');
+  --lattice-art:url('patterns/lattice.svg'); --field-art:url('patterns/field.svg?v=festival2');
   --lift:0 5px 0 #2563eb12,0 14px 38px #2563eb0d;
 }
-#app [data-course-motif=garden]{--symbol:url('patterns/garden.svg')}
-#app [data-course-motif=music]{--symbol:url('patterns/music.svg')}
-#app [data-course-motif=knot]{--symbol:url('patterns/knot.svg')}
+#app [data-course-motif=garden]{--symbol:url('patterns/garden.svg?v=festival2')}
+#app [data-course-motif=music]{--symbol:url('patterns/music.svg?v=festival2')}
+#app [data-course-motif=knot]{--symbol:url('patterns/knot.svg?v=festival2')}
 #app [data-course-motif=porcelain]{--symbol:url('patterns/porcelain.svg')}
-#app [data-course-motif=flower]{--symbol:url('patterns/flower.svg')}
-#app [data-course-motif=lion]{--symbol:url('patterns/lion.svg')}
+#app [data-course-motif=flower]{--symbol:url('patterns/flower.svg?v=festival2')}
+#app [data-course-motif=lion]{--symbol:url('patterns/lion.svg?v=festival2')}
 #app:has(.public-home[data-courtyard]) .topbar:not(:has(button)){display:none!important}
 #app>.demo {background:var(--sky)!important;color:var(--slate)!important;padding:0 clamp(16px,4vw,60px)!important;min-height:38px}
 #app>.demo button {min-height:44px;color:var(--ink)!important}
@@ -31,7 +33,7 @@
 #app .public-home[data-courtyard] .public-links a:hover{text-decoration:underline;text-underline-offset:4px}
 #app .public-home.welcome-storybook .kids-hero {
   position:relative;isolation:isolate;
-  background:radial-gradient(ellipse at 38% 45%,#eff6ff 10%,#eff6ff8c 45%,transparent 82%),var(--field-art) center top/480px 360px,var(--sky)!important;
+  background:var(--field-art) center top/650px 420px,var(--sky)!important;
 }
 #app .public-home.welcome-storybook .kids-hero:after {
   content:"";display:block!important;position:absolute;inset:auto 0 0;width:auto;height:24px;opacity:.3;
@@ -55,7 +57,7 @@
 }
 #app .kids-code-form:after {
   position:absolute;content:"";width:clamp(64px,6.25vw,84px);aspect-ratio:1;
-  top:-10px;right:18px;background:url('patterns/lion.svg') center/contain no-repeat;pointer-events:none;transform:rotate(7deg);
+  top:-10px;right:18px;background:url('patterns/lion.svg?v=festival2') center/contain no-repeat;pointer-events:none;transform:rotate(7deg);
 }
 #app .kids-code-form .preview-fallback {display:flex;min-height:48px;align-items:center;justify-content:center;margin-top:12px;border:2px solid var(--porcelain);border-radius:14px;text-decoration:none;font-weight:800;color:var(--porcelain)!important}
 #app .kids-code-form[data-shadcn-entry] .preview-fallback {display:none!important}
@@ -110,21 +112,24 @@ html body #app .public-home .kids-sample .kids-topics button[aria-pressed=true][
 #app .pattern-phrase>span{max-width:36ch}
 #app .public-home .public-film{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,320px);gap:6vw;padding:52px max(6vw,calc((100% - 950px)/2));align-items:center}
 #app .public-home .public-film-player{display:block;width:100%;aspect-ratio:9/16;max-width:320px;max-height:none;object-fit:contain;border:6px solid white;border-radius:24px;box-shadow:var(--lift);background:var(--ink)}
-#app .public-home.welcome-storybook .public-film{background:linear-gradient(90deg,#eff6fff2 35%,#eff6ff55), var(--field-art),var(--sky)!important}
+#app .public-home.welcome-storybook .public-film{background:linear-gradient(90deg,#eff6fff2 35%,#eff6ff55), var(--field-art) center/650px 420px,var(--sky)!important}
 #app .public-home.welcome-storybook :is(.public-film-copy,.explainer-intro,.family-explainer,.public-curriculum) h2{font-size:clamp(25px,3vw,40px)!important;line-height:1.35;text-wrap:balance}
 #app .public-home .public-film-copy>span,#app .public-home .public-film-download,#app .public-home .explainer-intro>span{color:var(--porcelain)!important}
 #app .public-home .public-film-copy small{color:var(--slate)!important}
 #app .public-home .public-film-play{min-height:48px;border-radius:16px;box-shadow:0 3px 0 #0f172a25!important}
 #app .public-home.welcome-storybook .learning-steps>li,#app .public-home.welcome-storybook .family-explainer article{background:white!important;box-shadow:var(--lift)!important;padding:18px!important;border-radius:22px!important}
 #app .public-home.welcome-storybook .welcome-story-art{border-radius:45% 45% 12px 12px / 30% 30% 12px 12px;aspect-ratio:3/2;max-width:360px;height:auto!important;border:none;box-shadow:none}
-#app .public-home.welcome-storybook .family-explainer{background:var(--field-art),var(--sky)!important}
+#app .public-home.welcome-storybook .family-explainer{background:var(--field-art) center/650px 420px,var(--sky)!important}
 #app .public-home.welcome-storybook .public-curriculum{background:white!important}
 #app .public-home .public-curriculum:before{display:block;content:"";width:120px;height:20px;background:var(--lattice-art);margin-bottom:14px}
 /* The left rail is a compact row of plaques, with the current subject hanging above. */
 #app .shell>main,html body:has(.learning-sidebar) #app .shell>main.learning-main {
-  background:linear-gradient(to right,transparent,#eff6ffb8 18%,#eff6ffb8 80%,transparent),var(--field-art) center top/480px 360px,var(--sky)!important;
+  background:var(--field-art) 44px 32px/650px 420px,var(--sky)!important;
 }
-#app #shadcn-dashboard {--cloud-art:url('patterns/cloud.svg');--wave-art:url('patterns/wave.svg');--lattice-art:url('patterns/lattice.svg')}
+#app #shadcn-dashboard {
+  --festival-lion:url('patterns/lion.svg?v=festival2');--festival-knot:url('patterns/knot.svg?v=festival2');
+  --festival-music:url('patterns/music.svg?v=festival2');--festival-vase:url('patterns/porcelain.svg');
+  --cloud-art:url('patterns/cloud.svg');--wave-art:url('patterns/wave.svg');--lattice-art:url('patterns/lattice.svg')}
 html body #app .learning-sidebar.sidebar-refined .sidebar-class {position:relative;padding:34px 4px 16px!important;background:transparent!important;border-radius:0!important;border-bottom:0!important;display:flex;align-items:center;gap:12px}
 html body #app .learning-sidebar.sidebar-refined .sidebar-class:before {content:"";position:absolute;inset:0 0 auto;display:block!important;height:35px;background:url('patterns/eaves.svg') center top/100% 100% no-repeat!important;pointer-events:none}
 html body #app .learning-sidebar.sidebar-refined .sidebar-class .sidebar-class-icon {width:54px!important;min-width:54px!important;height:54px!important;background:var(--symbol) center/contain no-repeat!important;border:0!important;box-shadow:none!important;font-size:0!important;color:transparent!important}
@@ -249,3 +254,90 @@ html body #app .shell main>.chapter-heading .illustrated-page-banner .page-illus
   html body #app .learning-sidebar.sidebar-refined .sidebar-class{display:none!important}
   html body #app .learning-sidebar.sidebar-refined .sidebar-mobile-toggle {display:flex!important;align-items:center;gap:8px;background:white!important;color:var(--ink)!important;padding:10px 12px!important}
 }
+
+/* Lesson colors follow the activity, even when the menu order changes by role. */
+#app .learning-sidebar .navbtn {--paint:var(--porcelain)}
+#app .learning-sidebar .navbtn:is([data-id=modules],[data-id=messages],[data-id=learninglab],[data-id=manage]){--paint:var(--jade)}
+#app .learning-sidebar .navbtn:is([data-id=assignments],[data-id=gradebook],[data-id=announcements],[data-id=syllabus],[data-id=capstone]){--paint:var(--amber)}
+#app .learning-sidebar .navbtn:is([data-id=quizzes],[data-id=inbox],[data-id=cooperation],[data-id=files]){--paint:var(--tangerine)}
+#app .learning-sidebar .navbtn:is([data-id=portfolio],[data-id=progress]){--paint:var(--leaf)}
+#app .learning-sidebar .navbtn:is(.studio-nav,[data-id=schedule],[data-id=studio],[data-id=enrichment],[data-id=features]){--paint:var(--turquoise)}
+html body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav){
+  --rim:color-mix(in srgb,var(--paint) 57%,white);
+  --surface:color-mix(in srgb,var(--paint) 31%,white);
+  --front:var(--ink);
+  --button-lift:0 3px 0 var(--rim),inset 0 2px 0 #ffffff74;
+  background:var(--surface)!important;border:1px solid var(--rim)!important;
+  box-shadow:var(--button-lift)!important;color:var(--front)!important;
+  border-radius:18px!important;margin-block:8px 11px!important;
+}
+html body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav)>.kid-icon{
+  display:inline-block!important;background:white!important;stroke:var(--ink)!important;
+  border:1px solid var(--rim)!important;box-shadow:0 2px 0 #0f172a14!important
+}
+html body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav):is(.active,[aria-current=page]){
+  --surface:var(--porcelain);--front:white;--rim:color-mix(in srgb,var(--porcelain) 72%,var(--ink));
+}
+html body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav):focus-visible{
+  outline:3px solid var(--ink)!important;outline-offset:2px!important
+}
+/* Keep the old hit area covered when the button moves two pixels. */
+@media (hover:hover) and (pointer:fine) {
+ html body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn:hover::before{
+   display:block!important;content:""!important;position:absolute!important;inset:0 0 -3px!important;
+   width:auto!important;height:auto!important;pointer-events:auto!important;background:none!important;box-shadow:none!important;
+   border:0!important;transform:none!important
+ }
+}
+@media (prefers-reduced-motion:no-preference){
+  html:not([data-motion=off]) body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav){
+    --flow:cubic-bezier(.22,1,.36,1);
+    translate:none!important;transform:translateY(0)!important;
+    transition:transform 320ms var(--flow),box-shadow 260ms var(--flow),background-color 180ms ease-out,border-color 180ms ease-out!important;
+  }
+  html:not([data-motion=off]) body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav)>.kid-icon{
+    transform-origin:50% 65%;transition:transform 330ms var(--flow)!important
+  }
+  @media (hover:hover) and (pointer:fine) {
+    html:not([data-motion=off]) body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav):is(:hover,:focus-visible){
+      transform:translateY(-2px)!important;translate:none!important;
+      --button-lift:0 5px 0 var(--rim),0 9px 14px -6px #0f172a30,inset 0 2px 0 #ffffff90;
+      box-shadow:var(--button-lift)!important;
+      background-color:color-mix(in srgb,var(--paint) 44%,white)!important
+    }
+    html:not([data-motion=off]) body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav):is(.active,[aria-current=page]):is(:hover,:focus-visible){
+      background-color:var(--porcelain)!important
+    }
+    html:not([data-motion=off]) body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav):is(:hover,:focus-visible)>.kid-icon{
+      transform:translateY(-1px) rotate(-7deg) scale(1.075)!important
+    }
+  }
+  html:not([data-motion=off]) body #app .shell>aside.learning-sidebar.sidebar-refined nav button.navbtn[class]:is([data-id],.studio-nav):active{
+    transform:translateY(2px)!important;translate:none!important;transition-duration:90ms!important;
+    box-shadow:0 1px 0 var(--rim),inset 0 1px 0 #0f172a0d!important
+  }
+}
+html body #app .learning-sidebar.sidebar-refined .sidebar-mobile-toggle{
+  border-color:var(--jade)!important;background:color-mix(in srgb,var(--turquoise) 25%,white)!important;
+  box-shadow:0 3px 0 var(--jade)!important;color:var(--ink)!important
+}
+#app .pattern-picks button:nth-child(6n+1){--paint:var(--tangerine)}
+#app .pattern-picks button:nth-child(6n+2){--paint:var(--porcelain)}
+#app .pattern-picks button:nth-child(6n+3){--paint:var(--amber)}
+#app .pattern-picks button:nth-child(6n+4){--paint:var(--cinnabar)}
+#app .pattern-picks button:nth-child(6n+5){--paint:var(--jade)}
+#app .pattern-picks button:nth-child(6n){--paint:var(--turquoise)}
+#app .pattern-picks button[aria-pressed=false]{background-color:color-mix(in srgb,var(--paint) 17%,white);border-color:color-mix(in srgb,var(--paint) 40%,white);box-shadow:0 4px 0 color-mix(in srgb,var(--paint) 55%,white)}
+#app .public-home .kids-hero-copy h1,#app .public-home .kids-hero-description,#app .public-home .public-film-copy,#app .public-home .kids-hero-copy>details{
+  position:relative;isolation:isolate
+}
+#app .public-home .kids-hero-copy h1:before,#app .public-home .kids-hero-description:before,#app .public-home .public-film-copy:before,#app .public-home .kids-hero-copy>details:before{
+  content:"";position:absolute;inset:-4px -7px;z-index:-1;pointer-events:none;
+  background:var(--sky);box-shadow:0 0 20px 14px var(--sky)
+}
+@media(max-width:700px){
+  #app .public-home.welcome-storybook .kids-hero,#app .shell>main,html body:has(.learning-sidebar) #app .shell>main.learning-main{
+    background-size:455px 294px!important
+  }
+}
+

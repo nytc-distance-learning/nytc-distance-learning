@@ -25,7 +25,7 @@
   "principles": [
     "One primary next task per view",
     "Group related learning content",
-    "Progressive disclosure for the 25-topic gallery",
+    "Show all 25 illustrated topics in one grid without collapsing",
     "Consistent semantic colors across three roles",
     "Text and labels accompany status colors",
     "44px targets and keyboard focus",
@@ -48,5 +48,18 @@
   "progressSource": {
     "row": "78 Language Learning App",
     "token": "Accent"
+  },
+  "learningAccents": {
+    "43 Online Course/E-learning": {
+      "Primary": "#0D9488",
+      "Secondary": "#2DD4BF"
+    },
+    "9 Educational App": {
+      "Accent": "#EA580C"
+    },
+    "153 Music Instrument Learning": {
+      "Primary": "#DC2626",
+      "Background": "#FFFBEB"
+    }
   }
 }

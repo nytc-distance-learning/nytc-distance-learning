@@ -4,19 +4,19 @@
   <path id="over" d="M-15 -19V-11 M-15 1V9 M-5 -9V-1 M-5 11V19 M5 -19V-11 M5 1V9 M15 -9V-1 M15 11V19"/>
 </defs>
 <g stroke="#0F172A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
-  <path fill="#F59E0B" d="M60 28C28 6 51 1 57 5L60 9L63 5C69 1 92 6 60 28Z"/>
+  <path fill="#DC2626" d="M60 28C28 6 51 1 57 5L60 9L63 5C69 1 92 6 60 28Z"/>
   <path fill="#FFFFFF" d="M60 21Q46 10 56 11L60 15L64 11Q74 10 60 21Z" stroke-width="1.9"/>
-  <path fill="#F59E0B" d="M32 45C11 21 0 52 19 53Q26 53 32 45ZM88 45C109 21 120 52 101 53Q94 53 88 45Z"/>
+  <path fill="#DC2626" d="M32 45C11 21 0 52 19 53Q26 53 32 45ZM88 45C109 21 120 52 101 53Q94 53 88 45Z"/>
   <path fill="#FFFFFF" d="M24 45Q13 36 14 45Q15 51 24 45ZM96 45Q107 36 106 45Q105 51 96 45Z" stroke-width="2"/>
-  <path fill="#2563EB" d="M56 68L52 79L60 87L68 79L64 68Z"/>
-  <path fill="#F59E0B" d="M56 84C46 89 55 105 41 110Q54 121 60 112Q66 121 79 110C65 105 74 89 64 84Z"/>
+  <path fill="#F59E0B" d="M56 68L52 79L60 87L68 79L64 68Z"/>
+  <path fill="#DC2626" d="M56 84C46 89 55 105 41 110Q54 121 60 112Q66 121 79 110C65 105 74 89 64 84Z"/>
   <path fill="none" stroke-width="1.8" d="M60 93V112M55 93Q56 107 50 111M65 93Q64 107 70 111"/>
   <rect x="52" y="82" width="16" height="7" rx="3.5" fill="#FFFFFF"/>
   <g transform="translate(60 45) rotate(45)" fill="none" stroke-linecap="butt" stroke-width="8.5">
-    <use xlink:href="#cord"/><use xlink:href="#cord" stroke="#F59E0B" stroke-width="4.5"/>
-    <use xlink:href="#cord" transform="rotate(-90)"/><use xlink:href="#cord" transform="rotate(-90)" stroke="#2563EB" stroke-width="4.5"/>
-    <use xlink:href="#over" transform="rotate(90)"/><use xlink:href="#over" transform="rotate(90)" stroke="#F59E0B" stroke-width="4.5"/>
+    <use xlink:href="#cord"/><use xlink:href="#cord" stroke="#DC2626" stroke-width="4.5"/>
+    <use xlink:href="#cord" transform="rotate(-90)"/><use xlink:href="#cord" transform="rotate(-90)" stroke="#F59E0B" stroke-width="4.5"/>
+    <use xlink:href="#over" transform="rotate(90)"/><use xlink:href="#over" transform="rotate(90)" stroke="#DC2626" stroke-width="4.5"/>
   </g>
-  <circle cx="60" cy="45" r="7" fill="#FFFFFF"/><circle cx="60" cy="45" r="3.5" fill="#F59E0B" stroke="none"/>
+  <circle cx="60" cy="45" r="7" fill="#FFFFFF"/><circle cx="60" cy="45" r="3.5" fill="#DC2626" stroke="none"/>
 </g>
 </svg>

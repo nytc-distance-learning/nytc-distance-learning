@@ -10,7 +10,7 @@
     <circle cx="34" cy="52" r="11" fill="#0F172A"/>
     <g fill="#FFFFFF" stroke="none"><circle cx="30" cy="48" r="4.8"/><circle cx="38" cy="55" r="2.4"/></g>
     <path fill="#FFFFFF" d="M48 39C41 32 32 36 26 31Q13 30 9 42Q1 30 14 25C14 17 27 16 31 22C44 15 56 25 48 39Z"/>
-    <path fill="none" stroke="#2563EB" d="M18 28Q29 22 37 28Q42 31 43 27"/>
+    <path fill="none" stroke="#DC2626" d="M18 28Q29 22 37 28Q42 31 43 27"/>
     <path fill="#F59E0B" d="M23 70Q13 63 7 70Q2 79 15 82Q14 90 25 90L39 77Z"/>
     <path stroke="#FFFFFF" fill="none" d="M18 75Q12 70 11 75Q13 79 20 78"/>
   </g>
@@ -19,12 +19,12 @@
     <circle cx="29" cy="90" r="4" fill="#FFFFFF"/>
   </g>
 </defs>
-<g fill="#2563EB" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#DC2626" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
   <use xlink:href="#ear"/><use xlink:href="#ear" transform="translate(120) scale(-1 1)"/>
   <path fill="#F59E0B" d="M52 18Q51 8 60 3Q69 8 68 18Z"/>
   <path d="M13 54Q10 21 47 16Q60 7 73 16Q110 21 107 54L96 79L77 88H43L24 79Z"/>
   <path fill="#FFFFFF" d="M36 84Q22 100 40 102Q35 111 50 109Q61 125 70 109Q85 111 80 102Q98 100 84 84Z"/>
-  <path d="M48 99L51 104M60 100V110M72 99L69 104" fill="none" stroke="#2563EB"/>
+  <path d="M48 99L51 104M60 100V110M72 99L69 104" fill="none" stroke="#DC2626"/>
   <use xlink:href="#silk"/><use xlink:href="#silk" transform="translate(120) scale(-1 1)"/>
   <path fill="#F59E0B" d="M60 20C39 23 43 37 60 46C77 37 81 23 60 20Z"/>
   <path fill="#FFFFFF" d="M60 26L66 31L60 37L54 31Z"/>
@@ -33,7 +33,7 @@
   <path fill="#FFFFFF" d="M32 78Q35 91 60 91Q85 91 88 78Z"/>
   <path fill="none" stroke-width="2" d="M48 88L49 81M60 90V81M72 88L71 81"/>
   <path fill="#FFFFFF" d="M60 60C53 63 45 58 37 64C21 62 18 75 29 80Q35 84 42 79Q51 85 60 80Q69 85 78 79Q85 84 91 80C102 75 99 62 83 64C75 58 67 63 60 60Z"/>
-  <path fill="none" stroke="#2563EB" d="M35 75Q30 74 33 70Q38 67 43 72M85 75Q90 74 87 70Q82 67 77 72"/>
+  <path fill="none" stroke="#DC2626" d="M35 75Q30 74 33 70Q38 67 43 72M85 75Q90 74 87 70Q82 67 77 72"/>
   <path fill="#F59E0B" d="M60 55C46 43 40 65 52 65Q60 76 68 65C80 65 74 43 60 55Z"/>
   <path fill="none" d="M52 58L55 60M68 58L65 60"/>
 </g>
