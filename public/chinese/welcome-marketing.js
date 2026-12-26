@@ -1,87 +1,10 @@
 'use strict';
-// Original animated children for the public homepage. No photos or animal mascots.
-function welcomeChildren(){return `<svg class="welcome-children" viewBox="0 0 960 650" role="img" aria-label="${L('六个不同肤色和背景的卡通儿童在有黑板、书架和地球仪的教室里一起学中文','Six cartoon children with varied skin tones and backgrounds learning Chinese in a classroom with a board, books and a globe')}">
-<defs><pattern id="kids-paper" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".65" fill="#fff" opacity=".2"/></pattern></defs>
-<path d="M45 238C5 92 150 0 350 44S755-2 888 110s85 350-74 412-539 94-662-27S5 330 45 238Z" fill="#ffdd62"/>
-<g class="kids-classroom-background">
-<rect x="176" y="39" width="555" height="225" rx="17" fill="#d9efdf" stroke="#426976" stroke-width="7"/><path d="M193 252h522" stroke="#9ac0ad" stroke-width="8" stroke-linecap="round"/>
-<text x="454" y="96" text-anchor="middle" fill="#558577" font-size="29" font-family="sans-serif" font-weight="700">你好 · 谢谢 · 再见</text><path d="M365 115q90-12 181 0" stroke="#a4ceba" stroke-width="3" fill="none"/><text x="452" y="222" text-anchor="middle" fill="#7aa491" font-family="sans-serif" font-size="22">一　 二　 三</text>
-<g transform="translate(784 92)"><rect width="132" height="157" rx="10" fill="#aed9e9" stroke="#f6eee0" stroke-width="10"/><path d="M65 0v157M0 79h132" stroke="#f6eee0" stroke-width="8"/><circle cx="99" cy="32" r="17" fill="#ffe8a5"/><path d="M8 130q24-35 47-5m20 15q23-30 48-8" fill="#80b9bf"/></g>
-<g transform="translate(23 253)"><rect width="121" height="233" rx="6" fill="#c5945d" stroke="#7f664f" stroke-width="3"/><path d="M0 74h121M0 151h121" stroke="#8c6d4f" stroke-width="7"/><g stroke="#fff7d5" stroke-width="2"><rect x="13" y="12" width="16" height="57" rx="3" fill="#de7863"/><rect x="32" y="24" width="19" height="45" rx="3" fill="#72a9ba"/><rect x="55" y="17" width="17" height="52" rx="3" fill="#b8cc83"/><rect x="77" y="26" width="16" height="43" rx="3" fill="#947cb4"/><rect x="16" y="91" width="18" height="55" rx="3" fill="#e8ba57"/><rect x="38" y="102" width="18" height="44" rx="3" fill="#dc8ba9"/><rect x="61" y="87" width="18" height="59" rx="3" fill="#73ac8a"/><rect x="83" y="99" width="21" height="47" rx="3" fill="#648fb1"/></g><path d="M20 184h81v16H20Z" fill="#fad5a6"/><path d="M26 202h70v13H26Z" fill="#7caabb"/></g>
-<g transform="translate(874 380)"><path d="M0 0v123M-31 123h63" stroke="#b0cee2" stroke-width="8" stroke-linecap="round"/><circle cx="0" cy="0" r="45" fill="#94cddd" stroke="#e8eee1" stroke-width="5"/><path d="m-24-24 19-8 9 14 19 1-5 19-16 4-4 25-15-9 3-23-18-8Z" fill="#6caa93"/><path d="M-42-6q42 26 85 2M-8-43q-22 41 0 85M10-43q21 44 0 85" fill="none" stroke="#eff6e7" stroke-width="2" opacity=".6"/></g>
-<rect x="695" y="297" width="83" height="67" rx="4" fill="#fff8e7" stroke="#e89869" stroke-width="3" transform="rotate(7 736 330)"/><text x="736" y="339" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#d68061" transform="rotate(7 736 330)">中文</text>
-</g>
-<g class="kid child-thinker" transform="translate(216 103) scale(.7)">
-<path d="M29 156q52-30 101 0l15 100H14Z" fill="#9675b6" stroke="#293858" stroke-width="3"/><path d="m59 125 1 29q21 17 43 0v-30" fill="#8b563f"/>
-<ellipse cx="80" cy="77" rx="45" ry="51" fill="#9b654a" stroke="#293858" stroke-width="2.5"/><g fill="#332a30"><circle cx="41" cy="41" r="20"/><circle cx="62" cy="23" r="22"/><circle cx="87" cy="20" r="21"/><circle cx="111" cy="32" r="22"/><circle cx="122" cy="54" r="18"/></g>
-<g class="kid-eyes" style="transform-origin:80px 80px;animation-delay:2.4s"><circle cx="62" cy="80" r="14" fill="none" stroke="#283b54" stroke-width="4"/><circle cx="99" cy="80" r="14" fill="none" stroke="#283b54" stroke-width="4"/><path d="M76 79h9" stroke="#283b54" stroke-width="4"/><ellipse cx="62" cy="80" rx="4" ry="6" fill="#283b54"/><ellipse cx="99" cy="80" rx="4" ry="6" fill="#283b54"/></g>
-<path class="kid-mouth" d="M66 109q14 12 28 0" stroke="#613c34" stroke-width="4" fill="none" stroke-linecap="round" style="transform-origin:80px 112px"/>
-<path d="m30 168-12 44 37 3m72-45 16 42-31 7" fill="none" stroke="#9b654a" stroke-width="21" stroke-linecap="round"/><path d="m50 194 29-8 34 8v57l-34-8-29 8Z" fill="#ffe8a3" stroke="#293858" stroke-width="3"/><path d="M79 189v55M58 209l14-4m15 1 17 4" stroke="#bd9d53" stroke-width="2"/>
-</g>
-<g class="kid child-listener" transform="translate(576 114) scale(.68)">
-<path d="M22 154q52-31 105 0l13 102H9Z" fill="#ef9f88" stroke="#293858" stroke-width="3"/><path d="m57 125-1 29q21 17 41 0v-30" fill="#edc09d"/>
-<path d="M26 75q-7-60 48-63 57-2 56 65l1 67-22-4-10-47-53 1-4 45-22 7Z" fill="#533e35"/>
-<ellipse cx="77" cy="78" rx="43" ry="52" fill="#edc09d" stroke="#293858" stroke-width="2.5"/><path d="M33 70q-8-46 45-52 49 0 46 55l-13-8-7-25q-29 32-58 24l-8 20Z" fill="#533e35"/>
-<g class="kid-eyes" style="transform-origin:77px 81px;animation-delay:5.1s"><ellipse cx="62" cy="81" rx="4" ry="6" fill="#293858"/><ellipse cx="95" cy="81" rx="4" ry="6" fill="#293858"/></g><path class="kid-mouth" d="M64 109q13 10 27-1" stroke="#ad6c5c" stroke-width="4" stroke-linecap="round" fill="none" style="transform-origin:77px 111px"/>
-<path d="m29 168-10 39 36 4m69-42 12 39-26 4" stroke="#edc09d" stroke-width="20" fill="none" stroke-linecap="round"/><rect x="51" y="182" width="58" height="67" rx="5" fill="#f7faf0" stroke="#293858" stroke-width="2.5"/><path d="M63 195h34M63 205h23M63 215h30" stroke="#81b7ad" stroke-width="3"/>
-</g>
-<path d="M43 551q437-81 871 0v35H43Z" fill="#2c429b"/><path d="M23 543q460 15 910-8" stroke="#b1c7ff" stroke-width="3" fill="none"/>
-<g class="kid-word word-a" transform="translate(65 66) rotate(-9)"><rect width="110" height="76" rx="9" fill="#fff8df" stroke="#293b70" stroke-width="2"/><text x="55" y="51" text-anchor="middle" fill="#e84e39" font-size="37" font-family="sans-serif" font-weight="750">你好</text></g>
-<g class="kid-word word-b" transform="translate(720 43) rotate(8)"><rect width="154" height="70" rx="9" fill="#fac2d8" stroke="#293b70" stroke-width="2"/><text x="77" y="46" text-anchor="middle" fill="#663d82" font-size="29" font-family="sans-serif" font-weight="750">一起说</text></g>
-<path d="m187 68 7 16 16 7-16 7-7 16-7-16-16-7 16-7Z" fill="#fff7dc"/><path d="m687 300 6 12 13 5-13 6-6 13-5-13-13-6 13-5Z" fill="#fff7dc"/>
-<g class="kid child-reader" transform="translate(57 245)">
-<ellipse cx="100" cy="304" rx="72" ry="12" fill="#1d3478" opacity=".25"/>
-<path d="M70 207 57 281M116 207l13 74" stroke="#53419c" stroke-width="31" stroke-linecap="round"/><path d="m56 275-12 23h41v-17M128 275l18 23h-38v-17" fill="#fff3d2" stroke="#283656" stroke-width="2"/>
-<path d="M54 128q43-27 86 0l12 93H42Z" fill="#54ba9c" stroke="#283656" stroke-width="2.5"/><path d="m62 135-25 56 38 10" fill="none" stroke="#985c42" stroke-width="22" stroke-linecap="round"/><path d="m133 137 26 49-34 21" fill="none" stroke="#985c42" stroke-width="22" stroke-linecap="round"/>
-<path d="m81 106-2 21q15 14 30 0v-21" fill="#985c42"/><g fill="#312638"><circle cx="64" cy="36" r="28"/><circle cx="95" cy="16" r="28"/><circle cx="126" cy="34" r="29"/><circle cx="140" cy="62" r="22"/><circle cx="50" cy="65" r="23"/></g>
-<ellipse cx="96" cy="71" rx="43" ry="49" fill="#a96a4c" stroke="#283656" stroke-width="2"/><circle cx="54" cy="76" r="10" fill="#a96a4c"/><circle cx="138" cy="76" r="10" fill="#a96a4c"/>
-<path d="M56 54q10-47 48-39 35 4 37 42-13 0-22-19-14 20-38 18-11 0-15 15Z" fill="#312638"/>
-<g class="kid-eyes" style="transform-origin:96px 72px"><ellipse cx="79" cy="73" rx="5" ry="7" fill="#252636"/><ellipse cx="111" cy="73" rx="5" ry="7" fill="#252636"/><circle cx="80" cy="71" r="1.5" fill="white"/><circle cx="112" cy="71" r="1.5" fill="white"/></g>
-<path d="m93 79-3 9 8 1" fill="none" stroke="#7b4433" stroke-width="2"/><path class="kid-mouth" d="M82 97q14 14 28-1" stroke="#512d2b" stroke-width="4" fill="none" stroke-linecap="round" style="transform-origin:96px 99px"/>
-<path d="m65 169 34-7 36 8-2 51-34-8-33 8Z" fill="#ffdc4e" stroke="#283656" stroke-width="2.5"/><path d="m99 165v47M74 181l17-3M74 192l17-3M109 180l17 3M109 191l17 3" stroke="#b88a2c" stroke-width="2"/>
-<circle cx="64" cy="202" r="9" fill="#b87957"/><circle cx="135" cy="203" r="9" fill="#b87957"/>
-</g>
-<g class="kid child-speaker" transform="translate(274 195)">
-<ellipse cx="101" cy="354" rx="74" ry="12" fill="#1d3478" opacity=".25"/><path d="M78 235 71 330M123 235l13 95" stroke="#284f9f" stroke-width="34" stroke-linecap="round"/><path d="m69 325-20 24h44v-22M136 325l21 24h-44v-22" fill="#ffb84f" stroke="#293858" stroke-width="2"/>
-<path d="M58 146q43-32 85 0l11 105H49Z" fill="#ef674d" stroke="#293858" stroke-width="2.5"/><path d="m74 132 7 22 20 10 20-10 6-23" fill="#f4ba86"/>
-<g class="kid-wave" style="transform-origin:64px 159px"><path d="M64 158 36 130 27 90" fill="none" stroke="#f4ba86" stroke-width="24" stroke-linecap="round"/><path d="m63 150-10 24-27-30 14-19Z" fill="#ef674d"/>
-<path d="M18 98 9 82q-4-9 3-10 5-2 10 8l-7-27q-2-8 4-9 6 0 8 10l5 21 1-29q0-9 6-8 6 0 5 10v29l8-21q3-9 9-6 5 3 1 11l-10 33q-7 20-26 15Z" fill="#f4ba86" stroke="#293858" stroke-width="1.5"/></g>
-<path d="m139 156 30 44-30 20" fill="none" stroke="#f4ba86" stroke-width="24" stroke-linecap="round"/>
-<ellipse cx="100" cy="83" rx="46" ry="54" fill="#f4ba86" stroke="#293858" stroke-width="2"/><circle cx="55" cy="89" r="11" fill="#f4ba86"/><circle cx="145" cy="89" r="11" fill="#f4ba86"/>
-<path d="M54 80q-11-60 40-63 43-11 58 39l-3 28-15-19-7-25q-18 31-49 27L67 89Z" fill="#283349"/><path d="M62 48q-3-22 20-33M75 38q11-28 39-25" stroke="#283349" stroke-width="13" stroke-linecap="round"/>
-<g class="kid-eyes" style="transform-origin:100px 88px"><ellipse cx="83" cy="88" rx="5" ry="7" fill="#293858"/><ellipse cx="117" cy="88" rx="5" ry="7" fill="#293858"/><circle cx="84" cy="86" r="1.5" fill="white"/><circle cx="118" cy="86" r="1.5" fill="white"/></g>
-<path d="m98 94-3 10 8 1" stroke="#d58b61" stroke-width="2" fill="none"/><path class="kid-mouth" d="M85 113q16 17 32-1" stroke="#9f433b" stroke-width="5" stroke-linecap="round" fill="none" style="transform-origin:101px 117px"/>
-<rect x="128" y="192" width="17" height="54" rx="8" fill="#293858"/><rect x="121" y="170" width="31" height="40" rx="15" fill="#a8e0e7" stroke="#293858" stroke-width="2"/><path d="M128 180h17M128 188h17M128 196h17" stroke="#4f8f9c" stroke-width="2"/><circle cx="144" cy="222" r="10" fill="#f4ba86"/>
-<path d="M89 185h25v17H89Z" fill="#ffe79b" transform="rotate(-7 101 193)"/>
-</g>
-<g class="kid child-maker" transform="translate(493 257)">
-<ellipse cx="91" cy="294" rx="72" ry="12" fill="#1d3478" opacity=".25"/><path d="m67 218-9 58M111 218l12 58" stroke="#c38259" stroke-width="23" stroke-linecap="round"/><path d="m57 269-20 21h38v-18M122 269l19 21h-38v-18" fill="#ed756e" stroke="#293858" stroke-width="2"/>
-<path d="M55 126q35-24 75 0l14 75H43Z" fill="#99d9d0" stroke="#293858" stroke-width="2.5"/><path d="m45 195-10 37h118l-16-37" fill="#f8c6d9" stroke="#293858" stroke-width="2"/>
-<path d="m65 105-2 25q26 15 47 0l-2-25" fill="#c38259"/>
-<path d="M49 43Q90-8 129 38l9 86-25-3-6-57-37 5-9 57H37Z" fill="#553629"/><path d="m45 112-8 25 15 5 9-29M125 111l14 23-14 9-12-29" fill="#553629"/>
-<ellipse cx="90" cy="70" rx="42" ry="48" fill="#c38259" stroke="#293858" stroke-width="2"/><path d="M49 66q-3-50 44-49 45 1 42 50l-13-10q-4-13-8-21-11 26-35 23-12 0-20 17Z" fill="#553629"/>
-<g class="kid-eyes" style="transform-origin:90px 72px"><ellipse cx="74" cy="74" rx="5" ry="7" fill="#293858"/><ellipse cx="106" cy="74" rx="5" ry="7" fill="#293858"/><circle cx="75" cy="72" r="1.5" fill="white"/><circle cx="107" cy="72" r="1.5" fill="white"/></g>
-<path class="kid-mouth" d="M77 96q14 13 27-1" stroke="#784337" stroke-width="4" stroke-linecap="round" fill="none" style="transform-origin:90px 99px"/>
-<path d="m54 138-18 48 34 3M128 139l21 46-27 15" fill="none" stroke="#c38259" stroke-width="20" stroke-linecap="round"/>
-<g class="child-work"><rect x="64" y="155" width="69" height="59" rx="4" fill="#fffaf0" stroke="#293858" stroke-width="2" transform="rotate(5 99 183)"/><text x="99" y="193" text-anchor="middle" font-size="23" fill="#2359c7" font-family="sans-serif" font-weight="700">你好</text><circle cx="65" cy="191" r="9" fill="#cf9369"/><circle cx="132" cy="196" r="9" fill="#cf9369"/></g>
-</g>
-<g class="kid child-curious" transform="translate(730 213)">
-<ellipse cx="88" cy="337" rx="74" ry="12" fill="#1d3478" opacity=".25"/>
-<path d="m67 230-9 81M111 230l11 81" stroke="#438ca3" stroke-width="30" stroke-linecap="round"/><path d="m56 305-18 25h43v-20M121 305l20 25h-41v-20" fill="#f8e8c4" stroke="#293858" stroke-width="2"/>
-<path d="M47 142q41-30 82 0l15 105H37Z" fill="#f6a748" stroke="#293858" stroke-width="2.5"/><path d="M57 147v100h66V147l-15 29H72Z" fill="#438ca3" stroke="#293858" stroke-width="2"/>
-<rect x="70" y="188" width="40" height="35" rx="4" fill="#ffe9a7"/><text x="90" y="213" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#38677b">中</text>
-<path d="m52 156-22 48 28 8" fill="none" stroke="#f5ceb0" stroke-width="22" stroke-linecap="round"/>
-<g class="kid-wave" style="transform-origin:126px 157px;animation-delay:.8s"><path d="m126 157 31-26 7-34" fill="none" stroke="#f5ceb0" stroke-width="22" stroke-linecap="round"/><path d="m120 144 16 30 29-27-16-18Z" fill="#f6a748"/>
-<path d="m153 99-5-24q-2-8 4-9 6 0 7 10l2 10 1-32q0-8 6-7 5 1 4 9v29l7-27q2-8 7-5 5 1 2 10l-6 26 10-17q4-8 9-4 3 3-2 11l-17 29q-15 17-27 1Z" fill="#f5ceb0" stroke="#293858" stroke-width="1.5"/></g>
-<path d="m74 119-1 24q16 15 33 0v-24" fill="#f5ceb0"/>
-<ellipse cx="90" cy="82" rx="43" ry="51" fill="#f5ceb0" stroke="#293858" stroke-width="2"/><circle cx="48" cy="87" r="9" fill="#f5ceb0"/><circle cx="132" cy="87" r="9" fill="#f5ceb0"/>
-<path d="M47 83q-16-29 4-47-4-20 19-20 19-24 37-8 28-5 31 20 23 14 8 45l-16 12-4-31q-17 12-32 0-19 17-34 4L57 92Z" fill="#a6553d"/><path d="m64 32 10-6m20-7 10 5m17 8 4 10" stroke="#c4794d" stroke-width="8" stroke-linecap="round"/>
-<g class="kid-eyes" style="transform-origin:90px 85px;animation-delay:4.2s"><ellipse cx="75" cy="85" rx="5" ry="7" fill="#293858"/><ellipse cx="106" cy="85" rx="5" ry="7" fill="#293858"/><circle cx="76" cy="83" r="1.5" fill="white"/><circle cx="107" cy="83" r="1.5" fill="white"/></g>
-<g fill="#c48968"><circle cx="62" cy="99" r="1.6"/><circle cx="68" cy="96" r="1.6"/><circle cx="115" cy="97" r="1.6"/><circle cx="121" cy="100" r="1.6"/></g>
-<path class="kid-mouth" d="M76 111q14 13 28-1" stroke="#a65d4d" stroke-width="4" fill="none" stroke-linecap="round" style="transform-origin:90px 114px"/>
-</g>
-<path d="M20 207q-15 36 5 49m875-111q35 19 12 42" fill="none" stroke="#d8e4ff" stroke-width="3" stroke-linecap="round"/>
-</svg>`;}
+// Use the same picture-book source during first paint and when opening the zoom view.
+// Course practice has its own wide conversational illustration.
+function welcomeChildren(){
+ if(role)return '<img class="welcome-children" src="media/mandarin-practice-poster.jpg?v=stories1" width="1672" height="941" loading="lazy" style="width:100%;height:auto;object-fit:contain" alt="'+esc(L('两位同学用中文练习自我介绍。','Classmates practicing introductions in Chinese.'))+'">';
+ return '<img class="welcome-children welcome-storybook-hero" src="illustrations/guide-storybook-welcome.webp?v=stories1" width="1536" height="1024" fetchpriority="high" decoding="async" alt="'+esc(L('在中式庭院里，学生和老师一起欣赏剪纸牡丹、燕子风筝和水墨绘本。','Students share a paper-cut peony, a swallow kite and an ink painting picture book with their teacher in a Chinese garden.'))+'">';
+}
 login=function(){return `<div class="public-home"><nav class="public-links" aria-label="${L('网站导航','Website navigation')}"><a href="#welcome-learning">${L('怎么学中文','How learning works')}</a><a href="#welcome-families">${L('学生与家长','Students & families')}</a><a href="#welcome-standards">${L('课程依据','Our curriculum')}</a><a href="#code-entry" class="public-enter">${L('输入 code 进入课堂','Enter with a code')}</a></nav>
 <section class="kids-hero"><div class="kids-hero-inner"><div class="kids-hero-copy"><h1>${L('把今天的发现，<br><span>用中文说出来。</span>','Learn Chinese.<br><span>Tell your own story.</span>')}</h1><p class="kids-hero-description">${L('听一句，试着说，再留下自己的中文作品。<br>孩子练表达，老师给反馈，家长看见每一步。','Listen, give it a try, and create something in Chinese.<br>Children express ideas, teachers give feedback, and families follow their learning.')}</p>
 <form id="loginform" class="kids-code-form"><label for="code" id="code-entry">${L('已经有课堂 code？','Already have a classroom code?')}</label><div><input id="code" class="code" name="code" placeholder="${L('输入课堂 code','Enter classroom code')}" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" required aria-describedby="codehelp"><button class="btn" type="submit">${L('进入课堂','Enter classroom')} ${I('play')}</button></div><p id="loginerror" class="error" role="alert"></p></form><p id="codehelp" class="kids-code-help">${L('学生、老师、家长使用各自的 code。无需姓名、邮箱或电话。','Students, teachers and families use their own codes. No name, email or phone needed.')}</p>

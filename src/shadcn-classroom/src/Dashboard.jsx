@@ -24,9 +24,9 @@ export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,artUr
  const button=next?(teacher?t('打开批改','Review this work'):t('继续这份作业','Continue this activity')):parent?t('查看作品与反馈','View work & feedback'):teacher?t('查看班级作业','View class activities'):t('开始中文练习','Start practising');
  const links=[['modules',BookOpen01Icon,t('课程单元','Course units')],['assignments',Task01Icon,t(teacher?'作业与批改':parent?'学习作品':'我的作业',teacher?'Work & feedback':parent?'Learning work':'My activities')],['portfolio',Folder01Icon,t('作品档案','Portfolio')],['messages',Message01Icon,t('家校消息','Messages')]];
  const pictureLabel=teacher
-  ?t('老师和孩子们一起剪窗花、做灯笼','A teacher and children making paper cutouts and lanterns')
-  :parent?t('一家人共读舞龙绘本','A family reading a picture book about the dragon dance')
-  :t('四个孩子在拱桥旁用图卡练习问好','Four children practising greetings with picture cards beside a garden bridge');
+  ?t('老师和学生在教室里制作剪纸和灯笼','A teacher and students making paper cutouts and lanterns in class')
+  :parent?t('家长和孩子们一起欣赏绘本','Parents and students exploring a picture book together')
+  :t('同学们在花园里用图卡练习问好','Classmates practicing greetings with picture cards in a garden');
  const routeLabel=teacher?t('教学安排','Teaching steps'):parent?t('陪伴学习','Learning together'):t('学习路线','Learning journey');
  return <div className="garden-dashboard flex min-w-0 flex-col">
   <header className="dashboard-heading">

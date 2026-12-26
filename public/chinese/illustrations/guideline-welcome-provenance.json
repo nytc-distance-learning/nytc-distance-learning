@@ -1,5 +1,9 @@
 {
   "asset": "guide-storybook-welcome.webp",
-  "prompt": "Create one original 1536 by 1024 full-bleed landscape children's picture-book illustration for the passcode welcome page of Grayson Chinese learning. A welcoming Chinese garden school courtyard with a timber pavilion, curved blue roof, bamboo, a stream, a paper-cut art table and open picture books. Diverse original children ages 6-15, including a white red-haired boy, a Black girl with curly hair, an East Asian girl and a South Asian teenager, plus a warm teacher in teal clothing. Each is doing a distinct learning action: waving a greeting, sharing a handmade Chinese culture picture book, creating a red paper-cut and explaining a kite drawing. A premium softly sculptural 3D storybook painting: rounded natural character volumes, tactile hand-painted gouache, warm atmospheric light, rich scenery, gentle expressive faces, no anime contours, no flat vector treatment. Predominantly teal, blue, leaf green, orange and neutral colors. No pink clothes or pink background. Natural red in Chinese crafts only. Keep all figures and objects proportionate and uncut, leave comfortable breathing space, crisp professional detailed art. One coherent scene, no grid, no collage, no interface, no text or lettering, no logos, no watermark. Do not depict any existing branded character.",
-  "source": "Original generated children's picture-book illustration for Grayson passcode page; no reference artwork copied."
+  "source": "Original picture-book illustration for the Grayson classroom. Fictional teacher and students.",
+  "scene": "A Chinese teacher, a Chinese girl and two African American teens share a red paper-cut peony, a swallow kite and a painted book in a garden.",
+  "lessonPoster": {
+    "file": "media/mandarin-practice-poster.jpg",
+    "scene": "A Chinese girl and an African American boy practice introductions with a desk microphone."
+  }
 }
