@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 28" width="144" height="28">
+<defs><path id="arc" d="M-24 26a24 24 0 0 1 48 0m-43 0a19 19 0 0 1 38 0m-33 0a14 14 0 0 1 28 0m-23 0a9 9 0 0 1 18 0m-13 0a4 4 0 0 1 8 0"/></defs>
+<g fill="none" stroke="#2563EB" stroke-width="1.6"><use href="#arc" x="0"/><use href="#arc" x="48"/><use href="#arc" x="96"/><use href="#arc" x="144"/></g>
+<path fill="#fff" d="M0 40a24 24 0 0 1 48 0a24 24 0 0 1 48 0a24 24 0 0 1 48 0Z"/>
+<g fill="none" stroke="#2563EB" stroke-width="1.6"><use href="#arc" x="24" y="14"/><use href="#arc" x="72" y="14"/><use href="#arc" x="120" y="14"/></g></svg>

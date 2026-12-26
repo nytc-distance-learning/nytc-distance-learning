@@ -5,7 +5,39 @@ const courses={papercut:['i',1],shadowplay:['i',2],newyearart:['i',3],kitewind:[
 const pillars=[['g',2],['g',3],['h',0],['h',1],['h',2],['h',3],['i',0]];
 const units=[['p',0],['p',1],['p',2],['p',3],['q',0],['q',1],['q',2],['q',3]];
 function entry(pair){return pair?{sheet:pair[0],index:pair[1],src:'illustrations/guide-storybook-'+pair[0]+'.webp',width:768,height:512}:null}
-const pending=new Set();function loadArt(node){const key=node.dataset.illustration,src=node.dataset.storySrc,img=new Image();img.onload=()=>{if(node.dataset.illustration===key){node.style.backgroundImage='url("'+src+'")';delete node.dataset.artworkError}};img.onerror=()=>{if(node.dataset.illustration===key)node.dataset.artworkError='true'};img.src=src;pending.delete(node)}const observer='IntersectionObserver'in window?new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){observer.unobserve(e.target);loadArt(e.target)}})},{rootMargin:'400px'}):null;document.addEventListener('grayson-render',()=>{for(const n of pending)if(!n.isConnected){observer?.unobserve(n);pending.delete(n)}});
-function apply(node,pair,key){const art=entry(pair);if(!art||node.dataset.illustration===key)return;node.classList.add('clear-scene');node.dataset.illustration=key;node.dataset.sceneSheet=art.sheet;node.dataset.sceneIndex=String(art.index);node.style.backgroundImage='none';node.dataset.storySrc=art.src;if(observer){pending.add(node);observer.observe(node)}else loadArt(node);node.style.setProperty('--scene-x',art.index%2?'100%':'0%');node.style.setProperty('--scene-y',art.index>1?'100%':'0%');node.removeAttribute('data-atlas');}
+// Apply the URL immediately to page leads and unit cards. Browsers cache each
+// four-panel sheet. Larger secondary galleries still load near the viewport.
+const pending=new Set();
+function loadArt(node){
+  node.style.backgroundImage='url("'+node.dataset.storySrc+'")';
+  pending.delete(node);
+}
+const observer='IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+  for(const entry of entries)if(entry.isIntersecting){
+    observer.unobserve(entry.target);
+    loadArt(entry.target);
+  }
+},{rootMargin:'400px'}) : null;
+document.addEventListener('grayson-render',()=>{
+  for(const n of pending)if(!n.isConnected){observer?.unobserve(n);pending.delete(n)}
+});
+function apply(node,pair,key){
+ const art=entry(pair);
+ if(!art||node.dataset.illustration===key)return;
+ node.classList.add('clear-scene');
+ node.dataset.illustration=key;
+ node.dataset.sceneSheet=art.sheet;
+ node.dataset.sceneIndex=String(art.index);
+ node.dataset.storySrc=art.src;
+ node.style.setProperty('--scene-x',art.index%2?'100%':'0%');
+ node.style.setProperty('--scene-y',art.index>1?'100%':'0%');
+ node.removeAttribute('data-atlas');
+ if(!observer||/^(page|unit)-/.test(key)||node.closest('.culture-feature'))loadArt(node);
+ else {
+   node.style.backgroundImage='none';
+   pending.add(node);
+   observer.observe(node);
+ }
+}
 window.GraysonIllustrations={pages,courses,pillars,units,entry,apply};
 })();
