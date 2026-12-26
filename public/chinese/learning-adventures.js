@@ -1,6 +1,15 @@
 /* Compact tools while keeping every existing control and handler available. */
 (()=>{'use strict';let queued=false;
+function freeEntry(){
+ const links=document.querySelector('.public-home .public-links');if(!links)return;
+ let a=links.querySelector('.public-demo-tab');if(!a){a=document.createElement('a');a.className='public-demo-tab';const enter=links.querySelector('.public-enter');enter?links.insertBefore(a,enter):links.append(a)}
+ const base=new URL(document.baseURI);
+ const target=base.pathname.includes('/chinese/')?new URL('homepage/test/',base):new URL(location.pathname,location.origin);
+ target.search='?demo=student&v=adventures2';a.href=target.href;
+ const text=typeof L==='function'?L('免代码体验','Try without a code'):'Try without a code';if(a.textContent!==text)a.textContent=text;
+}
 function mount(){
+ freeEntry();
  const main=document.querySelector('.shell>main');
  if(!main||!document.querySelector('#shadcn-dashboard'))return;
  const toolbar=main.querySelector('.lx-tools');if(!toolbar)return;

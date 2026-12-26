@@ -23,3 +23,5 @@ Publish all site changes to both docs/chinese and public/chinese, official and t
 
 ## Learning Adventures motion
 Use original, brief feedback inspired by the verified motion study in REFERENCES.md. One-time viewport entrance240ms; pointer depth no more than1.5degrees/2px per axis; instant native touch controls. Reduce/off/hidden/dialog states cancel movement. No scroll hijack, cursor replacement or external asset fetch. UI uses still picture-book art with surface animation; do not describe it as newly rigged character animation or WebGL.
+
+Welcome navigation includes an explicit bilingual no-code preview link to the public student demo. Official code entry remains intact. The preview does not grant access to private student records or imply production authentication.

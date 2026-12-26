@@ -339,3 +339,16 @@ html[data-motion=off] [data-depth-ready=true]{transform:none!important;transitio
 @media(prefers-reduced-motion:reduce){[data-depth-ready=true]{transform:none!important;transition:opacity 150ms!important}
  html body #app .home-topic-tile:hover{translate:none!important}
 }
+
+/* Public preview is a normal navigation link; classroom code entry stays available. */
+.public-home.welcome-storybook .public-links .public-demo-tab{
+ display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;
+ padding:10px 16px;border:1px solid #2563EB;border-radius:12px;background:#EFF6FF;color:#2563EB!important;
+ text-decoration:none;font-weight:800;line-height:1.4;white-space:normal
+}
+.public-home.welcome-storybook .public-links .public-demo-tab:hover{background:#FFFFFF}
+.public-home.welcome-storybook .public-links .public-demo-tab:focus-visible{outline:3px solid #2563EB;outline-offset:3px}
+@media(max-width:750px){
+ .public-home.welcome-storybook .public-links{flex-wrap:wrap!important;gap:8px 16px!important}
+ .public-home.welcome-storybook .public-links .public-demo-tab{flex:1 0 100%;padding:10px 12px;font-size:14px!important}
+}
