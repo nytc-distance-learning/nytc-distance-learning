@@ -507,3 +507,82 @@
   .garden-dashboard .dashboard-heading::after{width:55px}
 }
 
+
+/* Read the parent document's bilingual type scale inside both shadow roots.
+   Defaults keep the standalone component preview usable. */
+:host {
+  --font-sans:var(--reading-face,Nunito,"PingFang SC","Microsoft YaHei",system-ui,sans-serif);
+  --font-heading:var(--font-sans);
+  font-family:var(--font-sans);
+  font-size:var(--type-copy,1rem);
+  line-height:var(--copy-leading,1.6);
+}
+:is(.garden-dashboard,.code-entry-content) :is(h1,h2,h3) {
+  font-family:var(--font-heading);font-weight:800;
+  letter-spacing:var(--title-spacing,-.023em);
+  text-wrap:balance;
+}
+:is(.garden-dashboard,.code-entry-content) :is(button,a,input) {
+  font-family:var(--font-sans);letter-spacing:normal
+}
+.code-entry-content .entry-caption h2 {
+  font-size:var(--type-section,1.5rem);
+  line-height:1.32;
+  margin-bottom:.25rem;
+}
+.code-entry-content .helper-copy,.code-entry-content [data-slot=field-description] {
+  font:500 var(--type-label,.9375rem)/1.52 var(--font-sans);
+  text-wrap:pretty;
+}
+.code-entry-content [data-slot=field-label],.code-entry-content [data-slot=input],
+.code-entry-content .entry-actions [data-slot=button] {
+  font-size:var(--type-copy,1rem);line-height:1.4;font-weight:700;
+}
+.code-entry-content [data-slot=input] {font-weight:600;font-variant-numeric:tabular-nums}
+.code-entry-content [data-slot=input]::placeholder {color:var(--muted-foreground);opacity:1;font-weight:500}
+.code-entry-content .entry-actions [data-slot=button] {font-weight:800;text-wrap:balance}
+.garden-dashboard .dashboard-heading h1 {
+  font-size:2.25rem;line-height:var(--title-leading,1.22);
+  margin-block-end:.28rem;
+}
+.garden-dashboard .dashboard-heading .helper-copy,
+.garden-dashboard [data-slot=card-description] {
+  font-size:var(--type-copy,1rem);font-weight:500;
+  line-height:var(--copy-leading,1.6);text-wrap:pretty;
+}
+.garden-dashboard .garden-hero .garden-task h2 {
+  font-size:1.875rem;line-height:1.28;letter-spacing:var(--title-spacing,-.023em);
+}
+.garden-hero[data-slot=card][data-variant=highlight] [data-slot=card-description] {
+  font-size:var(--type-copy,1rem);line-height:1.7;font-weight:600;letter-spacing:.01em;
+}
+.garden-dashboard .garden-route>h2, .garden-dashboard [data-slot=card-title] h2 {
+  font-size:var(--type-section,1.5rem);line-height:1.32
+}
+.garden-task [data-slot=card-footer] button,.garden-dashboard .learning-shortcuts [data-slot=button],
+.garden-route .journey-copy strong,.garden-dashboard .task-title {
+  font-size:var(--type-copy,1rem);line-height:1.42;font-weight:700;
+  text-wrap:pretty;white-space:normal;overflow-wrap:break-word;
+}
+.garden-dashboard .learning-shortcuts [data-slot=button]>span {line-height:1.35}
+.garden-dashboard .journey-copy {gap:.25rem;overflow-wrap:break-word}
+.garden-route .journey-copy small,.garden-dashboard .milestone small,
+.garden-dashboard .helper-copy {
+  font-size:var(--type-note,.875rem);font-weight:500;line-height:1.5;
+}
+.garden-dashboard .milestone strong, .journey-step .journey-number {
+  font-size:var(--type-label,.9375rem);font-variant-numeric:tabular-nums;
+  line-height:1.4;font-weight:800;
+}
+@media (max-width: 980px) {
+  .garden-dashboard .dashboard-heading h1 {font-size:1.875rem}
+  .garden-dashboard .garden-hero .garden-task h2 {font-size:1.625rem}
+}
+@media (max-width: 560px) {
+  .garden-dashboard .dashboard-heading h1 {font-size:1.625rem}
+  .garden-dashboard .garden-hero .garden-task h2 {font-size:1.5rem}
+  .code-entry-content .entry-caption h2 {font-size:1.25rem}
+  .code-entry-content .entry-actions [data-slot=button] {padding-inline:1.875rem}
+  .code-entry-content [data-slot=input] {padding-inline:.65rem}
+}
+

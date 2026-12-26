@@ -12,7 +12,7 @@ export function mountDashboard(assetBase){
  const practice=workspace.classList.contains('studio'),old=[...workspace.children].filter(n=>n.matches('.lms-heading,.lms-shortcuts,.lms-metrics,.studio-heading'));
  if(!old.length)return;const oldQueue=[...workspace.querySelectorAll('.lms-panel')].find(n=>n.querySelector('h2')?.textContent===L(role==='teacher'?'批改队列':role==='parent'?'最近的学习作品':'下一步要做什么',role==='teacher'?'Review queue':role==='parent'?'Learning work':'Your next steps'));if(oldQueue)old.push(oldQueue);
  const host=document.createElement('section');host.id='shadcn-dashboard';host.dataset.motion=document.documentElement.dataset.motion||'on';host.setAttribute('data-ui','shadcn');host.setAttribute('aria-label',L('课堂学习总览','Classroom overview'));
- const shadow=host.attachShadow({mode:'open'}),css=document.createElement('link'),container=document.createElement('section');css.rel='stylesheet';css.href=new URL('shadcn-classroom.css?v=festival2',assetBase).href;shadow.append(css,container);workspace.prepend(host);
+ const shadow=host.attachShadow({mode:'open'}),css=document.createElement('link'),container=document.createElement('section');css.rel='stylesheet';css.href=new URL('shadcn-classroom.css?v=reading1',assetBase).href;shadow.append(css,container);workspace.prepend(host);
  const restore=()=>{old.forEach(n=>n.style.removeProperty('display'));workspace.classList.remove('astryx-workspace','shadcn-workspace');host.remove()};
  const entry={workspace,root:null,restore};current=entry;css.onerror=restore;
  css.onload=()=>{if(current!==entry||!workspace.isConnected)return;

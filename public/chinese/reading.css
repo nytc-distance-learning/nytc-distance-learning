@@ -1,0 +1,171 @@
+/* Grayson bilingual reading scale. Loaded after the existing themed surfaces.
+   Use the same inherited roles inside the two shadcn shadow roots. */
+:root {
+  --reading-face: Nunito, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --tone-face: system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --type-title: 2rem;
+  --type-section: 1.5rem;
+  --type-subhead: 1.125rem;
+  --type-copy: 1rem;
+  --type-label: .9375rem;
+  --type-note: .875rem;
+  --type-caption: .8125rem;
+  --title-leading: 1.22;
+  --copy-leading: 1.6;
+  --title-spacing: -.023em;
+  --measure: 65ch;
+}
+html:lang(zh) {
+  --title-leading: 1.4;
+  --copy-leading: 1.8;
+  --title-spacing: normal;
+  --measure: 35em;
+}
+body, #app, #app .studio, #app :is(button, input, textarea, select, summary, h1, h2, h3, h4) {
+  font-family: var(--reading-face);
+}
+body { font-size:var(--type-copy); line-height:var(--copy-leading) }
+#app :is(h1,h2,h3,h4) { text-wrap:balance; overflow-wrap:break-word }
+#app :is(p,li) { text-wrap:pretty }
+#app :is(input,textarea,select):not([type=range],[type=checkbox],[type=radio]) {
+  font-size: var(--type-copy) !important;
+  line-height:1.5; letter-spacing:normal;
+}
+#app input::placeholder, #app textarea::placeholder {color:var(--slate);opacity:1}
+#app :is(time,.score,.stat-number,.timer,.grade-value,.democodes b,.capstage>span:first-child) {
+  font-variant-numeric:tabular-nums;
+}
+
+/* Page chrome stays smaller than the first instruction, including at 320px. */
+#app>.demo, #app>.demo button, #app #open-demo-access, #app #open-demo-access label {
+  font:600 var(--type-caption)/1.45 var(--reading-face) !important;
+}
+#app>.demo {display:flex;align-items:center;justify-content:space-between;gap:.25rem 1rem;flex-wrap:nowrap}
+#app>.demo span {min-width:0;padding-block:.45rem}
+#app>.demo button {flex:none;font-weight:700 !important}
+#app .partner-signature .partner-text strong:lang(zh) {font-weight:700;letter-spacing:normal}
+#app .partner-signature .partner-text small {font:700 var(--type-caption)/1.35 var(--reading-face)}
+#app .public-home.welcome-storybook .entry-masthead .public-links :is(a[href],button.langbtn,summary) {
+  font:700 var(--type-label)/1.4 var(--reading-face) !important;
+  text-wrap:balance;
+}
+#app .public-home .public-links :is(.public-demo-tab,.public-enter) {font-weight:800 !important}
+#app .compact-footer-brands a span {font-size:var(--type-note);font-weight:700}
+#app .compact-footer-brands a small {font-size:var(--type-caption);font-weight:600;line-height:1.4}
+
+/* Scale the two clauses to the copy column, not the browser width. */
+#app .public-home.welcome-storybook .kids-hero-copy {container-type:inline-size}
+#app .public-home.welcome-storybook .kids-hero .kids-hero-copy h1 {
+  font-size:clamp(1.75rem, 10.1cqi, 3.125rem) !important;
+  line-height:1.14 !important;
+  letter-spacing:var(--title-spacing) !important;
+  font-weight:800 !important;
+  margin-block:0 1rem !important;
+}
+#app .public-home .kids-hero-copy h1::before {inset-inline:0}
+#app .kids-hero-copy h1 span {display:inline-block;max-width:100%;text-wrap:balance}
+#app .kids-hero-copy h1 span::after {height:.085em;inset:auto 2% -.02em 0}
+html:lang(zh) #app .public-home.welcome-storybook .kids-hero .kids-hero-copy h1 {
+  font-size:clamp(1.75rem, 11.4cqi, 3.125rem) !important;line-height:1.32 !important
+}
+#app .public-home.welcome-storybook .kids-hero-copy .kids-hero-description {
+  font-size:clamp(1rem, 4cqi, 1.125rem) !important;
+  font-weight:500; line-height:var(--copy-leading) !important;
+  max-width:46ch; text-wrap:pretty;
+}
+#app .public-home .kids-demo summary,
+#app .public-home .democodes :is(button,span,b),
+#app .kids-sample>span, #app .kids-sample>p, #app .kids-topics button {
+  font-size:var(--type-label) !important;line-height:1.5;font-weight:600;
+}
+#app .kids-sample #welcome-phrase {font-size:2rem;line-height:1.4}
+#app .public-home :is(.explainer-intro,.public-film-copy,.pattern-lead,.family-explainer,.public-curriculum) h2 {
+  font-size:clamp(1.625rem,1.25rem + 1.2vw,2.25rem) !important;
+  letter-spacing:var(--title-spacing) !important;
+  line-height:var(--title-leading) !important;font-weight:800;
+}
+#app .public-home :is(article,.public-film-copy,.explainer-intro,.pattern-lead,.public-curriculum) p {
+  font-size:var(--type-copy);line-height:var(--copy-leading);max-inline-size:var(--measure);
+}
+#app .public-home article h3 {font-size:var(--type-subhead);font-weight:800;line-height:1.4}
+#app .public-home :is(.public-film-copy small,.companion-credits summary,.curriculum-sources a,.explainer-intro>span,.public-prototype-note) {
+  font-size:var(--type-note);line-height:1.55;
+}
+
+/* Preserve the bevel and motion of every navigation button. */
+html body #app .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class] {
+  font:700 var(--type-copy)/1.34 var(--reading-face) !important;
+  letter-spacing:normal !important;
+  white-space:normal !important;
+}
+html body #app .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]>span:not(.kid-icon) {
+  font:inherit; min-width:0; overflow-wrap:break-word; text-wrap:pretty;
+}
+html body #app .shell>aside.learning-sidebar.sidebar-refined button.navbtn[aria-current=page]{
+  font-weight:800 !important;line-height:1.4 !important;
+}
+#app .learning-sidebar .sidebar-class strong {font-size:var(--type-subhead) !important;font-weight:800 !important}
+#app .learning-sidebar .sidebar-class small, #app .learning-sidebar .sidebar-help,
+#app .learning-sidebar .sidebar-section {font-size:var(--type-note) !important;line-height:1.5 !important}
+#app .learning-sidebar .sidebar-section {font-weight:700 !important;letter-spacing:normal !important}
+#app .learning-sidebar .sidebar-mobile-toggle, #app main .learning-tools-disclosure>summary {
+  font:700 var(--type-copy)/1.45 var(--reading-face) !important;white-space:normal;
+}
+#app main .lx-tools>button {font-size:var(--type-note) !important;font-weight:700 !important;line-height:1.4}
+
+/* Headings, instructions, project stages and teacher feedback across roles. */
+#app .shell main :is(.headline,.dash-header,.chapter-heading) h1 {
+  font-size:var(--type-title) !important;line-height:var(--title-leading) !important;
+  font-weight:800 !important;letter-spacing:var(--title-spacing) !important;
+}
+#app .shell main :is(.card,.lms-panel,.home-topic-gallery-heading,.dash-course,.dash-capstone,.capbanner) h2,
+#app .shell main .home-topic-gallery-heading h3 {
+  font:800 var(--type-section)/1.35 var(--reading-face) !important;
+  letter-spacing:var(--title-spacing) !important;
+}
+#app .shell main :is(.card,.lms-panel,.dash-capstone,.dash-feedback,.statusstep) h3,
+#app .shell main :is(.lms-module h3,.dash-panel-heading h2,.dash-completion h2) {
+  font:700 var(--type-subhead)/1.4 var(--reading-face) !important;
+  letter-spacing:normal !important;
+}
+#app .shell main :is(.headline,.card,.lms-panel,.dash-course,.activity-detail,.capbanner,.curriculum-goal,.dash-feedback,.dash-children-panel,.u213-pn) p:not(.meta,.tag,.studio-pinyin) {
+  font-size:var(--type-copy);line-height:var(--copy-leading);max-inline-size:var(--measure);letter-spacing:normal;
+}
+#app .shell main :is(.meta,.tag,.lms-module p,.dash-completion p,.lx-word-hint,.studio-card-footer>span,.studio-card-heading>span,.home-topic-gallery-heading>span) {
+  font-size:var(--type-note) !important;line-height:1.5;letter-spacing:normal;font-weight:600;
+}
+#app .shell main :is(.card label,.studio-answer label,.studio-six-body label,.studio-video-tools label,.btn,.studio-button) {
+  font-size:var(--type-label);font-weight:700;line-height:1.45;letter-spacing:normal;
+}
+#app .shell main :is(.home-topic-name,.capstage b,.graderow>b,.studio-library button b) {
+  font-size:var(--type-copy);font-weight:700;line-height:1.5;text-wrap:balance;
+}
+#app .shell main :is(.capstage,.graderow,.chapter-heading) {min-width:0}
+#app .shell main .graderow>b {overflow-wrap:break-word}
+
+/* The bundled face lacks some third-tone and ü glyphs. Use one face per
+   transliteration line instead of switching fonts in the middle of words. */
+#app :is(#welcome-pinyin,.pattern-picks small,.pattern-phrase div span,.studio-pinyin,
+  [data-saved-word] small,.lessonart b+p,#taskpinyin,#studio-word-answer,.pinyin,[lang="zh-Latn"]) {
+  font-family:var(--tone-face) !important;
+  font-weight:500 !important;
+  line-height:1.6 !important;
+  letter-spacing:normal !important;
+  text-transform:none !important;
+}
+#app :is(.pattern-picks small,.pattern-phrase div span) {font-size:var(--type-copy)}
+#app .kids-sample #welcome-pinyin,#app main .studio .studio-pinyin {font-size:1.25rem !important}
+@media (max-width: 850px) {
+  :root {--type-title:1.625rem;--type-section:1.3125rem}
+  #app .public-home.welcome-storybook .entry-masthead .public-links :is(a[href],button.langbtn,summary) {font-size:var(--type-note) !important}
+}
+@media (max-width: 560px) {
+  #app>.demo {gap:.5rem}
+  #app>.demo span {line-height:1.4}
+  #app .partner-signature .partner-text small {font-size:.75rem}
+  #app .shell main .graderow {flex-wrap:wrap}
+  #app .sidebar-mobile-toggle {text-wrap:balance}
+  #app .public-home.welcome-storybook .entry-masthead .public-links :is(.public-enter,.public-demo-tab) {padding-inline:.25rem !important}
+  #app .shell main .headline>div {min-width:0}
+  #app .shell main .capbanner h2 {font-size:var(--type-subhead) !important}
+}
