@@ -1,0 +1,29 @@
+{
+  "name": "Grayson Ocean Club",
+  "mode": "Operate",
+  "tokens": {
+    "primary": "#1859B7",
+    "action": "#C73C58",
+    "ink": "#183657",
+    "surface": "#FFFFFF",
+    "background": "#F3F7FF",
+    "accents": [
+      "#FFBFCE",
+      "#FF9C52",
+      "#8AD6F5",
+      "#8AE0C3"
+    ],
+    "radius": 16,
+    "minTarget": 44
+  },
+  "surfaces": {
+    "dashboard": "Operate",
+    "welcome": "Persuade"
+  },
+  "illustrations": {
+    "dashboard": "soft sculptural childrens picture-book illustration",
+    "culture": "original picture-book"
+  },
+  "reference": "Broad hierarchy and color coordination only; no copied LingoAce artwork or branding",
+  "sidebar": "interactive 3D beveled navigation with hover, focus and press feedback; motion-off and reduced-motion supported"
+}

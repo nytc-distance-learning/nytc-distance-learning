@@ -12,7 +12,7 @@ export function mountDashboard(assetBase){
  const practice=workspace.classList.contains('studio'),old=[...workspace.children].filter(n=>n.matches('.lms-heading,.lms-shortcuts,.lms-metrics,.studio-heading'));
  if(!old.length)return;const oldQueue=[...workspace.querySelectorAll('.lms-panel')].find(n=>n.querySelector('h2')?.textContent===L(role==='teacher'?'批改队列':role==='parent'?'最近的学习作品':'下一步要做什么',role==='teacher'?'Review queue':role==='parent'?'Learning work':'Your next steps'));if(oldQueue)old.push(oldQueue);
  const host=document.createElement('section');host.id='shadcn-dashboard';host.dataset.motion=document.documentElement.dataset.motion||'on';host.setAttribute('data-ui','shadcn');host.setAttribute('aria-label',L('课堂学习总览','Classroom overview'));
- const shadow=host.attachShadow({mode:'open'}),css=document.createElement('link'),container=document.createElement('section');css.rel='stylesheet';css.href=new URL('shadcn-classroom.css?v=shadcn1',assetBase).href;shadow.append(css,container);workspace.prepend(host);
+ const shadow=host.attachShadow({mode:'open'}),css=document.createElement('link'),container=document.createElement('section');css.rel='stylesheet';css.href=new URL('shadcn-classroom.css?v=ocean1',assetBase).href;shadow.append(css,container);workspace.prepend(host);
  const restore=()=>{old.forEach(n=>n.style.removeProperty('display'));workspace.classList.remove('astryx-workspace','shadcn-workspace');host.remove()};
  const entry={workspace,root:null,restore};current=entry;css.onerror=restore;
  css.onload=()=>{if(current!==entry||!workspace.isConnected)return;
@@ -23,6 +23,6 @@ export function mountDashboard(assetBase){
   old.forEach(n=>n.style.setProperty('display','none','important'));workspace.classList.add('astryx-workspace','shadcn-workspace');
   const navigate=id=>{if(id==='assignments'){filter='all';lmsQuery=''}go(id)},filterWork=s=>{filter=s;lmsQuery='';go('assignments')};
   const onOpen=id=>{currentId=id;go('work')};const onNext=()=>{if(next){currentId=next.id;go('work')}else if(role==='parent')go('portfolio');else if(role==='teacher')go('assignments');else if(practice){const panel=workspace.querySelector('.studio-tabs');panel?.scrollIntoView({block:'start',behavior:'instant'});panel?.querySelector('button')?.focus()}else{studioOverview=false;go('home')}};
-  const scene=window.GraysonIllustrations?.entry(window.GraysonIllustrations.pages[role]);const root=createRoot(container);entry.root=root;root.render(<DashboardBoundary restore={restore}><Dashboard model={model} onNavigate={navigate} onFilter={filterWork} onNext={onNext} onOpen={onOpen} artUrl={new URL(scene?.src||'illustrations/scene-r.webp',assetBase).href} artIndex={scene?.index||0}/></DashboardBoundary>);
+  const cartoon={teacher:'culture-workshop',student:'greeting-park',parent:'reading-garden'}[role];const scene=window.GraysonIllustrations?.entry(window.GraysonIllustrations.pages[role]);const root=createRoot(container);entry.root=root;root.render(<DashboardBoundary restore={restore}><Dashboard model={model} onNavigate={navigate} onFilter={filterWork} onNext={onNext} onOpen={onOpen} artSingle={!!cartoon} artUrl={new URL(cartoon?'illustrations/storybook-'+cartoon+'.jpg':scene?.src||'illustrations/scene-r.webp',assetBase).href} artIndex={scene?.index||0}/></DashboardBoundary>);
  };
 }

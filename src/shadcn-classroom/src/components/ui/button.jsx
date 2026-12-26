@@ -8,9 +8,13 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        ocean: "bg-course-ocean text-course-ocean-ink hover:bg-course-ocean/80",
+        coral: "bg-course-coral text-course-coral-ink hover:bg-course-coral/80",
+        mint: "bg-course-mint text-course-mint-ink hover:bg-course-mint/80",
+        orange: "bg-course-orange text-course-orange-ink hover:bg-course-orange/80",
         default: "bg-primary text-primary-foreground hover:bg-primary/90",
         outline:
-          "border-border bg-input/30 hover:bg-input/50 hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground",
+          "border-border bg-background text-foreground hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground",
         secondary:
           "bg-secondary text-secondary-foreground hover:bg-[color-mix(in_oklch,var(--secondary),var(--foreground)_5%)] aria-expanded:bg-secondary aria-expanded:text-secondary-foreground",
         ghost:
@@ -20,6 +24,7 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline",
       },
       size: {
+        tile: "min-h-24 h-auto w-full gap-3 rounded-2xl justify-start px-5 py-4 whitespace-normal text-left text-base [&_svg:not([class*='size-'])]:size-6 [&_[data-icon=inline-end]]:ml-auto [&_[data-icon=inline-end]]:size-4",
         default:
           "h-11 gap-1.5 px-3 has-data-[icon=inline-end]:pr-2.5 has-data-[icon=inline-start]:pl-2.5",
         xs: "h-11 gap-1 px-2.5 text-xs has-data-[icon=inline-end]:pr-2 has-data-[icon=inline-start]:pl-2 [&_svg:not([class*='size-'])]:size-3",
