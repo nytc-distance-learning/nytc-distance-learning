@@ -1,33 +1,21 @@
-# Grayson Chinese classroom visual system
+# Grayson Chinese learning: GitHub-guided design system
 
-## Latest approved direction
-Original colorful K–12 learning platform, using LingoAce only as a broad reference for clear hierarchy, large teaching imagery and coordinated saturated colors. Do not copy its composition, palette, assets, claims or characters. The user wants a creative children's palette and both cartoon and picture-book illustrations.
+## Sources and current user direction
+Use the verified UI UX Pro Max `Online Course/E-learning` palette, CSV row No. 43, at commit 6ee57c6a2942d0ab868b022229f5a20c306e9f9a. Exact source and values are in design-system/grayson-guidelines/palette.json. Apply shadcn official semantic theming and component composition. Do not invent a new palette or introduce pink. LingoAce remains a broad usability reference, never copied assets, claims or layouts.
 
-## Ocean Club tokens
-- Main blue: #1859B7; ink: #183657; secondary text: #4F6680.
-- Primary action coral: #C73C58 with white text.
-- Illustration accents: coral pink #FFBFCE, tangerine #FF9C52, sky #8AD6F5, mint #8AE0C3.
-- Reading surfaces: white #FFFFFF and pale blue #F3F7FF. No dominant yellow or all-cream pages.
-- Learning category surfaces: ocean #DFF1FF with #144C88; coral #FFE1E9 with #842D48; mint #D8F5E8 with #155D46; orange #FFE4CD with #79421A.
-- Nunito self-hosted, PingFang SC / Microsoft YaHei fallback. Use existing local fonts, no external font dependency.
-- Card radius 16px, fields 12px, sidebar items 14px. Soft offset shadows only for grouping; do not stack hard block shadows.
-- 8px spacing rhythm; 24px between learning sections. Main content width stays fluid; desktop sidebar 248px and a native mobile navigation disclosure.
+## Color roles (verbatim upstream values)
+Primary learning/selection #0D9488 with black #000000; secondary #2DD4BF with #0F172A; accent/CTA #EA580C with black #000000. Canvas #F0FDFA; foreground #134E4A; card #FFFFFF; muted #E8F1F4; muted text #475569; border #5EEAD4; destructive #DC2626 with white; focus #0D9488. Input boundaries may use the existing foreground token for stronger non-text contrast. Hero focus uses upstream on-primary black. Transparent tints derive only from these colors. Logos keep official artwork colors.
 
-## Composition and interaction
-Welcome keeps a clear language-learning headline and functional code entry alongside original Chinese learning imagery. Alternate pale-blue, pink and mint sections rather than coloring every sentence.
-Authenticated home: concise heading, a blue primary task area with one coral call to action and a separate live-classroom action; four coordinated colorful shortcuts; real work-status tabs and progress underneath. Course artwork and activities continue below. Remove the old giant background doodles to protect hierarchy.
-Existing subpages retain their content and workflows. Shared sidebar and surrounding surfaces inherit the new palette. Teacher, student and parent homes have distinct artwork and role-appropriate actions.
+## Design principles
+One clear next task per role. Group related learning content with consistent spacing and names. Keep four recognizable shortcuts to courses, work, portfolios and messages. Show six cultural topics initially; native disclosure reveals all remaining topics. Retain every existing course and learning function.
+Use the existing shadcn Maia geometry and local Nunito/CJK font stack. 16px mobile inputs, 44px minimum touch controls, visible keyboard focus, inline validation, real empty states and text labels for status. Keep readable neutral work areas around colorful picture-book imagery.
 
-## Illustration placement
-Latest user preference: soft sculptural children’s picture-book illustration is the primary visual style, including the newly created role scenes. Keep the approved original cartoons as optional assets rather than forcing a second visible medium on every page. Diverse children and families including white, Black, East Asian and South Asian people. No borrowed mascots or scenes.
-Existing original picture-book art: Chinese culture, festivals, reading, projects and class units. Keep all existing cultural themes and proposal directions. Within one section use a consistent illustration medium; across sections coordinate the palette.
-Images use their native aspect ratio, contain sizing and meaningful alt text. Never stretch a sheet or enlarge a tiny crop. All assets live alongside the site for migration to another host.
+## Images
+Replace all instructional illustrations, including the passcode welcome page, with original soft sculptural children's picture-book art. 18 four-panel sheets supply 72 distinct 768x512 scenes; one separate landscape supplies the welcome hero. Page leads, course art, units, seven cooperation directions and six welcome explanatory panels all use the new catalog. Preserve Chinese cultural themes, diverse ethnicities including white and Black people, and K–12 age-appropriate activities. No borrowed characters, logos, text or watermarks. No stretching or tiny magnified crops; keep native aspect ratios and <=360px catalog artwork.
+Institution logos, UI icons and existing videos are not instructional illustration replacements. Do not alter partner identity or video content as a side effect.
 
-## Guardrails
-Keep bilingual behavior, all learning functions and local storage boundaries. Do not invent student records, testimonials, enrollment statistics or backend connectivity. Teacher review precedes publication of activities.
-Keep minimum 44px controls, 16px mobile code input, keyboard focus, status labels and real empty/error states. Respect reduced motion and the existing motion toggle; decorative art never intercepts controls.
-Header has no institution logos. Footer preserves the bilingual linked institution logos and compact transparent treatment.
-Every website release goes to BOTH official and test, with matching shared assets. Official retains code entry; test opens a teacher demo. Never publish browser-local learner records.
+## Sidebar and motion
+Retain the requested softly beveled 3D navigation, real native page buttons, aria-current and pointer/focus/press feedback. Disable movement for both the app motion-off setting and prefers-reduced-motion. Mobile uses a native navigation disclosure. Decorative illustration never intercepts controls.
 
-## Dimensional sidebar
-User requested 3D interactive navigation tabs: softly beveled colorful faces, visible thickness, pointer/keyboard lift and press feedback, persistent current-page highlight. Preserve the actual native route buttons and aria-current; on reduced motion or motion-off keep static dimensional styling without movement.
+## Publication and product boundaries
+Publish all site changes to both docs/chinese and public/chinese, official and test routes. Official keeps code entry; test defaults to teacher preview. Preserve bilingual behavior and all three role workflows. Records remain browser-local; no invented backend, student records or testimonials. Never publish learner storage. Header has no institution logos; compact footer keeps linked bilingual institutional artwork.

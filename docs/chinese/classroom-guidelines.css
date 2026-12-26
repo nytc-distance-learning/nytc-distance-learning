@@ -1,0 +1,166 @@
+/* GitHub UI UX Pro Max: Online Course/E-learning palette, pinned in design-system/grayson-guidelines/palette.json. */
+:root{--gc-blue:#0D9488;--gc-navy:#134E4A;--gc-coral:#EA580C;--gc-pink:#2DD4BF;--gc-orange:#EA580C;--gc-mint:#2DD4BF;--gc-sky:#2DD4BF;--gc-paper:#F0FDFA;--gc-muted:#475569}
+body{background:var(--gc-paper)!important;color:var(--gc-navy)}
+::selection{background:#2DD4BF;color:#134E4A}
+body:has(.learning-sidebar) .shell>main,body:has(.learning-sidebar) main.learning-main{background:var(--gc-paper)!important;background-image:none!important}
+body:has(.learning-sidebar) .shell>main:before,body:has(.learning-sidebar) .shell>main:after{display:none!important}
+body:has(.learning-sidebar) .topbar,body:has(.public-home) .topbar{background:#FFFFFF!important;border-color:#E8F1F4!important}
+body:has(.learning-sidebar) .prototype-banner,body:has(.public-home) .prototype-banner{background:#E8F1F4!important;color:#475569!important}
+body .shell>.learning-sidebar.sidebar-refined{--nav-ink:#134E4A;--nav-teal:#0D9488;background:#FFFFFF!important;border-color:#E8F1F4!important;padding:24px 16px!important}
+body .sidebar-refined .sidebar-class{background:#E8F1F4!important;border:0!important;border-radius:16px!important;padding:16px 12px!important}
+body .sidebar-refined .sidebar-class-icon{background:#0D9488!important;color:#FFFFFF!important;box-shadow:none!important;border-radius:12px!important}
+body .sidebar-refined .sidebar-class strong{color:#134E4A!important}
+body .sidebar-refined .sidebar-class small,body .sidebar-refined .sidebar-section,body .sidebar-refined .sidebar-help{color:#475569!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]{border:0!important;background:#F0FDFA!important;color:#475569!important;border-radius:14px!important;box-shadow:none!important;margin:8px 0!important;min-height:54px!important;padding:9px 12px!important;transition:background-color 180ms,color 180ms,transform 180ms!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:nth-of-type(3n+2){background:#F0FDFA!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:nth-of-type(3n){background:#E8F1F4!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]>.kid-icon{background:#2DD4BF!important;border:0!important;box-shadow:none!important;stroke:#134E4A!important;padding:7px!important;border-radius:10px!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class][data-id=assignments]>.kid-icon,html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class][data-id=messages]>.kid-icon{background:#2DD4BF!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class][data-id=progress]>.kid-icon,html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class][data-id=portfolio]>.kid-icon{background:#2DD4BF!important}
+html body .shell>aside.learning-sidebar.sidebar-refined .sidebar-cooperation button.navbtn[class]:not(.active){background:#E8F1F4!important;border:0!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn.studio-nav[class]:not(.active){background:#E8F1F4!important;border:0!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class].active,html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class][aria-current=page]{background:#0D9488!important;color:#FFFFFF!important;border:0!important;box-shadow:none!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class].active>.kid-icon{background:#FFFFFF!important;box-shadow:none!important;border:0!important}
+body .sidebar-refined .dashboard-nav-extra{border-color:#E8F1F4!important}
+body .sidebar-refined .sidebar-mobile-toggle{background:#E8F1F4!important;color:#134E4A!important;border-color:#E8F1F4!important}
+body .sidebar-refined :is(button,summary):focus-visible{outline-color:#EA580C!important}
+body:has(.learning-sidebar) .lx-tools{background:transparent!important;border-color:transparent!important;box-shadow:none!important}
+body:has(.learning-sidebar) .lx-tools .lx-searchbox{background:#FFFFFF!important;border:1px solid #E8F1F4!important;border-radius:12px!important}
+body:has(.learning-sidebar) .lx-tools button{box-shadow:none!important;border-radius:12px!important}
+body:has(.learning-sidebar) .lx-tools button[data-classroom-motion]{background:#E8F1F4!important;color:#134E4A!important}
+/* Learning content remains readable; color marks categories rather than every word. */
+body:has(.shadcn-workspace) .lms-panel{background:#FFFFFF!important;border:0!important;box-shadow:0 6px 22px #134E4A0a!important;border-radius:16px!important}
+body:has(.shadcn-workspace) .lms-panel h2,body:has(.shadcn-workspace) .lms-panel h3{color:#134E4A!important}
+body:has(.shadcn-workspace) .lms-side .lms-panel{background:#E8F1F4!important}
+body:has(.shadcn-workspace) .lms-module{background:#E8F1F4!important;border:0!important;border-radius:16px!important;box-shadow:none!important;overflow:hidden!important}
+body:has(.shadcn-workspace) .lms-module:nth-child(4n+2){background:#F0FDFA!important}
+body:has(.shadcn-workspace) .lms-module:nth-child(4n+3){background:#E8F1F4!important}
+body:has(.shadcn-workspace) .lms-module:nth-child(4n){background:#E8F1F4!important}
+body:has(.shadcn-workspace) .dashboard-phrase{background:#E8F1F4!important;border:0!important;border-radius:16px!important}
+body:has(.shadcn-workspace) .home-topic-tile{border:0!important;box-shadow:none!important;background:#FFFFFF!important;border-radius:16px!important}
+body:has(.shadcn-workspace) .homepage-illustration-gallery{background:transparent!important;border:0!important;box-shadow:none!important}
+body:has(.shadcn-workspace) .home-topic-grid{gap:18px!important}
+body:has(.shadcn-workspace) .lms-columns{grid-template-columns:minmax(0,1fr) 300px!important}
+/* Welcome: generous editorial composition, original Chinese learning artwork. */
+.public-home.welcome-storybook{--welcome-ink:#134E4A;--welcome-teal:#0D9488;--welcome-paper:#F0FDFA;--welcome-line:#E8F1F4;--welcome-muted:#475569;background:#FFFFFF!important;color:#134E4A!important}
+.public-home.welcome-storybook .public-links{max-width:1320px!important;padding:18px 36px!important;background:#FFFFFF!important}
+.public-home.welcome-storybook .public-links a{color:#475569!important;font-weight:750!important}
+.public-home.welcome-storybook .public-links .public-enter{background:#EA580C!important;color:#FFFFFF!important;border:0!important;border-radius:12px!important}
+.public-home.welcome-storybook .kids-hero{background:#E8F1F4!important;border:0!important;overflow:hidden}
+.public-home.welcome-storybook .kids-hero-inner{max-width:1320px!important;gap:56px!important;padding:56px 36px 64px!important;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)!important}
+.public-home.welcome-storybook .kids-hero h1{font-size:clamp(32px,3.8vw,52px)!important;color:#134E4A!important;line-height:1.24!important;letter-spacing:-.025em!important}
+.public-home.welcome-storybook .kids-hero h1>span{color:#0D9488!important}
+.public-home.welcome-storybook .kids-hero-copy:before{display:none!important}
+.public-home.welcome-storybook .kids-hero-description{color:#475569!important;font-size:17px!important;line-height:1.8!important}
+.public-home.welcome-storybook .kids-code-form{background:#FFFFFF!important;border:0!important;box-shadow:0 12px 38px #47556912!important;border-radius:16px!important;padding:24px!important}
+.public-home.welcome-storybook .kids-demo{color:#475569!important}
+.public-home.welcome-storybook .kids-demo summary{color:#475569!important}
+.public-home.welcome-storybook .kids-hero-art{background:#2DD4BF!important;border:0!important;border-radius:28px 28px 80px 28px!important;box-shadow:none!important;padding:20px!important;align-self:center!important}
+.public-home.welcome-storybook .kids-zoom-scene{border-radius:16px!important;overflow:hidden!important;transform:none!important}
+.public-home.welcome-storybook .kids-sample{background:#FFFFFF!important;border:0!important;box-shadow:none!important;border-radius:16px!important;color:#134E4A!important}
+.public-home.welcome-storybook .kids-sample:before{display:none!important}
+.public-home.welcome-storybook .kids-sample button{background:#E8F1F4!important;color:#134E4A!important;border:0!important;box-shadow:none!important;border-radius:10px!important;min-height:44px!important}
+.public-home.welcome-storybook .kids-sample button.active{background:#0D9488!important;color:#FFFFFF!important}
+.public-home.welcome-storybook .learning-explainer{background:#FFFFFF!important;border:0!important;max-width:1248px!important;padding-block:72px!important}
+.public-home.welcome-storybook .learning-steps{gap:24px!important}
+.public-home.welcome-storybook .learning-steps li{border:0!important;background:#E8F1F4!important;border-radius:16px!important;padding:24px!important;box-shadow:none!important}
+.public-home.welcome-storybook .learning-steps li:nth-child(2){background:#F0FDFA!important}
+.public-home.welcome-storybook .learning-steps li:nth-child(3){background:#E8F1F4!important}
+.public-home.welcome-storybook .learning-steps li>b{background:#FFFFFF!important;box-shadow:none!important;border:0!important;border-radius:12px!important}
+.public-home.welcome-storybook .family-explainer{background:#E8F1F4!important;border:0!important;padding-block:68px!important}
+.public-home.welcome-storybook .family-explainer article{background:transparent!important;border:0!important;box-shadow:none!important}
+.public-home.welcome-storybook .public-film{background:#F0FDFA!important;border:0!important}
+.public-home.welcome-storybook .public-curriculum{background:#E8F1F4!important;border:0!important}
+.public-home.welcome-storybook :is(.family-explainer,.learning-explainer,.public-film,.public-curriculum) :is(h2,h3){color:#134E4A!important}
+.public-home.welcome-storybook :is(.family-explainer,.learning-explainer,.public-film,.public-curriculum) p{color:#475569!important}
+.public-home.welcome-storybook .public-footer,body:has(.learning-sidebar) .site-footer{background:transparent!important;background-image:none!important;color:#475569!important;border-top:1px solid #E8F1F4!important;box-shadow:none!important}
+.public-home.welcome-storybook .public-footer a,body:has(.learning-sidebar) .site-footer a{color:#475569!important}
+@media(hover:hover) and (pointer:fine){html:not([data-motion=off]) body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:hover{transform:translateX(3px)!important;background:#E8F1F4!important}html:not([data-motion=off]) body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class].active:hover{background:#475569!important}}
+@media(max-width:1100px){body:has(.shadcn-workspace) .lms-columns{grid-template-columns:minmax(0,1fr)!important}.public-home.welcome-storybook .kids-hero-inner{gap:32px!important}}
+@media(max-width:850px){body .shell>.learning-sidebar.sidebar-refined{padding:12px 16px!important}.public-home.welcome-storybook .public-links{padding:12px 20px!important}.public-home.welcome-storybook .kids-hero-inner{grid-template-columns:minmax(0,1fr)!important;padding:32px 20px 40px!important;gap:30px!important}.public-home.welcome-storybook .kids-hero-art{padding:14px!important;border-radius:20px 20px 44px 20px!important}.public-home.welcome-storybook .kids-code-form{padding:20px!important}.public-home.welcome-storybook .learning-explainer,.public-home.welcome-storybook .family-explainer{padding-block:40px!important}}
+@media(prefers-reduced-motion:reduce){html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]{transition:none!important;transform:none!important}}
+html[data-motion=off] body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]{transition:none!important;transform:none!important}
+
+#open-demo-access{background:#E8F1F4!important;color:#134E4A!important;border-color:#E8F1F4!important}#demo-role-switch{border-color:#5EEAD4!important;color:#134E4A!important}
+
+/* Shared site tokens and content surfaces: all roles and routes. */
+:root{--purple:#0D9488;--lav:#E8F1F4;--ink:#134E4A;--muted:#475569;--line:#E8F1F4;--bg:#F0FDFA;--green:#134E4A;--surface:#FFFFFF;--canvas:#F0FDFA;--label:#134E4A;--secondary-label:#475569;--separator:#E8F1F4;--action:#EA580C;--selection:#0D9488;--brand:#0D9488}
+html body .demo{background:#E8F1F4!important;color:#475569!important;border-color:#E8F1F4!important}
+#app .sidebar-refined .sidebar-class-icon{background:#0D9488!important;color:#FFFFFF!important;box-shadow:none!important}
+html body .shell main>.headline{background:#E8F1F4!important;border:0!important;box-shadow:none!important;border-radius:16px!important;color:#134E4A!important}
+html body .shell main :is(h1,h2,h3){color:#134E4A}
+html body .shell main :is(.card,.panel,.resource,.recordbox,.assignmentbody,.classmini){background:#FFFFFF!important;border-color:#E8F1F4!important;border-radius:16px!important;box-shadow:none!important;color:#134E4A!important}
+html body .shell main :is(.hero,.progresshero,.capbanner,.projectwork){background:#E8F1F4!important;border-color:#E8F1F4!important;box-shadow:none!important;color:#134E4A!important}
+html body .shell main :is(.notice,.helpbox,.feedback){background:#E8F1F4!important;border-color:#E8F1F4!important;box-shadow:none!important;color:#134E4A!important}
+html body .shell main :is(.badge,.tag,.pill,.meta){color:#475569}
+html body .shell main .btn{background:#EA580C!important;color:#FFFFFF!important;border-color:transparent!important;box-shadow:none!important;border-radius:12px!important;min-height:44px!important}
+html body .shell main .btn:hover{background:#EA580C!important}
+html body .shell main .btn:is(.secondary,.soft){background:#E8F1F4!important;color:#475569!important;border-color:transparent!important}
+html body .shell main .btn.danger{background:#DC2626!important;color:#FFFFFF!important}
+html body .shell main :is(input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select){background:#FFFFFF!important;color:#134E4A!important;border-color:#5EEAD4!important;caret-color:#EA580C}
+html body .shell main :is(.chip,.tab,.quizoption,.choice){background:#E8F1F4!important;color:#475569!important;border-color:#E8F1F4!important;box-shadow:none!important}
+html body .shell main :is(.chip,.tab,.quizoption,.choice):is(.active,.selected,[aria-selected=true]){background:#0D9488!important;color:#FFFFFF!important}
+html body .shell main :is(.message,.file){background:#F0FDFA!important;border-color:#E8F1F4!important;color:#134E4A!important}
+html body .shell main :is(th,.tablehead){background:#E8F1F4!important;color:#134E4A!important}
+html body .shell main :is(td,.divider){border-color:#E8F1F4!important}
+html body footer.public-footer,html body footer.class-partner-footer{--footer-brand:#0D9488;--footer-text:#475569;--footer-gold:#EA580C;background:transparent!important;border-top:1px solid #E8F1F4!important;color:#475569!important;box-shadow:none!important}
+html body footer:is(.public-footer,.class-partner-footer) a{color:#475569!important}
+html body footer:is(.public-footer,.class-partner-footer) .compact-footer-x{color:#EA580C!important}
+@media(max-width:850px){
+ body:has(.learning-sidebar) .lx-tools{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;padding:0!important;margin-bottom:20px!important}
+ body:has(.learning-sidebar) .lx-tools>#lx-search-slot{grid-column:1/-1!important;width:100%!important;min-width:0!important}
+ body:has(.learning-sidebar) .lx-tools>button{width:100%!important;min-width:0!important;min-height:48px!important;padding:7px!important;font-size:12px!important;white-space:normal!important;line-height:1.5!important}
+ .dashboard-user-home .shell>main{padding-top:20px!important}
+}
+
+/* User-requested dimensional navigation tabs, with real route buttons preserved. */
+html body .shell>aside.learning-sidebar.sidebar-refined nav{perspective:900px}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]{background-image:linear-gradient(180deg,#FFFFFF70,#FFFFFF00 65%)!important;border:1px solid #E8F1F4!important;border-radius:16px!important;box-shadow:inset 0 2px 0 #FFFFFFdd,0 4px 2px #E8F1F4,0 7px 12px -10px #47556990!important;transform-style:preserve-3d;transition:transform 180ms cubic-bezier(.16,1,.3,1),box-shadow 180ms,background-color 180ms!important;margin-block:10px!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class].active,html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class][aria-current=page]{border-color:#0D9488!important;background-image:linear-gradient(180deg,#FFFFFF18,#FFFFFF00 65%)!important;box-shadow:inset 0 2px 0 #FFFFFF50,0 4px 2px #134E4A,0 7px 12px -10px #134E4Aaa!important}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]>.kid-icon{box-shadow:inset 0 1px 0 #FFFFFFb0,0 2px 4px #134E4A20!important;transition:transform 180ms!important}
+@media(hover:hover) and (pointer:fine){html:not([data-motion=off]) body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:is(:hover,:focus-visible){transform:translateY(-3px) rotateX(3deg) rotateY(-2deg)!important;box-shadow:inset 0 2px 0 #FFFFFFdd,0 7px 3px #E8F1F4,0 12px 18px -10px #47556980!important}html:not([data-motion=off]) body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:is(:hover,:focus-visible)>.kid-icon{transform:translateZ(5px) translateY(-1px)!important}}
+html:not([data-motion=off]) body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:active{transform:translateY(2px)!important;box-shadow:inset 0 1px 1px #134E4A15,0 1px 1px #E8F1F4!important}
+html[data-motion=off] body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]{transform:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:is(:hover,:focus-visible,:active),html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]>.kid-icon{transform:none!important;transition:none!important}}
+@media(hover:hover) and (pointer:fine){html:not([data-motion=off]) #app .learning-sidebar.sidebar-refined .navbtn:is(:hover,:focus-visible){translate:0 -3px!important;rotate:x 3deg!important}}
+html:not([data-motion=off]) #app .learning-sidebar.sidebar-refined .navbtn:active{translate:0 2px!important;rotate:none!important}
+html[data-motion=off] #app .learning-sidebar.sidebar-refined .navbtn{translate:none!important;rotate:none!important}
+@media(prefers-reduced-motion:reduce){#app .learning-sidebar.sidebar-refined .navbtn{translate:none!important;rotate:none!important}}
+
+#app .learning-sidebar.sidebar-refined .navbtn{transition:translate 180ms cubic-bezier(.16,1,.3,1),rotate 180ms cubic-bezier(.16,1,.3,1),box-shadow 180ms,background-color 180ms!important}
+html[data-motion=off] #app .learning-sidebar.sidebar-refined .navbtn{transition:none!important}@media(prefers-reduced-motion:reduce){#app .learning-sidebar.sidebar-refined .navbtn{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html:not([data-motion=off]) #app .learning-sidebar.sidebar-refined .navbtn:is(:hover,:focus-visible,:active){translate:none!important;rotate:none!important;transform:none!important;transition:none!important}}
+
+/* Palette role corrections: use the upstream on-color pairs, not inherited white. */
+:root{--gc-blue:#0D9488;--gc-navy:#134E4A;--gc-coral:#EA580C;--gc-pink:#2DD4BF;--gc-orange:#EA580C;--gc-mint:#2DD4BF;--gc-sky:#2DD4BF;--gc-paper:#F0FDFA;--gc-muted:#475569}
+html body .shell>aside.learning-sidebar.sidebar-refined button.navbtn[class]:is(.active,[aria-current=page]){background:#0D9488!important;color:#000000!important}
+#app .sidebar-refined .sidebar-class-icon{background:#0D9488!important;color:#000000!important}
+.public-home.welcome-storybook .public-links .public-enter{background:#EA580C!important;color:#000000!important}
+html body .shell main .btn:not(.secondary):not(.soft):not(.danger){background:#EA580C!important;color:#000000!important}
+html body .shell main .btn:is(.secondary,.soft){background:#2DD4BF!important;color:#0F172A!important}
+html body .shell main :is(.chip,.tab,.quizoption,.choice):is(.active,.selected,[aria-selected=true]){background:#0D9488!important;color:#000000!important}
+html body .shell main :is(input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select){border-color:#134E4A!important}
+.public-home.welcome-storybook .kids-hero{background:#F0FDFA!important}
+.public-home.welcome-storybook .kids-hero-art{background:#2DD4BF!important}
+.public-home.welcome-storybook .kids-sample button.active{background:#0D9488!important;color:#000000!important}
+.home-topic-more{margin-top:20px;border-top:1px solid #5EEAD4;padding-top:12px}
+.home-topic-more>summary{display:list-item;width:fit-content;cursor:pointer;min-height:48px;padding:12px 18px;border-radius:12px;background:#2DD4BF;color:#0F172A;font-weight:750}
+.home-topic-more[open]>summary{margin-bottom:18px}
+.home-topic-more>summary:focus-visible{outline:3px solid #134E4A;outline-offset:4px}
+.public-home.welcome-storybook .welcome-story-art{background-size:200% 200%!important;background-position:var(--story-x) var(--story-y)!important}
+/* Remove obsolete decorative color fragments and apply accessible state pairs. */
+.public-home.welcome-storybook .kids-hero-art::before,.public-home.welcome-storybook .kids-hero-art::after,.public-home.welcome-storybook .kids-zoom-scene::before,.public-home.welcome-storybook .kids-zoom-scene::after{display:none!important}
+.public-home.welcome-storybook .kids-zoom-scene{background:#FFFFFF!important;border:0!important;box-shadow:none!important}
+html body .shell main .illustrated-page-banner{background:#FFFFFF!important;border:0!important;box-shadow:none!important}
+html body .shell main :is(.companion-practice,.visual-lesson){background:#FFFFFF!important;border-color:#5EEAD4!important;color:#134E4A!important}
+html body .shell main .tabs button:is(.active,[aria-pressed=true],[aria-selected=true]){background:#0D9488!important;color:#000000!important}
+html body .shell main .tag{background:#E8F1F4!important;color:#134E4A!important}
+html body .shell main .tag.green{background:#2DD4BF!important;color:#0F172A!important}
+html body .shell main .tag.amber{background:#EA580C!important;color:#000000!important}
+@media(max-width:850px){
+ /* Integrated search retains typing and keyboard access; remove its duplicate launcher. */
+ .lx-tools:has(#lx-search-slot)>.ux.u471{display:none!important}
+ .lx-tools>*{min-width:0!important;max-width:100%!important}
+}
+
+@media(max-width:850px){.lx-tools:has(#lx-search-slot)>.lx-key-launcher{display:none!important}}

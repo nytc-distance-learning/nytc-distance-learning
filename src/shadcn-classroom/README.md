@@ -1,6 +1,12 @@
-# Grayson shadcn classroom surfaces
+# Grayson GitHub-guided classroom surfaces
 
-React 19 + shadcn/ui (Radix Maia) + Tailwind CSS 4. This is a progressive enhancement of the existing illustrated Chinese classroom, not a replacement backend.
+React 19 + official shadcn/ui Radix Maia + Tailwind CSS 4. This progressively enhances the existing classroom; it adds no backend or cloud synchronization.
+
+## Design sources
+
+The current theme uses the exact **Online Course/E-learning** palette (No. 43) from nextlevelbuilder/ui-ux-pro-max-skill, pinned to commit `6ee57c6a2942d0ab868b022229f5a20c306e9f9a`. See `design-system/grayson-guidelines/palette.json`, its source link and upstream MIT notice. Official shadcn skills supply semantic theme mapping and component composition. Do not restore the rejected custom pink theme.
+
+Primary learning/selection is teal `#0D9488` with black; secondary mint `#2DD4BF` with `#0F172A`; orange CTA `#EA580C` with black; background `#F0FDFA`; foreground `#134E4A`; white cards; muted `#E8F1F4` and `#475569`; border `#5EEAD4`. Colors and on-colors are not independently improvised.
 
 ## Build
 
@@ -9,27 +15,16 @@ npm ci
 npm run build
 ```
 
-Copy `dist/shadcn-classroom.js` and `dist/shadcn-classroom.css` into both published `chinese/` roots. The existing HTML loads `shadcn-loader.js` after the classroom application and preloads both compiled assets. `shadcn-shell.css` contains the small external host layout rule. Keep official and test HTML entrypoints aligned.
+Copy `dist/shadcn-classroom.js/css` into both published `chinese/` roots. HTML preloads these and loads `shadcn-loader.js` after the original application. The `guideline1` release loads shared `classroom-guidelines.css` for all role subpages, sidebar, footer and welcome.
 
-The `ocean1` release also uses the shared `outputs/nytc-learning/dist/classroom-colorful.css` stylesheet for the welcome page, navigation, surrounding surfaces and existing learning subpages. Ship that stylesheet and the matching illustration assets to both roots alongside the compiled classroom assets.
+## Illustration system
 
-## Scope
+18 `illustrations/guide-storybook-{a..r}.webp` sheets contain four distinct 768×512 scenes each. `illustration-catalog.js` maps page leads, 25 cultural topics, seven cooperation directions and eight units. The six unused catalog cells supply distinct welcome explanation panels. A separate `guide-storybook-welcome.webp` is the passcode hero. Artwork is original soft sculptural children’s picture-book illustration, with Chinese cultural settings, diverse ethnicities and K–12 ages. Preserve proportions and keep catalog artwork ≤360 CSS pixels. Partner logos, student uploads, icons and existing videos retain their identities.
 
-- Welcome page: accessible classroom-code field, inline validation, clear button and Enter submission through the original login form.
-- Authenticated home: role-specific next task, live classroom link, course/work/portfolio/messages shortcuts, real local work-status tabs and progress.
-- Student practice studio: preserved original learning controls below a compact overview.
-- Buttons, fields, cards, tabs, table, badges, progress, empty states and separators are generated shadcn source components.
-- Local styles use shadow-root `:host` tokens so Tailwind resets cannot affect existing subpages. Maintain this when updating tokens.
-- The shared colorful stylesheet coordinates the wider website with the shadow-root classroom palette: main blue `#1859B7`, coral actions `#C73C58`, navy text `#183657`, pale-blue reading surfaces and ocean, coral, mint and orange category surfaces.
-- Existing classroom navigation, recordings, file submissions, teacher feedback, family views, language toggle and motion settings remain owned by the original application.
-- Records remain in browser storage; this change adds no network accounts or synchronization.
+## Interaction principles
 
-## Design and accessibility
+One primary next task per role. Four consistent shortcuts. Real work-status tabs and progress. Initial cultural gallery shows six topics; native disclosure exposes every remaining activity. Keep 3D sidebar route buttons, keyboard focus, selected-page labels, 44px targets, 16px mobile fields, inline validation and real empty states. Motion respects both the app toggle and prefers-reduced-motion. Existing local recordings, attachments, teacher feedback, family views and language switching stay owned by the original app.
 
-Use project DESIGN.md and `.impeccable/design.json` for the original colorful K–12 Ocean Club visual system. Distinct original soft sculptural picture-book scenes under `illustrations/storybook-*.jpg` support role dashboards, classroom and game entry; the approved cartoons remain optional assets. Preserve the existing original picture-book art for Chinese culture, festivals, reading, projects and class units. Keep each image's proportions, use contain sizing and meaningful alt text, and keep one illustration medium consistent within each section.
+## Preservation and deployment
 
-Controls target at least 44px, code input is 16px, status tabs support arrow keys, errors use aria-invalid and an alert, and motion respects the app toggle and prefers-reduced-motion. If a stylesheet or React render fails, the original interface remains available.
-
-Third-party attribution is in THIRD-PARTY-NOTICES.txt; package-lock.json pins the reproducible dependency graph.
-
-The sidebar now uses user-requested 3D beveled route buttons with hover/focus lift, press feedback and current-page highlighting. Both reduced motion and the existing motion toggle disable movement. The latest user preference makes soft sculptural children’s picture-book imagery the principal visual style.
+Styles inside the React widget use shadow-root :host tokens, preventing resets from leaking to old subpages. If a widget stylesheet or render fails, native controls remain available. Publish matching updates to official and test in both docs/chinese and public/chinese. Never include learner browser storage in GitHub. Third-party notices remain in THIRD-PARTY-NOTICES.txt.

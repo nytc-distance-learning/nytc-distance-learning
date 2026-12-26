@@ -1,0 +1,308 @@
+[
+  {
+    "key": "a",
+    "file": "guide-storybook-a.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A diverse team of university educators co-designing Chinese culture lessons around a round table, sharing picture cards and a small bridge model. TOP RIGHT: A Chinese teacher and a white student arranging a globe and two large clock faces without numbers, planning a friendly remote class. BOTTOM LEFT: An educator organizing diverse children into small classroom groups with colored book folders. BOTTOM RIGHT: A Black child recording a spoken Chinese assignment at a desk with a microphone and an illustrated notebook.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A diverse team of university educators co-designing Chinese culture lessons around a round table, sharing picture cards and a small bridge model.",
+      "A Chinese teacher and a white student arranging a globe and two large clock faces without numbers, planning a friendly remote class.",
+      "An educator organizing diverse children into small classroom groups with colored book folders.",
+      "A Black child recording a spoken Chinese assignment at a desk with a microphone and an illustrated notebook."
+    ]
+  },
+  {
+    "key": "b",
+    "file": "guide-storybook-b.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A white child with headphones listening closely to an illustrated Chinese storybook. TOP RIGHT: A Black girl recording her own voice beside a blue tablet and an original paper-cut flower. BOTTOM LEFT: An East Asian teacher gently discussing a student's illustrated work and suggesting a next step. BOTTOM RIGHT: An Arab girl reading independently in a bright green garden corner with picture cards.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A white child with headphones listening closely to an illustrated Chinese storybook.",
+      "A Black girl recording her own voice beside a blue tablet and an original paper-cut flower.",
+      "An East Asian teacher gently discussing a student's illustrated work and suggesting a next step.",
+      "An Arab girl reading independently in a bright green garden corner with picture cards."
+    ]
+  },
+  {
+    "key": "c",
+    "file": "guide-storybook-c.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A child exploring a winding path of open picture books and Chinese cultural miniatures. TOP RIGHT: A South Asian boy organizing homework picture cards on a clipboard at a study desk. BOTTOM LEFT: Diverse children showing their own handmade picture books in a small classroom exhibition. BOTTOM RIGHT: A Black boy tending a growing sapling beside a trail of completed project cards, a metaphor for learning progress.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A child exploring a winding path of open picture books and Chinese cultural miniatures.",
+      "A South Asian boy organizing homework picture cards on a clipboard at a study desk.",
+      "Diverse children showing their own handmade picture books in a small classroom exhibition.",
+      "A Black boy tending a growing sapling beside a trail of completed project cards, a metaphor for learning progress."
+    ]
+  },
+  {
+    "key": "d",
+    "file": "guide-storybook-d.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A teacher checking a class learning chart made of colored squares and student project thumbnails, no numbers or text. TOP RIGHT: Children creating a class announcement board with a small bell and pinned picture cards. BOTTOM LEFT: A parent and teacher sharing a friendly message using illustrated paper notes and a tablet. BOTTOM RIGHT: A child posting an orange envelope into a friendly classroom inbox beside a Chinese paper-cut motif.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A teacher checking a class learning chart made of colored squares and student project thumbnails, no numbers or text.",
+      "Children creating a class announcement board with a small bell and pinned picture cards.",
+      "A parent and teacher sharing a friendly message using illustrated paper notes and a tablet.",
+      "A child posting an orange envelope into a friendly classroom inbox beside a Chinese paper-cut motif."
+    ]
+  },
+  {
+    "key": "e",
+    "file": "guide-storybook-e.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: An older East Asian teenager selecting an illustrated Chinese book from a bright reading library. TOP RIGHT: An educator arranging lesson goals as picture cards on an open planning book. BOTTOM LEFT: Two children safely organizing their drawings and audio projects in blue and green folders. BOTTOM RIGHT: A teenager adjusting simple settings on a tablet beside a tiny lock and shield model.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "An older East Asian teenager selecting an illustrated Chinese book from a bright reading library.",
+      "An educator arranging lesson goals as picture cards on an open planning book.",
+      "Two children safely organizing their drawings and audio projects in blue and green folders.",
+      "A teenager adjusting simple settings on a tablet beside a tiny lock and shield model."
+    ]
+  },
+  {
+    "key": "f",
+    "file": "guide-storybook-f.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: Multiracial teenagers in a creative learning laboratory classifying plants with a friendly original robot. TOP RIGHT: A child solving a playful puzzle with Chinese cultural picture cards and interlocking shapes. BOTTOM LEFT: Teenagers presenting an original Chinese cultural neighborhood model as their final project. BOTTOM RIGHT: A teacher demonstrating learning tools to children around a tabletop touchscreen with simple illustrated controls.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "Multiracial teenagers in a creative learning laboratory classifying plants with a friendly original robot.",
+      "A child solving a playful puzzle with Chinese cultural picture cards and interlocking shapes.",
+      "Teenagers presenting an original Chinese cultural neighborhood model as their final project.",
+      "A teacher demonstrating learning tools to children around a tabletop touchscreen with simple illustrated controls."
+    ]
+  },
+  {
+    "key": "g",
+    "file": "guide-storybook-g.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: Children exploring traditional Chinese musical instruments with a teacher, one gently trying a small drum. TOP RIGHT: A child and friendly educator following a foldout illustrated learning map in a Chinese garden. BOTTOM LEFT: Diverse overseas children sharing Chinese cultural crafts at an inclusive community celebration. BOTTOM RIGHT: Teenage students from different backgrounds meeting through a large classroom video screen, collaborating on picture books.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "Children exploring traditional Chinese musical instruments with a teacher, one gently trying a small drum.",
+      "A child and friendly educator following a foldout illustrated learning map in a Chinese garden.",
+      "Diverse overseas children sharing Chinese cultural crafts at an inclusive community celebration.",
+      "Teenage students from different backgrounds meeting through a large classroom video screen, collaborating on picture books."
+    ]
+  },
+  {
+    "key": "h",
+    "file": "guide-storybook-h.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: An educator and diverse teenagers exploring responsible AI with a small friendly robot and sorting cards. TOP RIGHT: Teenagers explaining an original mathematics problem using blocks, a ruler and a blank sketchbook. BOTTOM LEFT: Children in different places connected to a Chinese teacher through a tablet classroom, surrounded by storybooks. BOTTOM RIGHT: An early-childhood teacher telling a story to diverse preschool children sitting around a low table.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "An educator and diverse teenagers exploring responsible AI with a small friendly robot and sorting cards.",
+      "Teenagers explaining an original mathematics problem using blocks, a ruler and a blank sketchbook.",
+      "Children in different places connected to a Chinese teacher through a tablet classroom, surrounded by storybooks.",
+      "An early-childhood teacher telling a story to diverse preschool children sitting around a low table."
+    ]
+  },
+  {
+    "key": "i",
+    "file": "guide-storybook-i.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: University educators and students sharing research models and original teaching picture books at a collaborative workshop. TOP RIGHT: A young girl carefully unfolding an original red symmetrical Chinese paper-cut flower. BOTTOM LEFT: Children performing a simple original Chinese shadow-puppet scene with animal silhouettes behind a lit screen. BOTTOM RIGHT: A child using a wooden printing block to print an original red floral New Year picture.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "University educators and students sharing research models and original teaching picture books at a collaborative workshop.",
+      "A young girl carefully unfolding an original red symmetrical Chinese paper-cut flower.",
+      "Children performing a simple original Chinese shadow-puppet scene with animal silhouettes behind a lit screen.",
+      "A child using a wooden printing block to print an original red floral New Year picture."
+    ]
+  },
+  {
+    "key": "j",
+    "file": "guide-storybook-j.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A white girl flying an original swallow-shaped Chinese kite beside a stream, full kite visible. TOP RIGHT: A Black boy showing blue-and-white indigo resist-dyed fabric with simple leaf motifs. BOTTOM LEFT: A child opening a freshly tie-dyed orange, blue and green cloth above a dye basin. BOTTOM RIGHT: A child painting an original Chinese ink mountain landscape with a brush in a bright studio.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A white girl flying an original swallow-shaped Chinese kite beside a stream, full kite visible.",
+      "A Black boy showing blue-and-white indigo resist-dyed fabric with simple leaf motifs.",
+      "A child opening a freshly tie-dyed orange, blue and green cloth above a dye basin.",
+      "A child painting an original Chinese ink mountain landscape with a brush in a bright studio."
+    ]
+  },
+  {
+    "key": "k",
+    "file": "guide-storybook-k.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A child learning brush control with an educator, brush strokes and nature pictures on the paper, no readable characters. TOP RIGHT: A child studying a decorative Chinese opera-style mask on a stand, theatrical art only. BOTTOM LEFT: Two children learning to tie a red Chinese decorative knot on a craft table. BOTTOM RIGHT: A child holding a softly glowing original rabbit-shaped lantern in a Chinese courtyard.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A child learning brush control with an educator, brush strokes and nature pictures on the paper, no readable characters.",
+      "A child studying a decorative Chinese opera-style mask on a stand, theatrical art only.",
+      "Two children learning to tie a red Chinese decorative knot on a craft table.",
+      "A child holding a softly glowing original rabbit-shaped lantern in a Chinese courtyard."
+    ]
+  },
+  {
+    "key": "l",
+    "file": "guide-storybook-l.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A child sculpting small original clay animals with colorful tools. TOP RIGHT: A child painting blue leaf and flower patterns on a white ceramic bowl. BOTTOM LEFT: Diverse friends exchanging respectful holiday greetings with a lantern and handmade picture cards. BOTTOM RIGHT: A child telling an original cultural story with a small foldout picture book and expressive gestures.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A child sculpting small original clay animals with colorful tools.",
+      "A child painting blue leaf and flower patterns on a white ceramic bowl.",
+      "Diverse friends exchanging respectful holiday greetings with a lantern and handmade picture cards.",
+      "A child telling an original cultural story with a small foldout picture book and expressive gestures."
+    ]
+  },
+  {
+    "key": "m",
+    "file": "guide-storybook-m.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: Children acting as AI detectives, sorting animal and plant cards into transparent boxes and checking a rule with a magnifying glass. TOP RIGHT: A teenager explaining their own mathematics steps to a friend using blocks and a blank notebook. BOTTOM LEFT: Diverse preschoolers on a color treasure hunt finding blue, green and orange objects. BOTTOM RIGHT: Three children from different ethnic backgrounds learning friendly cross-cultural greetings in a Chinese garden.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "Children acting as AI detectives, sorting animal and plant cards into transparent boxes and checking a rule with a magnifying glass.",
+      "A teenager explaining their own mathematics steps to a friend using blocks and a blank notebook.",
+      "Diverse preschoolers on a color treasure hunt finding blue, green and orange objects.",
+      "Three children from different ethnic backgrounds learning friendly cross-cultural greetings in a Chinese garden."
+    ]
+  },
+  {
+    "key": "n",
+    "file": "guide-storybook-n.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: Children caring for a four-season learning garden with spring flowers, summer leaves, autumn fruit and winter branches. TOP RIGHT: Children discovering nature through Chinese pictographic ideas, drawing simple mountain, river, sun and tree pictures. BOTTOM LEFT: A diverse family sharing mooncakes under a luminous moon beside a Chinese garden pavilion. BOTTOM RIGHT: Children cooperating in a small dragon-boat practice activity on calm water, friendly safe setting.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "Children caring for a four-season learning garden with spring flowers, summer leaves, autumn fruit and winter branches.",
+      "Children discovering nature through Chinese pictographic ideas, drawing simple mountain, river, sun and tree pictures.",
+      "A diverse family sharing mooncakes under a luminous moon beside a Chinese garden pavilion.",
+      "Children cooperating in a small dragon-boat practice activity on calm water, friendly safe setting."
+    ]
+  },
+  {
+    "key": "o",
+    "file": "guide-storybook-o.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: Children practicing Chinese at an illustrated neighborhood fruit market with oranges and green apples, no signs or text. TOP RIGHT: An environmental learning team sorting paper, bottles and food scraps into bins marked with simple visual symbols. BOTTOM LEFT: A teacher reviewing an original student's picture book and recording constructive spoken feedback. BOTTOM RIGHT: Parents and a child looking at a portfolio of handmade school projects at home.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "Children practicing Chinese at an illustrated neighborhood fruit market with oranges and green apples, no signs or text.",
+      "An environmental learning team sorting paper, bottles and food scraps into bins marked with simple visual symbols.",
+      "A teacher reviewing an original student's picture book and recording constructive spoken feedback.",
+      "Parents and a child looking at a portfolio of handmade school projects at home."
+    ]
+  },
+  {
+    "key": "p",
+    "file": "guide-storybook-p.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: Two children greeting each other at a welcoming school garden gate. TOP RIGHT: Children counting blue and orange wooden beads beside an open illustrated book, no numerals. BOTTOM LEFT: A child describing fruit in a basket during a Chinese language activity. BOTTOM RIGHT: A diverse multigenerational family sharing a handmade family picture book.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "Two children greeting each other at a welcoming school garden gate.",
+      "Children counting blue and orange wooden beads beside an open illustrated book, no numerals.",
+      "A child describing fruit in a basket during a Chinese language activity.",
+      "A diverse multigenerational family sharing a handmade family picture book."
+    ]
+  },
+  {
+    "key": "q",
+    "file": "guide-storybook-q.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: A child showing a backpack, pencils and books in a bright school classroom. TOP RIGHT: Children preparing simple Chinese dumplings with a teacher at a safe low kitchen table. BOTTOM LEFT: Children observing a panda picture, butterflies and small garden animals while learning Chinese nature words. BOTTOM RIGHT: Teenagers presenting their original cultural capstone projects to classmates at an exhibition.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "A child showing a backpack, pencils and books in a bright school classroom.",
+      "Children preparing simple Chinese dumplings with a teacher at a safe low kitchen table.",
+      "Children observing a panda picture, butterflies and small garden animals while learning Chinese nature words.",
+      "Teenagers presenting their original cultural capstone projects to classmates at an exhibition."
+    ]
+  },
+  {
+    "key": "r",
+    "file": "guide-storybook-r.webp",
+    "prompt": "Create ONE high-quality 1536 by 1024 landscape illustration sheet with EXACTLY FOUR equally sized independent picture-book paintings in a strict 2 by 2 grid. Each quadrant is a complete 768 by 512 landscape scene. Grid boundaries exactly at x=768 and y=512. No gutters, no margins, no panel borders; no object crosses between quadrants. All four quadrants use the same premium children's storybook aesthetic: softly sculptural rounded 3D characters, tactile painted gouache, warm natural volumetric light, rich storybook environments, expressive natural faces, NO anime outlines or flat vector shapes. Original characters and scenes only. Inclusive ethnic representation, including white, Black, East Asian and South Asian people where described, diverse ages appropriate to each scene. Chinese language and cultural education context. Color art predominantly rich blue, teal, green and orange with natural red cultural crafts, neutral clothing; do not use pink backgrounds or pink clothes. Clear compositions, crisp detail, natural hands, anatomically coherent bodies. No writing, letters, numbers, logos, watermarks or captions anywhere. No borrowed branded characters. Scenes by position: TOP LEFT: An East Asian teacher and white, Black and South Asian children making red paper-cut art and a lantern in a blue-and-green Chinese studio. TOP RIGHT: Three diverse children practicing greetings with picture cards beside a Chinese garden bridge. BOTTOM LEFT: A white parent and an East Asian parent reading a Chinese cultural picture book with their children in a green courtyard. BOTTOM RIGHT: A child listening and speaking into a small microphone while following Chinese picture cards at a study desk.",
+    "sceneOrder": [
+      "top-left",
+      "top-right",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "scenes": [
+      "An East Asian teacher and white, Black and South Asian children making red paper-cut art and a lantern in a blue-and-green Chinese studio.",
+      "Three diverse children practicing greetings with picture cards beside a Chinese garden bridge.",
+      "A white parent and an East Asian parent reading a Chinese cultural picture book with their children in a green courtyard.",
+      "A child listening and speaking into a small microphone while following Chinese picture cards at a study desk."
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6ee57c6a2942d0ab868b022229f5a20c306e9f9a/src/ui-ux-pro-max/data/colors.csv",
+  "record": {
+    "No": "43",
+    "Product Type": "Online Course/E-learning",
+    "Primary": "#0D9488",
+    "On Primary": "#000000",
+    "Secondary": "#2DD4BF",
+    "On Secondary": "#0F172A",
+    "Accent": "#EA580C",
+    "On Accent": "#000000",
+    "Background": "#F0FDFA",
+    "Foreground": "#134E4A",
+    "Card": "#FFFFFF",
+    "Card Foreground": "#134E4A",
+    "Muted": "#E8F1F4",
+    "Muted Foreground": "#475569",
+    "Border": "#5EEAD4",
+    "Destructive": "#DC2626",
+    "On Destructive": "#FFFFFF",
+    "Ring": "#0D9488",
+    "Notes": "Progress teal + achievement orange [Accent adjusted from #F97316]"
+  },
+  "componentGuidelines": "https://github.com/shadcn-ui/ui/tree/main/skills/shadcn",
+  "principles": [
+    "One primary next task per view",
+    "Group related learning content",
+    "Progressive disclosure for the 25-topic gallery",
+    "Consistent semantic colors across three roles",
+    "Text and labels accompany status colors",
+    "44px targets and keyboard focus",
+    "Visible validation and real empty states",
+    "Reduced-motion and app motion-toggle support"
+  ],
+  "notes": "Exact palette row retained. Orange accent is the main call-to-action; primary teal is the learning/selection color. No pink UI palette. Existing local Nunito typography retained for consistency."
+}

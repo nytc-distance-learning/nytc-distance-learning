@@ -8,10 +8,10 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        ocean: "bg-course-ocean text-course-ocean-ink hover:bg-course-ocean/80",
-        coral: "bg-course-coral text-course-coral-ink hover:bg-course-coral/80",
-        mint: "bg-course-mint text-course-mint-ink hover:bg-course-mint/80",
-        orange: "bg-course-orange text-course-orange-ink hover:bg-course-orange/80",
+        learning: "bg-course-learning text-course-learning-ink hover:bg-course-learning/80",
+        practice: "bg-course-practice text-course-practice-ink hover:bg-course-practice/80",
+        portfolio: "bg-course-portfolio text-course-portfolio-ink hover:bg-course-portfolio/80",
+        community: "bg-course-community text-course-community-ink hover:bg-course-community/80",
         default: "bg-primary text-primary-foreground hover:bg-primary/90",
         outline:
           "border-border bg-background text-foreground hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground",
