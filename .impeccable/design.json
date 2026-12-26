@@ -1,26 +1,26 @@
 {
-  "name": "Grayson GitHub-guided E-learning",
+  "name": "Grayson Learning Adventures",
   "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6ee57c6a2942d0ab868b022229f5a20c306e9f9a/src/ui-ux-pro-max/data/colors.csv",
   "paletteRecord": {
-    "No": "43",
-    "Product Type": "Online Course/E-learning",
-    "Primary": "#0D9488",
-    "On Primary": "#000000",
-    "Secondary": "#2DD4BF",
+    "No": "152",
+    "Product Type": "Kids Learning (ABC & Math)",
+    "Primary": "#2563EB",
+    "On Primary": "#FFFFFF",
+    "Secondary": "#F59E0B",
     "On Secondary": "#0F172A",
-    "Accent": "#EA580C",
+    "Accent": "#EC4899",
     "On Accent": "#000000",
-    "Background": "#F0FDFA",
-    "Foreground": "#134E4A",
+    "Background": "#EFF6FF",
+    "Foreground": "#0F172A",
     "Card": "#FFFFFF",
-    "Card Foreground": "#134E4A",
-    "Muted": "#E8F1F4",
+    "Card Foreground": "#0F172A",
+    "Muted": "#F1F5FD",
     "Muted Foreground": "#475569",
-    "Border": "#5EEAD4",
+    "Border": "#E4ECFC",
     "Destructive": "#DC2626",
     "On Destructive": "#FFFFFF",
-    "Ring": "#0D9488",
-    "Notes": "Progress teal + achievement orange [Accent adjusted from #F97316]"
+    "Ring": "#2563EB",
+    "Notes": "Learning blue + play yellow + fun pink"
   },
   "principles": [
     "One primary next task per view",
@@ -40,5 +40,19 @@
     768,
     1024,
     1440
-  ]
+  ],
+  "appliedRoles": {
+    "primary": "#2563EB",
+    "onPrimary": "#FFFFFF",
+    "cta": "#F59E0B",
+    "onCta": "#0F172A",
+    "background": "#EFF6FF",
+    "surface": "#FFFFFF",
+    "foreground": "#0F172A",
+    "border": "#E4ECFC",
+    "progress": "#16A34A",
+    "onProgress": "#000000"
+  },
+  "paletteExceptions": "Kids Learning row 152 is the source. Pink accent omitted at user request; existing secondary gold is used for CTA. Progress green comes from row 78. No pink or purple UI. Local Nunito/CJK retained.",
+  "references": "design-system/grayson-guidelines/REFERENCES.md"
 }

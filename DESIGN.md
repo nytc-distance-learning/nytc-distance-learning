@@ -1,13 +1,13 @@
 # Grayson Chinese learning: GitHub-guided design system
 
 ## Sources and current user direction
-Use the verified UI UX Pro Max `Online Course/E-learning` palette, CSV row No. 43, at commit 6ee57c6a2942d0ab868b022229f5a20c306e9f9a. Exact source and values are in design-system/grayson-guidelines/palette.json. Apply shadcn official semantic theming and component composition. Do not invent a new palette or introduce pink. LingoAce remains a broad usability reference, never copied assets, claims or layouts.
+Use the verified UI UX Pro Max `Kids Learning (ABC & Math)` palette, CSV row No. 152, at commit 6ee57c6a2942d0ab868b022229f5a20c306e9f9a. Exact source and values are in design-system/grayson-guidelines/palette.json. Apply shadcn official semantic theming and component composition. Do not invent a new palette or introduce pink. LingoAce remains a broad usability reference, never copied assets, claims or layouts.
 
-## Color roles (verbatim upstream values)
-Primary learning/selection #0D9488 with black #000000; secondary #2DD4BF with #0F172A; accent/CTA #EA580C with black #000000. Canvas #F0FDFA; foreground #134E4A; card #FFFFFF; muted #E8F1F4; muted text #475569; border #5EEAD4; destructive #DC2626 with white; focus #0D9488. Input boundaries may use the existing foreground token for stronger non-text contrast. Hero focus uses upstream on-primary black. Transparent tints derive only from these colors. Logos keep official artwork colors.
+## Color roles
+Blue #2563EB with white #FFFFFF is the learning/navigation color. Gold #F59E0B with dark #0F172A is the primary action. Canvas #EFF6FF; foreground #0F172A; white cards; muted #F1F5FD; muted text #475569; border #E4ECFC; destructive #DC2626. Source row 152's pink accent is deliberately omitted at the user's request; no purple. Green #16A34A from Language Learning row 78 is reserved for progress/portfolio accents, with black on saturated green. Illustration and institution logo colors remain intrinsic.
 
 ## Design principles
-One clear next task per role. Group related learning content with consistent spacing and names. Keep four recognizable shortcuts to courses, work, portfolios and messages. Show six cultural topics initially; native disclosure reveals all remaining topics. Retain every existing course and learning function.
+One clear next task per role. Group related learning content with consistent spacing and names. Keep four recognizable shortcuts to courses, work, portfolios and messages. Use softly dimensional buttons, generous white work surfaces, a blue task hero and gold actions. Three clickable learning-journey steps connect existing routes. Milestones show only teacher-approved work counts, not invented points or certificates. Search and learning tools remain in a keyboard-accessible disclosure. Show six cultural topics initially; native disclosure reveals all remaining topics. Retain every existing course and learning function.
 Use the existing shadcn Maia geometry and local Nunito/CJK font stack. 16px mobile inputs, 44px minimum touch controls, visible keyboard focus, inline validation, real empty states and text labels for status. Keep readable neutral work areas around colorful picture-book imagery.
 
 ## Images
@@ -19,3 +19,7 @@ Retain the requested softly beveled 3D navigation, real native page buttons, ari
 
 ## Publication and product boundaries
 Publish all site changes to both docs/chinese and public/chinese, official and test routes. Official keeps code entry; test defaults to teacher preview. Preserve bilingual behavior and all three role workflows. Records remain browser-local; no invented backend, student records or testimonials. Never publish learner storage. Header has no institution logos; compact footer keeps linked bilingual institutional artwork.
+
+
+## Learning Adventures motion
+Use original, brief feedback inspired by the verified motion study in REFERENCES.md. One-time viewport entrance240ms; pointer depth no more than1.5degrees/2px per axis; instant native touch controls. Reduce/off/hidden/dialog states cancel movement. No scroll hijack, cursor replacement or external asset fetch. UI uses still picture-book art with surface animation; do not describe it as newly rigged character animation or WebGL.
