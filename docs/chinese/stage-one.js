@@ -140,11 +140,11 @@ const stageOne = (() => {
   function modulesPage(practiceBank) {
     const n=selected(), w=current(), i=Math.floor((n-1)/6), phase=phases[i];
     return heading(...name,format())+`<div class="s1-course">
-      <section class="card pad"><label for="s1-week">${L('选择周次与课题','Choose a week and topic')}</label>
-      <select id="s1-week">${phases.map((p,j)=>`<optgroup label="${esc(range(j)+' · '+L(...p))}">${stageOneWeeks.slice(6*j,6*j+6).map((week,k)=>{
+      <section class="card pad s1-week-picker"><div class="s1-picker-heading"><div><span class="eyebrow">${L('课程导航','COURSE NAVIGATION')}</span><label for="s1-week">${L('选择周次与课题','Choose a week and topic')}</label></div><strong>${weekLabel(n)}</strong></div>
+      <div class="s1-select-wrap"><select id="s1-week" aria-describedby="s1-week-help">${phases.map((p,j)=>`<optgroup label="${esc(range(j)+' · '+L(...p))}">${stageOneWeeks.slice(6*j,6*j+6).map((week,k)=>{
         const x=6*j+k+1;
         return `<option value="${x}" ${x===n?'selected':''}>${weekLabel(x)} · ${esc(L(...week.title))}</option>`;
-      }).join('')}</optgroup>`).join('')}</select>
+      }).join('')}</optgroup>`).join('')}</select><span class="s1-select-arrow" aria-hidden="true">⌄</span></div><p id="s1-week-help" class="s1-picker-help">${L('打开菜单查看第 1–24 周。当前周次会自动保留。','Open the menu to browse Weeks 1–24. Your current week stays selected.')}</p>
       <div class="actions s1-shortcuts">${stageOneWeeks.map((v,k)=>v.sample?openButton(k+1,L(...v.title)):'').join('')}</div>
       </section>
       <nav class="lesson-links" aria-label="${L('本周学习','This week')}">
