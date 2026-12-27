@@ -35,6 +35,8 @@ const stageOne = (() => {
   const numberOf = id => stageOneWeeks.findIndex((_,i)=>weekId(i+1)===id)+1;
   const assigned = n => data.extra.find(t=>t.id===weekId(n));
   const selected = () => {
+    const requested = Number(new URLSearchParams(window.location.search).get('week'));
+    if(Number.isInteger(requested) && requested>=1 && requested<=24) return requested;
     const n=Number(sessionStorage.getItem('grayson-stage1-week'));
     return Number.isInteger(n) && n>=1 && n<=24 ? n : (window.GraysonCalendar?.next()?.week || 1);
   };
@@ -146,6 +148,11 @@ const stageOne = (() => {
         return `<option value="${x}" ${x===n?'selected':''}>${weekLabel(x)} · ${esc(L(...week.title))}</option>`;
       }).join('')}</optgroup>`).join('')}</select><span class="s1-select-arrow" aria-hidden="true">⌄</span></div><p id="s1-week-help" class="s1-picker-help">${L('打开菜单查看第 1–24 周。当前周次会自动保留。','Open the menu to browse Weeks 1–24. Your current week stays selected.')}</p>
       <div class="actions s1-shortcuts">${stageOneWeeks.map((v,k)=>v.sample?openButton(k+1,L(...v.title)):'').join('')}</div>
+      </section>
+      <section class="card pad s1-week-map" aria-labelledby="s1-week-map-title">
+        <div class="s1-map-heading"><div><span class="eyebrow">${L('24 周学习地图','24-WEEK LEARNING MAP')}</span><h2 id="s1-week-map-title">${L('每周都有自己的课程页面','Every week has its own course page')}</h2></div><span class="s1-map-count">24 ${L('周','weeks')}</span></div>
+        <p class="s1-map-intro">${L('选择一周即可打开、收藏或分享对应的课程子页面。','Choose a week to open, bookmark, or share its dedicated course page.')}</p>
+        <div class="s1-week-grid">${stageOneWeeks.map((week,k)=>{const x=k+1;return `<a class="s1-week-card${x===n?' is-current':''}" href="?week=${x}" data-s1-week="${x}" aria-label="${esc(L('打开第 '+x+' 周：'+week.title[0],'Open Week '+x+': '+week.title[1]))}"${x===n?' aria-current="page"':''}><span class="s1-week-number">${L('第 '+x+' 周','Week '+x)}</span><strong>${esc(L(...week.title))}</strong><small>${L('第 '+(2*x-1)+'–'+(2*x)+' 节 · 每节 75 分钟','Classes '+(2*x-1)+'–'+(2*x)+' · 75 min each')}</small></a>`}).join('')}</div>
       </section>
       <nav class="lesson-links" aria-label="${L('本周学习','This week')}">
         <button type="button" data-step-to="week-practice">${I('book')}${L('课前预习','Before class')}</button>
@@ -270,9 +277,13 @@ const stageOne = (() => {
     if(link && role && view==='modules')return jump(link.dataset.stepTo);
     const b=e.target.closest('[data-s1-week],[data-s1-publish]');
     if(!b||!role)return;
-    if(b.dataset.s1Week)viewWeek(Number(b.dataset.s1Week),true);
+    if(b.dataset.s1Week){
+      if(b.tagName==='A'){e.preventDefault();const url=new URL(location.href);url.searchParams.set('week',b.dataset.s1Week);history.pushState({},'',url);}
+      viewWeek(Number(b.dataset.s1Week),true);
+    }
     else assign(Number(b.dataset.s1Publish),document.getElementById('s1-response')?.value);
   });
+  window.addEventListener('popstate',()=>{if(view==='modules')go('modules')});
   return {planningPanel,openPart,modulesPage,guide,name,format,numberOf,weekLabel,range,current,selected,phases,weeks:stageOneWeeks,assigned,openButton,phaseButtons,progressPanel,schedulePanel,mapWork};
 })();
 window.GraysonStage = stageOne;

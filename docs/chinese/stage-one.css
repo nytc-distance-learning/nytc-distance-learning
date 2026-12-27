@@ -11,6 +11,9 @@
 .s1-week-picker{border:2px solid #2563eb;background:linear-gradient(135deg,#eff6ff 0%,#ffffff 72%);box-shadow:0 8px 24px #2563eb1c}
 .s1-picker-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:10px}.s1-picker-heading label{display:block;font-size:1.16rem;font-weight:850;color:#0f2748;margin-top:4px}.s1-picker-heading>strong{padding:8px 12px;border-radius:999px;background:#2563eb;color:#fff;font-size:.95rem;white-space:nowrap}
 .s1-select-wrap{position:relative}.s1-select-wrap select{appearance:none;-webkit-appearance:none;padding:12px 48px 12px 15px;min-height:56px;border:2px solid #2563eb;border-radius:14px;background:#fff;color:#0f2748;font-weight:750;cursor:pointer;box-shadow:0 3px 0 #b8cdf7}.s1-select-wrap select:hover{background:#f8fbff}.s1-select-wrap select:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}.s1-select-arrow{position:absolute;right:16px;top:50%;transform:translateY(-55%);font-size:1.65rem;line-height:1;color:#2563eb;pointer-events:none;font-weight:900}.s1-picker-help{margin:9px 0 0;color:#475569;font-size:.92rem}
+.s1-week-map{margin-top:16px;background:#fff;border:1px solid #dbe7fb}
+.s1-map-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}.s1-map-heading h2{margin:.2rem 0 0;font-size:1.25rem;color:#0f2748}.s1-map-count{padding:7px 11px;border-radius:999px;background:#fef3c7;color:#7c4508;font-weight:800;white-space:nowrap}.s1-map-intro{margin:8px 0 14px;color:#475569}
+.s1-week-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.s1-week-card{display:flex;min-height:122px;flex-direction:column;gap:6px;padding:13px 14px;border:1px solid #d7e4f8;border-radius:14px;background:linear-gradient(145deg,#f8fbff,#fff);color:#0f2748;text-decoration:none;box-shadow:0 3px 0 #e4ecfc;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,background .18s ease}.s1-week-card:hover,.s1-week-card:focus-visible{transform:translateY(-2px);border-color:#2563eb;box-shadow:0 6px 14px #2563eb1f;outline:0}.s1-week-card.is-current{border:2px solid #2563eb;background:#eff6ff;box-shadow:0 4px 0 #b8cdf7}.s1-week-number{font-size:.78rem;font-weight:800;color:#2563eb;letter-spacing:.02em}.s1-week-card strong{font-size:1rem;line-height:1.35}.s1-week-card small{margin-top:auto;color:#475569;line-height:1.35}
 .s1-course #s1-response{width:auto}
 .s1-course .s1-actions,.s1-shortcuts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-block:12px}
 .s1-actions label{margin:0}
@@ -34,6 +37,8 @@
 .s1-plan small{display:block;color:#475569}
 @media(max-width:680px){.s1-plan li{grid-template-columns:1fr;gap:4px}.s1-plan small{display:inline;margin-inline-start:6px}.s1-shortcuts>.btn{white-space:normal;height:auto;max-width:100%}}
 @media(max-width:600px){.s1-picker-heading{align-items:flex-start;flex-direction:column;gap:8px}.s1-picker-heading>strong{align-self:flex-start}.s1-select-wrap select{font-size:1rem}}
+@media(max-width:900px){.s1-week-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.s1-map-heading{align-items:flex-start;flex-direction:column;gap:8px}.s1-week-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.s1-week-card{min-height:116px;padding:11px}.s1-week-card strong{font-size:.94rem}}
 .stage-week-art{width:min(100%,620px);aspect-ratio:3/2;margin:0 auto 1rem;border-radius:1rem;background-color:#edf4ef;background-size:202% auto;background-repeat:no-repeat;box-shadow:0 4px 16px #173e3c18}
 
 /* Weekly shortcuts share destinations with the classroom dashboard. */
