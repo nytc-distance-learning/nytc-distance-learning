@@ -407,3 +407,4 @@ html body #app>header.topbar:has(.partner-signature){
   #app .partner-cross{align-self:center;font-size:21px}
 }
 
+#app .entry-masthead .entry-eagle{display:none!important}
