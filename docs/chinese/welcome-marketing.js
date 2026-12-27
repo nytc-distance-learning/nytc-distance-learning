@@ -1,4 +1,3 @@
-(()=>{function addEagleEntry(){document.querySelectorAll('.entry-masthead').forEach(m=>{if(m.querySelector('.entry-eagle'))return;const a=document.createElement('a');a.className='entry-eagle';a.href='https://eagleacademybk.org/history-of-eagle';a.target='_blank';a.rel='noopener noreferrer';a.innerHTML='<img src="https://img1.wsimg.com/isteam/ip/abc5ac31-c089-426a-9389-a82604f17e37/new%20logo%20august-0005.JPG/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true" alt="Eagle Foundation Academy"><span>Eagle Foundation Academy</span>';m.append(a)})}document.addEventListener('grayson-render',addEagleEntry);setTimeout(addEagleEntry,800)})();
 'use strict';
 // Use the same picture-book source during first paint and when opening the zoom view.
 // Course practice has its own wide conversational illustration.
