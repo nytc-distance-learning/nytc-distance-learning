@@ -353,6 +353,8 @@ html body #app .learning-sidebar.sidebar-refined .sidebar-mobile-toggle{
 /* The SVG supplies the white seal on the left of the university wordmark. */
 #app .partner-jiangxi .partner-mark{background:#8b1029;box-shadow:0 0 0 1px #8b1029}
 #app .partner-grayson .partner-mark img{width:140%;height:140%;inset:-14% auto auto -25%;object-position:center}
+#app .partner-eagle .partner-mark{width:76px;height:48px;aspect-ratio:auto;border-radius:8px;background:#fff;box-shadow:0 1px 5px #0f172a18}
+#app .partner-eagle .partner-mark img{object-fit:contain;object-position:center}
 #app .partner-text{display:grid;gap:4px;min-width:0;text-wrap:balance}
 #app .partner-text strong{font-size:17px;line-height:1.28;font-weight:800;letter-spacing:.025em}
 #app .partner-text small{font:600 12px/1.32 system-ui,sans-serif;color:#334155}
