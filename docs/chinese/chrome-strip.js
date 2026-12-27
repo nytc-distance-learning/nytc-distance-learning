@@ -1,4 +1,5 @@
 (()=>{
+ function renameEagle(){document.querySelectorAll('.compact-eagle-logo').forEach(img=>{const span=img.parentElement.querySelector('span');if(span)span.innerHTML='Eagle Foundation Academy'});document.querySelectorAll('.joint-brand-eagle').forEach(a=>{a.title='Eagle Foundation Academy';a.setAttribute('aria-label','Eagle Foundation Academy')})}
  const eagle='https://img1.wsimg.com/isteam/ip/abc5ac31-c089-426a-9389-a82604f17e37/new%20logo%20august-0005.JPG/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true';
  function chrome(){
   document.querySelectorAll('footer.public-footer,footer.class-partner-footer').forEach(footer=>{
@@ -9,5 +10,5 @@
    footer.append(nav); if(credits)footer.append(credits);
   });
  }
- document.addEventListener('grayson-render',chrome); chrome();
+ document.addEventListener('grayson-render',()=>{chrome();renameEagle()}); chrome(); renameEagle();
 })();
