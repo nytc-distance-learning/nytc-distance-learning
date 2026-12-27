@@ -19,10 +19,10 @@ export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,artUr
  const labelStatus=s=>s==='approved'?t('已确认','Approved'):s==='submitted'?t('待批改','To review'):s==='revision'?t('需修改','Revise'):t('待提交','To do');
  const tabs=teacher?[['submitted',t('待批改','To review')],['revision',t('需修改','Revise')],['all',t('全部','All')]]:parent?[['all',t('学习作品','Work')],['feedback',t('教师反馈','Feedback')]]:[['todo',t('待提交','To do')],['feedback',t('教师反馈','Feedback')],['all',t('全部','All')]];
  const visible=s=>items.filter(a=>(!parent||a.status!=='todo')&&(s==='all'||(s==='feedback'?['revision','approved'].includes(a.status):s==='todo'?a.status==='todo'||a.status==='revision':a.status===s)));
- const title=teacher?t('老师，今天从这里开始','Your teaching day starts here'):parent?t('每一步成长，都看得见','Follow every step of learning'):t('今天，一起发现中文','A new discovery in Chinese');
- const primary=next?next.title:teacher?t('准备好下一堂中文课','Prepare your next Chinese class'):parent?t('从作品里，看见孩子的进步','See growth through their work'):t('从一句中文开始','Start with one phrase');
- const button=next?(teacher?t('打开批改','Review this work'):t('继续这份作业','Continue this activity')):parent?t('查看作品与反馈','View work & feedback'):teacher?t('查看班级作业','View class activities'):t('开始中文练习','Start practising');
- const links=[['modules',BookOpen01Icon,t('课程单元','Course units')],['assignments',Task01Icon,t(teacher?'作业与批改':parent?'学习作品':'我的作业',teacher?'Work & feedback':parent?'Learning work':'My activities')],['portfolio',Folder01Icon,t('作品档案','Portfolio')],['messages',Message01Icon,t('家校消息','Messages')]];
+ const title=t('在文化探索中学中文','Learning Mandarin Through Cultural Discovery');
+ const primary=next?next.title:model.weekTitle;
+ const button=next?(teacher?t('打开批改','Review this work'):t('继续这份作业','Continue this activity')):parent?t('查看每周课程','Explore the week'):teacher?t('准备本周课程','Plan this week'):t('进入本周课程','Explore this week');
+ const links=[['modules',BookOpen01Icon,t('24 周课程','24-week course')],['assignments',Task01Icon,t(teacher?'作业与批改':parent?'学习作品':'我的作业',teacher?'Work & feedback':parent?'Learning work':'My activities')],['portfolio',Folder01Icon,t('作品档案','Portfolio')],['messages',Message01Icon,t('家校消息','Messages')]];
  const pictureLabel=teacher
   ?t('老师和学生在教室里制作剪纸和灯笼','A teacher and students making paper cutouts and lanterns in class')
   :parent?t('家长和孩子们一起欣赏绘本','Parents and students exploring a picture book together')
@@ -31,14 +31,14 @@ export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,artUr
  return <div className="garden-dashboard flex min-w-0 flex-col">
   <header className="dashboard-heading">
    <h1>{title}</h1>
-   <p className="helper-copy">{t('中文探索班','Chinese Explorers')} · {teacher?t('备课、批改和跟进学习进度','Plan a class, review work and track progress'):parent?t('查看课堂作品和老师的建议','Explore classwork and teacher feedback'):t('听一听，说一说，读一读','Listen, speak and read')}</p>
+   <p className="helper-copy">{t('第一阶段 · 24 周 · 48 节直播课 · 每节 75 分钟 · 共 60 小时','Stage 1 · 24 weeks · 48 live classes · 75 minutes per class · 60 hours')}</p>
   </header>
   <Card variant="highlight" size={practice?'sm':'default'} className="garden-hero">
    <div className="garden-layout">
     <div className="garden-task flex min-w-0 flex-col gap-5">
      <CardHeader>
       <CardTitle><h2>{primary}</h2></CardTitle>
-      <CardDescription>{next?next.detail:teacher?t('查看学生提交，留下具体建议，也可以提前安排课堂活动。','Review submissions, leave helpful feedback or prepare a class.'):parent?t('录音、作品和老师的建议，记录每一次认真练习。','Recordings, projects and teacher feedback follow every practice.'):t('听一听、试着说，留下自己的中文表达。','Listen, try saying it, and make the language your own.')}</CardDescription>
+      <CardDescription>{next?next.detail:teacher?t('A 课引入文化和词句，B 课引导同伴对话。选择周次，查看活动并发布本周作业。','Introduce the theme and phrases in Class A. Guide a partner exchange in Class B, then publish a weekly activity.'):parent?t('请孩子教你一句中文，一起想想生活中什么时候能用上。','Ask your learner to teach you one phrase. Where could you use it together?'):t('A 课探索文化、学说中文，B 课和同伴一起用中文完成任务。','Discover a cultural theme in Class A. In Class B, use your new Mandarin in a conversation with a partner.')}</CardDescription>
      </CardHeader>
      <CardFooter className="flex-wrap gap-3">
       <Button name="dashboard-next" onClick={onNext} size="lg">{button}<HugeiconsIcon icon={ArrowRight01Icon} data-icon="inline-end"/></Button>
@@ -56,7 +56,7 @@ export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,artUr
   <section aria-labelledby="garden-steps" className="garden-route">
    <h2 id="garden-steps">{routeLabel}</h2>
    <div className="learning-journey">{[
-   ['modules',t(teacher?'准备课程':parent?'查看课程':'选一个主题',teacher?'Prepare a class':parent?'Explore courses':'Choose a theme'),t('听说读写与文化','Language & culture')],
+   ['modules',t(teacher?'准备课程':parent?'查看课程':'探索本周课题',teacher?'Prepare a class':parent?'Explore courses':'Explore this week'),t('听说读写与文化','Culture and conversation')],
    ['assignments',t(teacher?'查看提交':parent?'欣赏作品':'留下作品',teacher?'Review submissions':parent?'See learning work':'Make something'),t('文字、录音与项目','Writing, audio & projects')],
    ['progress',t(teacher?'跟进学习':parent?'了解进步':'看看进步',teacher?'Follow up':parent?'Follow progress':'See your progress'),t('教师反馈与学习记录','Feedback & learning records')]
   ].map(([id,label,detail],i)=><Button className="journey-step" variant="outline" name={'journey-'+id} key={id} onClick={()=>onNavigate(id)}><span className="journey-number">{i+1}</span><span className="journey-copy"><strong>{label}</strong><small>{detail}</small></span></Button>)}</div>

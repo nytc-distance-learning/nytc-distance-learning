@@ -74,7 +74,6 @@
     const enter = links.querySelector('.public-enter');
     if(enter) enter.textContent=L('输入课堂代码','Class code');
     home.querySelector('.kids-demo summary').textContent=L('查看学生、老师和家长的体验代码','View all three demo codes');
-    home.querySelector('.kids-hero-description').textContent=L('听一句，跟着说，把今天的故事讲给大家。','Listen, say it out loud, and share a story from your day.');
     const watch = document.createElement('a');
     watch.href='#class-film';
     watch.className='watch-film';

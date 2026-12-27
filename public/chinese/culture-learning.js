@@ -16,7 +16,7 @@ const arts=[
 ['porcelainart','青花瓷纹样','Blue-white porcelain',12,'我的图案把花和叶子连在一起。','Wǒ de túàn bǎ huā hé yèzi lián zài yīqǐ.','My pattern connects flowers and leaves.']
 ];
 const bands=[['k2','K–2','观察 · 命名 · 一句话','Observe, name, say a sentence'],['g35','3–5','顺序 · 描述 · 小故事','Sequence, describe, tell a story'],['g68','6–8','比较 · 合作 · 解释','Compare, collaborate, explain'],['g912','9–12','研究 · 策展 · 论证','Research, curate, justify']];
-let band='k2',selected=0,paused=false;
+let band='g68',selected=0,paused=false;
 function prompt(a){const name=L(a[1],a[2]);return {
 k2:L('观察'+name+'的颜色和形状。选两个词，用“这是……／我看见……”说一句话；可录音，也可由老师代记。','Observe colors and shapes. Choose two words and say “This is…” or “I see…”. Record or ask the teacher to transcribe.'),
 g35:L('为'+name+'设计一个原创小作品，用“先、再、最后”写或说3–5句，说明制作顺序。','Create an original design. Explain your process in 3–5 sentences using first, next and finally.'),

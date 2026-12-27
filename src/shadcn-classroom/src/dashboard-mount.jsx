@@ -18,11 +18,17 @@ export function mountDashboard(assetBase){
  css.onload=()=>{if(current!==entry||!workspace.isConnected)return;
   const all=tasks(),sub=data.submissions||{},status=a=>sub[a.id]?.status;
   const c={total:all.length,todo:all.filter(a=>!status(a)).length,submitted:all.filter(a=>status(a)==='submitted').length,revision:all.filter(a=>status(a)==='revision').length,approved:all.filter(a=>status(a)==='approved').length};
-  const next=role==='teacher'?all.find(a=>status(a)==='submitted'):role==='student'?(all.find(a=>status(a)==='revision')||all.find(a=>!status(a))):null;
-  const model={role,locale:lang,counts:c,practice,items:all.map(a=>({id:a.id,title:L(a.zh,a.en),status:status(a)||'todo',detail:L('单元 ','Unit ')+a.unit,feedback:sub[a.id]?.feedback||''})),next:next?{title:L(next.zh,next.en),detail:L('单元 ','Unit ')+next.unit+' · '+(next.type==='audio'?L('录音作业','Audio activity'):L('文字与作品','Written work'))}:null};
+  const stage=window.GraysonStage;
+  const weekly=a=>stage?.numberOf(a.id);
+  const next=role==='teacher'?all.find(a=>status(a)==='submitted'):role==='student'?(all.find(a=>status(a)==='revision')||all.find(a=>weekly(a)&&!status(a))):null;
+  const detail=a=>weekly(a)?stage.range(a.unit-1):L('练习单元 ','Practice unit ')+a.unit;
+  const model={role,locale:lang,counts:c,practice,
+    weekTitle:stage?stage.weekLabel(stage.selected())+' · '+L(...stage.current().title):'',
+    items:all.map(a=>({id:a.id,title:L(a.zh,a.en),status:status(a)||'todo',detail:detail(a),feedback:sub[a.id]?.feedback||''})),
+    next:next?{title:L(next.zh,next.en),detail:detail(next)+' · '+(next.type==='audio'?L('录音作业','Audio activity'):L('文字与作品','Written work'))}:null};
   old.forEach(n=>n.style.setProperty('display','none','important'));workspace.classList.add('astryx-workspace','shadcn-workspace');
   const navigate=id=>{if(id==='assignments'){filter='all';lmsQuery=''}go(id)},filterWork=s=>{filter=s;lmsQuery='';go('assignments')};
-  const onOpen=id=>{currentId=id;go('work')};const onNext=()=>{if(next){currentId=next.id;go('work')}else if(role==='parent')go('portfolio');else if(role==='teacher')go('assignments');else if(practice){const panel=workspace.querySelector('.studio-tabs');panel?.scrollIntoView({block:'start',behavior:'instant'});panel?.querySelector('button')?.focus()}else{studioOverview=false;go('home')}};
+  const onOpen=id=>{currentId=id;go('work')};const onNext=()=>{if(next)onOpen(next.id);else go('modules')};
   const scene=window.GraysonIllustrations?.entry(window.GraysonIllustrations.pages[role]);const root=createRoot(container);entry.root=root;root.render(<DashboardBoundary restore={restore}><Dashboard model={model} onNavigate={navigate} onFilter={filterWork} onNext={onNext} onOpen={onOpen} artUrl={new URL(scene?.src||'illustrations/guide-storybook-r.webp?v=stories1',assetBase).href} artIndex={scene?.index||0}/></DashboardBoundary>);
  };
 }

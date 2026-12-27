@@ -1,0 +1,19 @@
+/* Keep the existing cards, buttons and type scale. Scope the new learning content. */
+.s1-pair,.s1-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-block:16px}
+.s1-pair>.choice{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:.4rem}
+.s1-pair>.choice>*{margin-block:0}
+.s1-pair>.choice>button{margin-block-start:auto}
+.s1-course{min-width:0;overflow-wrap:anywhere}
+.s1-course .s1-model{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:1rem;margin:.5rem 0 1rem;border-radius:16px;background:#eff6ff;color:#0f172a}
+.s1-model [lang=zh-Hans]{font-size:1.2rem;line-height:1.6}
+.s1-pinyin{font-family:var(--tone-face);color:#475569;line-height:1.6}
+.s1-course select{width:100%;min-width:0;max-width:100%;font-size:1rem;min-height:46px}
+.s1-course #s1-response{width:auto}
+.s1-course .s1-actions,.s1-shortcuts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-block:12px}
+.s1-actions label{margin:0}
+.s1-details>summary{cursor:pointer;padding-block:12px;line-height:1.5;min-height:44px;font-weight:800}
+.s1-plan{list-style:none;padding:0;margin:0}
+.s1-plan li{display:grid;grid-template-columns:minmax(130px,22%) minmax(0,1fr);gap:12px;padding-block:14px;border-bottom:1px solid #e4ecfc}
+.s1-plan li:last-child{border:0}
+.s1-plan small{display:block;color:#475569}
+@media(max-width:680px){.s1-plan li{grid-template-columns:1fr;gap:4px}.s1-plan small{display:inline;margin-inline-start:6px}.s1-shortcuts>.btn{white-space:normal;height:auto;max-width:100%}}
