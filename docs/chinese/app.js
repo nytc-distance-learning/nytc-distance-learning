@@ -45,6 +45,11 @@ function partnerSignature(){
    <span class="partner-mark"><img src="jxnu-logo.svg" width="48" height="48" alt=""></span>
    <span class="partner-text"><strong lang="zh-CN">江西师范大学</strong><small lang="en">Jiangxi Normal University</small></span>
   </a>
+  <span class="partner-cross" aria-hidden="true">×</span>
+  <a class="partner-eagle" href="https://eagleacademybk.org/history-of-eagle" target="_blank" rel="noopener noreferrer" title="${visit}">
+   <span class="partner-mark"><img src="https://img1.wsimg.com/isteam/ip/abc5ac31-c089-426a-9389-a82604f17e37/new%20logo%20august-0005.JPG/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true" width="48" height="48" alt="Eagle Foundation Academy"></span>
+   <span class="partner-text"><strong>Eagle Foundation Academy</strong></span>
+  </a>
  </div>`;
 }
 function header(){return `<div class="demo"><span>${L('互动原型 · 仅用测试内容 · 资料保存在本机','Interactive prototype · Test content only · Data stays in this browser')}</span><button data-act="guide">${L('使用说明','Demo guide')}</button></div><header class="topbar">${partnerSignature()}<div class="row"><button class="langbtn" data-act="lang" aria-label="${L('切换为英文','Switch to Chinese')}">${lang==='zh'?'EN / 中文':'中文 / EN'}</button>${role?`<div class="profile"><span class="avatar">${role==='student'?'S':role==='teacher'?'T':'P'}</span><div>${role==='student'?L('学生 · 星星07','Student · Star07'):role==='teacher'?L('老师','Teacher'):L('家长 · 星星07','Parent · Star07')}<div class="meta">${L('演示身份','Demo role')}</div></div><button class="iconbtn" data-act="logout" aria-label="${L('退出','Sign out')}">${I('exit')}</button></div>`:''}</div></header>`}
