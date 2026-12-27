@@ -17,3 +17,29 @@
 .s1-plan li:last-child{border:0}
 .s1-plan small{display:block;color:#475569}
 @media(max-width:680px){.s1-plan li{grid-template-columns:1fr;gap:4px}.s1-plan small{display:inline;margin-inline-start:6px}.s1-shortcuts>.btn{white-space:normal;height:auto;max-width:100%}}
+.stage-week-art{width:min(100%,620px);aspect-ratio:3/2;margin:0 auto 1rem;border-radius:1rem;background-color:#edf4ef;background-size:200% 200%;background-repeat:no-repeat;box-shadow:0 4px 16px #173e3c18}
+
+/* Weekly shortcuts share destinations with the classroom dashboard. */
+.s1-course .lesson-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-block:1rem}
+.s1-course .lesson-links button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;min-width:0;padding:10px 6px;border-radius:14px;background:#eaf4ff;border:1px solid #a5c9ec;color:#153c68;font:inherit;font-weight:700;line-height:1.25;cursor:pointer}
+.s1-course .lesson-links button:nth-child(2){background:#dcf6f1;border-color:#94d8cd;color:#105451}
+.s1-course .lesson-links button:nth-child(3){background:#fff2cc;border-color:#edc86c;color:#683c0b}
+.s1-course .lesson-links button:last-child{background:#1356a2;color:white;border-color:#1356a2}
+.s1-course .lesson-links button:is(:hover,:focus-visible){box-shadow:inset 0 0 0 2px currentColor}
+.s1-course .lesson-links svg{width:20px;height:20px;flex:none}
+.s1-course .week-comment{margin:12px 0;padding:12px 18px;border-inline-start:4px solid #148078;background:#e9f8f5;color:#12423f;overflow-wrap:anywhere;white-space:pre-wrap}
+#week-plan,#s1-evidence,#week-practice,#meeting-room{scroll-margin-top:100px}
+#week-plan .stage-week-art{float:right;width:min(40%,300px);margin:0 0 1rem 1rem}
+#week-plan .s1-pair{clear:both}
+@media(max-width:1050px){.s1-course .lesson-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#week-plan .stage-week-art{float:none;margin:0 auto 1rem;width:min(100%,280px)}.s1-course .lesson-links button{font-size:14px;gap:5px}}
+.s1-session{background:#f3f8ff;border:1px solid #c6dbf5;border-radius:14px;margin-bottom:10px;padding:0 16px}
+.s1-session>summary{color:#133c71}
+.s1-session>summary small{margin-inline-start:.65em;font-weight:550}
+.s1-session[data-slot=B]{background:#ecf9f5;border-color:#c1e8da}
+.s1-session[data-slot=B]>summary{color:#0c564d}
+.s1-course .s1-question{font-size:1.08rem;line-height:1.45;font-weight:750;color:#183b69;padding:12px 18px;background:#fff6d9;border-inline-start:5px solid #f4b624;border-radius:0 12px 12px 0}
+.s1-rubric>div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid #dee8f3;padding:8px 0}
+.s1-rubric dd{margin:0;white-space:nowrap;font-weight:750}
+#s1-review{scroll-margin-top:105px}
+#s1-review>.meta{padding:12px 16px;background:#f5f9ff;border-radius:12px;color:#365473}

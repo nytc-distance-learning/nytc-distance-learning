@@ -1,0 +1,34 @@
+.lf-label,.lf-print { margin-top: 1rem }
+#lf-note { min-height: 5.25rem; font-size: 1rem }
+.lf-current:empty { display: none }
+.lf-message,.lf-saved,.lf-voice {
+  margin-block: 1rem;
+  border: 1px solid #e4ecfc;
+  border-radius: 1rem;
+  background: #eff6ff;
+  color: #0f172a;
+  padding: 1rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lf-message { border-inline-start: 4px solid #2563eb; background: #fff }
+.lf-message p { white-space: pre-wrap; margin: .375rem 0 0 }
+.lf-voice h3,.lf-voice p,.lf-saved small { margin: 0 }
+.lf-tools { display: flex; gap: .65rem; align-items:center; flex-wrap:wrap; margin-block:.875rem }
+.lf-tools label { margin:0 }
+.lf-voice input[type="file"] { display: block; flex: 1 1 13rem; width:100%; max-width: 100%; min-width:0; min-height:44px; font-size:1rem }
+.lf-voice input::file-selector-button { min-height:44px; border:1px solid #2563eb; background:#fff; border-radius:.75rem; color:#0f172a; cursor:pointer }
+.lf-voice audio:not([hidden]),.lf-saved audio { display:block; width:min(100%,25rem); margin-block:.75rem }
+.lf-voice audio[hidden] { display:none!important }
+.lf-tools button,.lf-print,.lf-delete { min-height:44px; white-space:normal }
+.lf-voice :focus-visible,.lf-print:focus-visible,.lf-delete:focus-visible { outline:3px solid #2563eb; outline-offset:3px }
+.lf-saved small:not(:empty) { display:block; margin-bottom:.5rem }
+#lf-worksheet { display:none }
+@media print {
+  body:has(> #lf-worksheet) > :not(#lf-worksheet), body:has(> #lf-worksheet)::before, body:has(> #lf-worksheet)::after {display:none!important}
+  body:has(> #lf-worksheet) { background:white!important; margin:0!important }
+  body > #lf-worksheet { display:block!important; color:black; padding:0.45in; overflow-wrap:anywhere; font-size:14pt }
+  #lf-worksheet h1 { font-size:20pt }
+  #lf-worksheet h2 { font-size:24pt }
+  #lf-worksheet .lf-lines { border-block:1px solid #777; height:3.5in; background:repeating-linear-gradient(white 0 calc(.5in - 1px),#999 calc(.5in - 1px) .5in); print-color-adjust:exact }
+}

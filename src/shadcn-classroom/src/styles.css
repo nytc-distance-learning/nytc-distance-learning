@@ -227,6 +227,10 @@
   container: garden / inline-size;
   gap: 24px;
 }
+.garden-dashboard {
+  container-type: inline-size;
+  container-name: garden;
+}
 .garden-dashboard .dashboard-heading {
   gap: 4px;
   padding-block: 2px 0;
@@ -586,3 +590,76 @@
   .code-entry-content [data-slot=input] {padding-inline:.65rem}
 }
 
+/* Stage 1 follows the proposal's four six-week phases and keeps every week one tap away. */
+.stage-schedule{display:flex;flex-direction:column;gap:1.1rem;padding:clamp(1rem,2.4vw,1.5rem);border:1px solid #dfe6e8;border-radius:1.25rem;background:#fff;box-shadow:0 3px 12px #163c3910}
+.stage-schedule-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}
+.stage-schedule-heading h2{margin:.25rem 0 .35rem;font-size:clamp(1.35rem,2vw,1.75rem);line-height:1.25;color:#173e3c}
+.stage-schedule-heading p{margin:0;color:#58676b;line-height:1.55}
+.stage-schedule-heading .eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.09em;color:#8a4c36}
+.stage-phase-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+.stage-phase-tabs [role=tab]{display:flex;min-width:0;min-height:4.2rem;flex-direction:column;align-items:flex-start;justify-content:center;gap:.15rem;padding:.65rem .8rem;border:1px solid #dce4e8;border-radius:.85rem;background:#f7f9fa;color:#283a43;text-align:left;cursor:pointer;transition:background-color 180ms ease,border-color 180ms ease,transform 180ms ease}
+.stage-phase-tabs [role=tab]:hover{transform:translateY(-2px);border-color:#8ba9a0}
+.stage-phase-tabs [role=tab][aria-selected=true]{background:#eaf4ef;border-color:#2e776a;box-shadow:inset 0 0 0 1px #2e776a;color:#173e3c}
+.stage-phase-tabs [role=tab]>span{font-size:.66rem;font-weight:850;letter-spacing:.08em;color:#8a4c36}
+.stage-phase-tabs [role=tab]>b{font-size:.9rem;line-height:1.25}
+.stage-phase-tabs [role=tab]>small{font-size:.7rem;color:#596b6e;line-height:1.35}
+.stage-phase-summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 1rem;border-radius:.85rem;background:#f1f6f3}
+.stage-phase-summary b{font-size:1rem;color:#173e3c}
+.stage-phase-summary p{margin:.2rem 0 0;color:#536666;font-size:.86rem;line-height:1.5}
+.stage-phase-summary>span{flex:none;color:#4c6961;font-size:.78rem;font-weight:700}
+.stage-week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.stage-week-card{display:flex;min-width:0;flex-direction:column;align-items:stretch;gap:.55rem;padding:.65rem;border:1px solid #e0e6e7;border-radius:1rem;background:#fff;color:#25364e;text-align:left;cursor:pointer;transition:border-color 180ms ease,transform 180ms ease,box-shadow 180ms ease}
+.stage-week-card:hover{transform:translateY(-3px);border-color:#769b8d;box-shadow:0 7px 18px #173e3c16}
+.stage-week-card[data-current=true]{border-color:#1d695e;box-shadow:0 0 0 2px #1d695e24}
+.stage-week-art-crop{display:block;overflow:hidden;border-radius:.7rem;background:#eff3ed;aspect-ratio:3/2}
+.stage-week-art-crop .scene-artwork{width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:cover;border-radius:0}
+.stage-week-number{font-size:.68rem;font-weight:850;letter-spacing:.06em;color:#8a4c36}
+.stage-week-card>strong{font-size:.94rem;line-height:1.3}
+.stage-class-labels{display:flex;flex-wrap:wrap;gap:.35rem}
+.stage-class-labels small{padding:.25rem .45rem;border-radius:999px;background:#eef4f1;color:#365d55;font-size:.68rem;font-weight:750}
+.stage-week-open{display:flex;align-items:center;gap:.25rem;margin-top:auto;padding-top:.2rem;color:#2459ad;font-size:.77rem;font-weight:750}
+.stage-week-open svg{width:.9rem;height:.9rem}
+.stage-week-art{width:min(100%,620px);aspect-ratio:3/2;margin:0 auto 1rem;border-radius:1rem;background-color:#edf4ef;background-size:200% 200%;background-repeat:no-repeat;box-shadow:0 4px 16px #173e3c18}
+.garden-hero .garden-window .scene-artwork{background-size:200% 200%;object-fit:cover}
+.stage-schedule :focus-visible{outline:3px solid #2359c7;outline-offset:3px}
+@media(max-width:780px){.stage-phase-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.stage-week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stage-schedule-heading{align-items:flex-start;flex-direction:column}}
+@media(max-width:500px){.stage-week-grid{grid-template-columns:1fr}.stage-phase-summary{align-items:flex-start;flex-direction:column;gap:.45rem}}
+@media(prefers-reduced-motion:reduce){.stage-phase-tabs [role=tab],.stage-week-card{transition:none}.stage-phase-tabs [role=tab]:hover,.stage-week-card:hover{transform:none}}
+
+
+/* A single selected week anchors each of the three learning steps. */
+.garden-dashboard .class-booking{
+ display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;
+ min-height:56px;background:#fff;border:1px solid #c5dafc;border-left:5px solid #2563eb;border-radius:16px;
+ color:#142f60;text-align:left;line-height:1.45;padding:12px 16px;cursor:pointer;
+}
+.class-booking span{display:grid;gap:2px;overflow-wrap:anywhere}
+.class-booking small,.week-status{font-size:.855rem;color:#475569;font-weight:700}
+.class-booking svg{color:#2563eb;width:23px;height:23px}
+.garden-dashboard .class-reminder{border-left-color:#f59e0b}
+.garden-dashboard .class-booking:hover{background:#eff6ff}
+.garden-dashboard .week-tabs{gap:14px;min-width:0}
+.week-tabs [data-slot=tabs-list]{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;min-height:50px;height:auto;
+ background:#1842ab;border:1px solid #ffffff4d;padding:3px;border-radius:16px;
+}
+.week-tabs [role=tab]{
+ padding:7px 4px;min-width:0;min-height:44px;height:100%;border-radius:12px;color:#fff;font-size:.935rem;
+ line-height:1.22;white-space:normal;cursor:pointer;font-weight:800
+}
+.week-tabs [role=tab][aria-selected=true]{background:white;color:#1842ab}
+.week-tabs :focus-visible,.class-booking:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+.week-tabs .lesson-stage{min-width:0;line-height:1.5;color:#fff}
+.week-tabs .lesson-stage[hidden]{display:none}
+.week-phrase{display:flex;align-items:baseline;gap:3px 12px;flex-wrap:wrap;line-height:1.5}
+.week-phrase b{font-size:1.28rem;color:#fff5bc;letter-spacing:.03em}
+.week-phrase span{font-size:1rem;font-weight:650}
+.week-tabs .lesson-stage p{margin:.32rem 0 1.1rem}
+.lesson-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.lesson-cta [data-slot=button]{min-height:46px;height:auto;padding:10px 17px;font-size:.975rem;font-weight:800;line-height:1.25;white-space:normal;max-width:100%}
+.lesson-cta [data-variant=outline]{color:#0f3263;background:#fff}
+.week-status{color:#0b685b}
+.garden-dashboard .stage-phase-tabs [aria-selected=true]{background:#eff6ff;border-color:#2563eb;color:#153e91;box-shadow:inset 0 0 0 1px #2563eb}
+.garden-dashboard .stage-week-card[data-current=true]{border-color:#2563eb;box-shadow:0 0 0 2px #2563eb20}
+@container garden (max-width:810px){.week-tabs [role=tab]{font-size:.85rem}.lesson-cta button{flex:1 1 120px}.garden-layout{gap:24px}}
+@container garden (max-width:490px){.week-tabs [role=tab]{font-size:.8125rem}.lesson-cta{gap:8px}.lesson-cta [data-slot=button]{padding-inline:10px;font-size:.9rem}.garden-dashboard .class-booking{gap:8px;padding:12px}.garden-dashboard .garden-task{gap:12px}}

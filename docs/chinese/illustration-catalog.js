@@ -4,6 +4,9 @@ const pages={cooperation:['a',0],schedule:['a',1],manage:['a',2],work:['a',3],te
 const courses={papercut:['i',1],shadowplay:['i',2],newyearart:['i',3],kitewind:['j',0],indigo:['j',1],tiedye:['j',2],inkpaint:['j',3],calligraphy:['k',0],operamask:['k',1],knotart:['k',2],lanternart:['k',3],clayart:['l',0],porcelainart:['l',1],festival:['l',2],story:['l',3],ai:['m',0],sat:['m',1],early:['m',2],exchange:['m',3],garden:['n',0],characters:['n',1],moon:['n',2],dragonboat:['n',3],market:['o',0],recycle:['o',1]};
 const pillars=[['g',2],['g',3],['h',0],['h',1],['h',2],['h',3],['i',0]];
 const units=[['p',0],['p',1],['p',2],['p',3],['q',0],['q',1],['q',2],['q',3]];
+// One original picture-book crop for each week of the six-month Stage 1 plan.
+// Keep crop order unique so the week map does not repeat a scene.
+const weekScenes=[['p',0],['r',1],['m',1],['j',3],['k',1],['a',2],['m',2],['r',0],['i',2],['n',2],['p',1],['g',1],['q',1],['o',0],['j',1],['a',1],['n',3],['b',2],['d',3],['q',0],['l',2],['r',3],['a',3],['g',3]];
 function entry(pair){return pair?{sheet:pair[0],index:pair[1],src:'illustrations/guide-storybook-'+pair[0]+'.webp?v=stories1',width:768,height:512}:null}
 // Apply the URL immediately to page leads and unit cards. Browsers cache each
 // four-panel sheet. Larger secondary galleries still load near the viewport.
@@ -39,5 +42,5 @@ function apply(node,pair,key){
    observer.observe(node);
  }
 }
-window.GraysonIllustrations={pages,courses,pillars,units,entry,apply};
+window.GraysonIllustrations={pages,courses,pillars,units,weekScenes,week:n=>entry(weekScenes[n-1]),entry,apply};
 })();

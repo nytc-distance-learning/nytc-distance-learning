@@ -61,7 +61,7 @@ const stageOneSamples = {
       ['用小菜单模拟点单。饮料有珍珠奶茶和水果茶，杯型有大杯和小杯。店员追问杯型，顾客回答并提出甜度或冰量要求。交换角色。', 'Open a pretend tea shop serving pearl milk tea and fruit tea in two sizes. The server asks 大杯还是小杯？ The customer answers and requests a sweetness or ice level. Switch roles.'],
       ['说出珍珠奶茶的起源地和一种原料，再独立点一杯自己喜欢的饮料。', 'Name the birthplace of bubble tea and one ingredient. Then place your own order without a script.']
     ],
-    activity: ['写下或录下一段茶店对话。点一杯饮料，回答杯型问题，再用“无糖”或“少冰”说明喜好。', 'Write or record a tea-shop exchange. Order a drink, answer the size question and ask for 无糖 or 少冰.']
+    activity: ['写下或录下一段茶店对话。点一杯饮料，回答杯型问题，再用“无糖”或“少冰”说明喜好。最后说说珍珠奶茶起源于哪里，并列出一种原料。', 'Write or record a tea-shop exchange. Order a drink, answer the size question and ask for 无糖 or 少冰. Name where bubble tea originated and one ingredient.']
   },
   zodiac: {
     question: ['十二生肖除了象征意义，还怎样帮助人们记录时间？', 'How do the twelve zodiac animals help people keep track of time?'],
@@ -90,7 +90,7 @@ const stageOneSamples = {
       ['抽一张虚构角色卡，轮流问“你属什么？”并用“我属龙。”等句子回答。对照生肖年历，找出下一个同生肖的年份。只用角色卡上的信息。', 'Choose a fictional character card. Take turns asking 你属什么？ and answering with a line like 我属龙。 Find the next year with that animal on a zodiac calendar. Use only the card details.'],
       ['举例说明生肖或地支怎样表示时间，再说出故事中一个属于传说的情节。', 'Give an example of how an animal or branch marks time. Name one detail that belongs to the legend.']
     ],
-    activity: ['给两个虚构角色各选一个生肖，写下或录下一问一答。再说说地支怎样表示时间。无需提供生日或出生年份。', 'Choose pretend signs for two characters. Write or record a question and answer, then explain one use of the branches in timekeeping. Leave out birthdays and birth years.']
+    activity: ['给两个虚构角色各选一个生肖，写下或录下一问一答。再说说地支怎样表示时间，以及哪部分是民间传说。无需提供生日或出生年份。', 'Choose pretend signs for two characters. Write or record a question and answer, then explain one use of the branches in timekeeping. Identify one detail from folklore. Leave out birthdays and birth years.']
   },
   dimSum: {
     question: ['大家一起去茶楼饮茶时会做什么？怎么用中文点餐？', 'What happens when people gather for dim sum, and how do we order in Mandarin?'],
@@ -120,6 +120,6 @@ const stageOneSamples = {
       ['模拟茶楼点餐。用“我要一份……”点菜，请同伴再选一道。向服务员要茶，确认份数，分享点心并道谢。交换角色再试一次。', 'Role-play ordering from a menu or cart. Start with 我要一份…… and invite a partner to pick another dish. Ask for tea, confirm quantities, share the dishes and thank the server. Swap roles.'],
       ['说出一道点心的名字，介绍一种饮茶礼仪，再礼貌地点这道菜。', 'Name one dish and a tea-table custom. Finish by ordering the dish politely.']
     ],
-    activity: ['为两人设计一份茶楼订单。写下或录下点两种点心、说明份数、要茶和道谢的对话。', 'Plan a dim sum order for two. Write or record an exchange that includes two dishes, quantities, a request for tea and a thank-you.']
+    activity: ['为两人设计一份茶楼订单。写下或录下点两种点心、说明份数、要茶和道谢的对话。说出一种茶楼用餐习惯。', 'Plan a dim sum order for two. Write or record an exchange that includes two dishes, quantities, a request for tea and a thank-you. Describe one teahouse custom.']
   }
 };

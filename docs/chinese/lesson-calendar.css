@@ -1,0 +1,46 @@
+#lesson-calendar {
+  --gc-ink:#0f172a;
+  --gc-blue:#2563eb;
+  color:var(--gc-ink);
+  background:white;
+  min-width:0;
+  overflow-wrap:anywhere;
+  container-type:inline-size;
+}
+#lesson-calendar :is(h2,h3,p){margin:.4rem 0}
+#lesson-calendar h2 {margin-right:auto}
+#lesson-calendar .gc-note, #lesson-calendar small{color:#475569;line-height:1.55}
+#lesson-calendar .gc-line,.gc-links{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.6rem 0}
+#lesson-calendar button,.gc-watch,#lesson-calendar summary {
+  cursor:pointer;min-height:44px;max-width:100%;border-radius:.8rem;line-height:1.25;
+  font:inherit;font-weight:800;padding:.6rem .9rem;white-space:normal;
+  color:#1748b7;background:#eff6ff;border:1px solid #c6dafd;
+}
+#lesson-calendar summary{display:list-item;box-sizing:border-box}
+#lesson-calendar details{margin:1rem 0}
+#lesson-calendar [aria-pressed=true],#lesson-calendar [type=submit]{color:white;background:var(--gc-blue);border-color:var(--gc-blue)}
+#lesson-calendar [data-gc=room]{background:#f59e0b;color:var(--gc-ink);border-color:#f59e0b}
+#lesson-calendar [data-gc=remove]{background:white;color:#991b1b;border-color:#f6cece}
+#lesson-calendar :is(button,summary):hover,.gc-watch:hover{box-shadow:inset 0 0 0 2px #0d9488}
+#lesson-calendar :is(button,summary,select,input):focus-visible,.gc-watch:focus-visible{outline:3px solid #0f172a;outline-offset:2px}
+#lesson-calendar form{display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem;margin-top:.75rem;align-items:end}
+#lesson-calendar label{display:grid;gap:.3rem;font-weight:700;min-width:0}
+#lesson-calendar :is(select,input) {
+  min-height:44px;width:100%;max-width:100%;min-width:0;box-sizing:border-box;
+  font-size:16px;padding:.5rem;color:var(--gc-ink);border:1px solid #94a3b8;border-radius:.75rem;background:white;
+}
+#lesson-calendar .gc-row{padding:1rem;border-radius:1rem;border:1px solid #d2e2fd;margin:.8rem 0;background:white}
+#lesson-calendar .gc-badge{color:#075e57;background:#ccfbf1;padding:.2rem .55rem;border-radius:1rem;font-weight:700}
+#lesson-calendar .gc-request{padding:.7rem;background:#fffbeb;border-radius:.6rem;margin-top:.5rem}
+#lesson-calendar .gc-error{color:#991b1b;font-weight:700;grid-column:1/-1}
+#lesson-calendar .gc-status{font-weight:700;color:#075e57}
+#lesson-calendar .gc-month{max-width:32rem;padding:.3rem 0}
+#lesson-calendar .gc-month>.gc-line{justify-content:space-between}
+#lesson-calendar .gc-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.2rem;align-items:center;text-align:center;color:#475569}
+#lesson-calendar .gc-days>*{min-width:0;padding:.1rem;display:grid;place-items:center;height:44px}
+#lesson-calendar .gc-days button{font-size:1rem;line-height:1;font-weight:800;margin:0;box-shadow:none}
+.gc-watch{display:inline-flex;box-sizing:border-box;align-items:center;text-decoration:underline;text-underline-offset:.15em}
+@container (min-width:550px){
+  #lesson-calendar form{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+  #lesson-calendar form[data-gc-form=request]{grid-template-columns:minmax(0,1fr) max-content}
+}
