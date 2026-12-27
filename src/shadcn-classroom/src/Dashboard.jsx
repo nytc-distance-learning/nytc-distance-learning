@@ -11,9 +11,44 @@ import {Separator} from '@/components/ui/separator';
 import {Table,TableBody,TableCell,TableHead,TableHeader,TableRow,TableCaption} from '@/components/ui/table';
 import {Empty,EmptyHeader,EmptyMedia,EmptyTitle,EmptyDescription,EmptyContent} from '@/components/ui/empty';
 
-function Scene({url,index,alt,single}){if(single)return <img className="scene-artwork" src={url} alt={alt} width="1536" height="1024" decoding="async"/>;return <div className="scene-artwork" role="img" aria-label={alt} style={{backgroundImage:`url("${url}")`,backgroundSize:'200% 200%',backgroundPosition:`${index%2?'100%':'0%'} ${index>1?'100%':'0%'}`,backgroundRepeat:'no-repeat'}}/>}
+function Scene({url,index,alt,single}){if(single)return <img className="scene-artwork" src={url} alt={alt} width="1536" height="1024" decoding="async"/>;return <div className="scene-artwork" role="img" aria-label={alt} style={{backgroundImage:`url("${url}")`,backgroundSize:'202% auto',backgroundPosition:`${index%2?'100%':'0%'} ${index>1?'100%':'0%'}`,backgroundRepeat:'no-repeat'}}/>}
 
-export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,onWeek,artUrl,artIndex,artSingle}){
+// The picture is the prompt. Learners can try an answer before reading the model.
+function PictureTalk({week,t,zh,play}) {
+ const dialog=React.useRef(null);
+ const [pinyin,setPinyin]=useState(false);
+ const [example,setExample]=useState(false);
+ const [viewing,setViewing]=useState(false);
+ const open=()=>{setPinyin(false);setExample(false);setViewing(true);dialog.current?.showModal()};
+ return <>
+  <button className="garden-arch picture-trigger" type="button" aria-haspopup="dialog" onClick={open}
+    aria-label={t('看图说中文','Picture talk')+' · '+week.title}>
+   <Scene url={week.artUrl} index={week.artIndex} alt={week.artAlt}/>
+   <span className="picture-label"><HugeiconsIcon icon={Message01Icon} size={18}/>{t('看图说中文','Picture talk')}</span>
+  </button>
+  <dialog ref={dialog} onClose={()=>setViewing(false)} className="picture-dialog" aria-labelledby="picture-question" onClick={e=>{if(e.target===dialog.current)dialog.current.close()}}>
+   <div className="picture-content">
+    <div className="picture-header"><strong>{t('第 '+week.number+' 周','Week '+week.number)} · {week.title}</strong>
+     <button type="button" className="picture-close" onClick={()=>dialog.current.close()} aria-label={t('关闭','Close')}>×</button>
+    </div>
+    {viewing&&<Scene url={week.artUrl} index={week.artIndex} alt={week.artAlt}/>}
+    <h3 id="picture-question">{week.prompt}</h3>
+    <div className="picture-actions">
+     <button type="button" aria-expanded={example} aria-controls="picture-line" onClick={()=>setExample(!example)}>{example?t('收起例句','Hide example'):t('看看例句','Show example')}</button>
+     <button type="button" onClick={()=>play(week.phrase)}>{t('听一听','Listen')}</button>
+    </div>
+    <div id="picture-line" hidden={!example}>
+     <b lang="zh-Hans">{week.phrase}</b>
+     {pinyin&&<p lang="zh-Latn-pinyin">{week.pinyin}</p>}
+     {!zh&&<p lang="en">{week.meaning}</p>}
+     <button type="button" aria-pressed={pinyin} onClick={()=>setPinyin(!pinyin)}>{pinyin?t('收起拼音','Hide pinyin'):t('看拼音','Show pinyin')}</button>
+    </div>
+   </div>
+  </dialog>
+ </>;
+}
+
+export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,onWeek,play}){
  const {locale,role,next,counts,practice,items}=model,zh=locale!=='en',t=(z,e)=>zh?z:e,teacher=role==='teacher',parent=role==='parent';
  const [tab,setTab]=useState(teacher?'submitted':parent?'all':'todo');
  const [phaseIndex,setPhaseIndex]=useState(Math.max(0,Math.min(3,Math.floor(((model.weekNumber||1)-1)/6))));
@@ -36,10 +71,6 @@ export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,onWee
        week.task?(week.status?labelStatus(week.status):t('本周作业已发布。','The weekly activity is ready.')):t('本周尚未布置作业，可以先练习。','No assignment yet. You can try the practice prompt.'),action:afterTitle}];
  const [part,setPart]=useState(bookedHere&&booking.live?'live':(week.task&&(!week.status||feedback))||week.number===24?'work':'warmup');
  const links=[['modules',BookOpen01Icon,t('24 周课程','24-week course')],['assignments',Task01Icon,t(teacher?'作业与批改':parent?'学习作品':'我的作业',teacher?'Work & feedback':parent?'Learning work':'My activities')],['portfolio',Folder01Icon,t('作品档案','Portfolio')],['messages',Message01Icon,t('家校消息','Messages')]];
- const pictureLabel=teacher
-  ?t('老师和学生在教室里制作剪纸和灯笼','A teacher and students making paper cutouts and lanterns in class')
-  :parent?t('家长和孩子们一起欣赏绘本','Parents and students exploring a picture book together')
-  :t('同学们在花园里用图卡练习问好','Classmates practicing greetings with picture cards in a garden');
  const routeLabel=teacher?t('教学安排','Teaching steps'):parent?t('陪伴学习','Learning together'):t('学习路线','Learning journey');
  return <div className="garden-dashboard flex min-w-0 flex-col">
   <header className="dashboard-heading">
@@ -70,9 +101,7 @@ export default function Dashboard({model,onNavigate,onNext,onOpen,onFilter,onWee
      </Tabs>
     </div>
   <CardContent className="garden-window">
-     <div className="garden-arch">
-      <Scene url={model.currentWeek?.artUrl||artUrl} index={model.currentWeek?.artIndex??artIndex} single={artSingle} alt={model.currentWeek?.artAlt||pictureLabel}/>
-     </div>
+     <PictureTalk key={week.number} week={week} t={t} zh={zh} play={play}/>
     </CardContent>
    </div>
   </Card>

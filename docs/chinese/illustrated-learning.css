@@ -1,5 +1,5 @@
-.atlas-art{display:block;aspect-ratio:3/2;background-image:url('learning-illustrations.jpg?v=illustrations1');background-size:400% 400%;background-position:var(--art-x) var(--art-y);background-repeat:no-repeat;border-radius:14px;pointer-events:none;flex-shrink:0}
-.atlas-art[data-atlas="1"]{background-image:url('classroom-illustrations.jpg?v=illustrations1')}.atlas-art[data-atlas="2"]{background-image:url('topic-illustrations.jpg?v=illustrations1')}
+.atlas-art{display:block;aspect-ratio:3/2;background-size:400% 400%;background-position:var(--art-x) var(--art-y);background-repeat:no-repeat;border-radius:14px;pointer-events:none;flex-shrink:0}
+
 .lms-module>.module-illustration{width:100%;margin:0 0 14px;border-radius:12px}.dashboard-user-home .lms-module{min-height:0!important}.curriculum-units>.card>.unit-illustration{width:100%;max-width:420px;margin:0 0 18px}
 .lms-shortcuts>button>.shortcut-illustration{width:64px;border-radius:9px}.lms-shortcuts>button:has(.shortcut-illustration)>svg{display:none}.lms-shortcuts>button:has(.shortcut-illustration){flex-wrap:wrap!important;gap:8px!important}.lms-shortcuts>button:has(.shortcut-illustration)>span:not(.atlas-art){flex:1;min-width:75px}
 .lms-metrics>div>.status-illustration{width:64px;border-radius:10px}.lms-metrics>div:has(.status-illustration){flex-wrap:wrap!important;gap:8px!important}

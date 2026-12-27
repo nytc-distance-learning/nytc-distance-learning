@@ -12,12 +12,25 @@
 .s1-course .s1-actions,.s1-shortcuts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-block:12px}
 .s1-actions label{margin:0}
 .s1-details>summary{cursor:pointer;padding-block:12px;line-height:1.5;min-height:44px;font-weight:800}
+.s1-course .s1-zodiac{min-width:0;margin-block:1rem;padding:0 1rem;border:1px solid #c6dbf5;border-radius:14px;background:#f3f8ff;color:#0f172a}
+.s1-zodiac>summary{color:#133c71}
+.s1-zodiac>p{margin:0 0 .75rem}
+.s1-zodiac :is(summary,button,#zodiac-chart):focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+#zodiac-chart{max-width:100%;max-height:72vh;overflow:auto;margin-block:.75rem;border-radius:12px}
+#zodiac-chart img{display:block;width:100%;max-width:none;height:auto}
+.s1-zodiac [data-zodiac-zoom][aria-pressed=true]+#zodiac-chart img{width:min(1536px,240vw)}
+.s1-zodiac ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;margin:0 0 1rem;padding:0;list-style:decimal inside}
+.s1-zodiac li{background:#fff;padding:.55rem .25rem;text-align:center;border-radius:12px;line-height:1.5}
+.s1-zodiac li::marker{font-size:.85rem;color:#475569}
+.s1-zodiac li b{font-size:1.3rem}
+.s1-zodiac [lang=en]{display:block}
+@media(max-width:650px){.s1-zodiac ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .s1-plan{list-style:none;padding:0;margin:0}
 .s1-plan li{display:grid;grid-template-columns:minmax(130px,22%) minmax(0,1fr);gap:12px;padding-block:14px;border-bottom:1px solid #e4ecfc}
 .s1-plan li:last-child{border:0}
 .s1-plan small{display:block;color:#475569}
 @media(max-width:680px){.s1-plan li{grid-template-columns:1fr;gap:4px}.s1-plan small{display:inline;margin-inline-start:6px}.s1-shortcuts>.btn{white-space:normal;height:auto;max-width:100%}}
-.stage-week-art{width:min(100%,620px);aspect-ratio:3/2;margin:0 auto 1rem;border-radius:1rem;background-color:#edf4ef;background-size:200% 200%;background-repeat:no-repeat;box-shadow:0 4px 16px #173e3c18}
+.stage-week-art{width:min(100%,620px);aspect-ratio:3/2;margin:0 auto 1rem;border-radius:1rem;background-color:#edf4ef;background-size:202% auto;background-repeat:no-repeat;box-shadow:0 4px 16px #173e3c18}
 
 /* Weekly shortcuts share destinations with the classroom dashboard. */
 .s1-course .lesson-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-block:1rem}

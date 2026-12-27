@@ -66,12 +66,29 @@ const stageOne = (() => {
       <div class="s1-pinyin" lang="zh-Latn">${esc(py)}</div><span lang="en">${esc(en)}</span></div>
       <button type="button" class="btn soft" data-act="speak" data-text="${esc(zh)}" aria-label="${L('听示范','Listen')} · ${esc(zh)}">${I('play')}${L('听示范','Listen')}</button></div>`;
   }
+  function zodiacGuide() {
+    const animals=[
+      ['鼠','shǔ','Rat'],['牛','niú','Ox'],['虎','hǔ','Tiger'],['兔','tù','Rabbit'],
+      ['龙','lóng','Dragon'],['蛇','shé','Snake'],['马','mǎ','Horse'],['羊','yáng','Sheep'],
+      ['猴','hóu','Monkey'],['鸡','jī','Rooster'],['狗','gǒu','Dog'],['猪','zhū','Pig']
+    ];
+    return `<details class="s1-details s1-zodiac">
+      <summary>${L('看图认读十二生肖 · 汉字和拼音','Meet the 12 zodiac animals · Characters and pinyin')}</summary>
+      <p class="meta">${L('从左到右，一排一排地读。背景轮盘是装饰，查时辰请使用地支计时图。','Read each row from left to right. The wheel is decorative. Use a time chart for the twelve two-hour periods.')}</p>
+      <button type="button" class="btn soft" data-zodiac-zoom aria-controls="zodiac-chart" aria-pressed="false">${L('放大生肖图','Zoom in')}</button>
+      <div id="zodiac-chart" tabindex="0" role="region" aria-label="${L('放大后可滑动或用方向键查看全图','After zooming in, swipe or use arrow keys to explore the picture')}">
+        <img src="illustrations/zodiac/chart.webp" alt="${L('十二生肖身穿融入中国建筑纹样的服饰，依次排列在观象台前。','The twelve zodiac animals in order, dressed in costumes inspired by Chinese architecture at an observatory.')}" width="1536" height="1024" loading="lazy" decoding="async">
+      </div>
+      <ol aria-label="${L('十二生肖顺序','Zodiac order')}">${animals.map(([hanzi,pinyin,en])=>`<li><b lang="zh-Hans">${hanzi}</b> <span class="s1-pinyin" lang="zh-Latn">${pinyin}</span><span lang="en">${en}</span></li>`).join('')}</ol>
+    </details>`;
+  }
   function sampleLesson(sample) {
     if(!sample)return '';
     return `<section class="card pad s1-sample">
       <span class="eyebrow">${L('A 课 · 75 分钟示范课','Class A · 75-minute lesson')}</span>
       <h2>${esc(L(...sample.question))}</h2><p>${esc(L(...sample.context))}</p>
       <p class="notice">${esc(L(...sample.outcome))}</p>
+      ${sample===stageOneSamples.zodiac?zodiacGuide():''}
       <details class="s1-details"><summary>${L('六个关键词与情境对话','Six key words and role-play phrases')}</summary>
       <div class="s1-words">${sample.words.map(model).join('')}</div>
       <h3>${L('情境对话','Try the exchange')}</h3>${sample.phrases.map(model).join('')}</details>
@@ -196,8 +213,8 @@ const stageOne = (() => {
   function weekArtwork(n,w){
     const art=window.GraysonIllustrations?.week(n);
     if(!art)return '';
-    const x=art.index%2?'100%':'0%', y=art.index>1?'100%':'0%';
-    return `<div class="stage-week-art" role="img" aria-label="${esc(L('第 '+n+' 周：'+w.title[0]+' 的课程绘本插画','Week '+n+' picture-book illustration: '+w.title[1]))}" style="background-image:url('${art.src}');background-position:${x} ${y}"></div>`;
+    const {x,y}=art;
+    return `<div class="stage-week-art" role="img" aria-label="${esc(L(...art.description))}" style="background-image:url('${art.src}');background-position:${x} ${y}"></div>`;
   }
   function mapWork(map){
     for(const [i,w] of stageOneWeeks.entries()){
@@ -238,6 +255,13 @@ const stageOne = (() => {
     if(e.target.id==='s1-week')viewWeek(Number(e.target.value),false);
   });
   document.addEventListener('click',e=>{
+    const zoom=e.target.closest('[data-zodiac-zoom]');
+    if(zoom){
+      const enlarged=zoom.getAttribute('aria-pressed')!=='true';
+      zoom.setAttribute('aria-pressed',String(enlarged));
+      zoom.textContent=enlarged?L('查看全图','Fit to screen'):L('放大生肖图','Zoom in');
+      return;
+    }
     const teach=e.target.closest('#weekly-planning [data-teach]');
     if(teach && role==='teacher' && view==='manage')return openPart(Number(document.getElementById('teach-week').value),teach.dataset.teach);
     const project=e.target.closest('[data-stage-project]');

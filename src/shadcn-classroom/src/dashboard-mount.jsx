@@ -14,7 +14,7 @@ export function mountDashboard(assetBase){
  const phaseList=workspace.querySelector('.lms-module-grid')?.closest('.lms-panel');
  if(phaseList)old.push(phaseList);
  const host=document.createElement('section');host.id='shadcn-dashboard';host.dataset.motion=document.documentElement.dataset.motion||'on';host.setAttribute('data-ui','shadcn');host.setAttribute('aria-label',L('课堂学习总览','Classroom overview'));
- const shadow=host.attachShadow({mode:'open'}),css=document.createElement('link'),container=document.createElement('section');css.rel='stylesheet';css.href=new URL('shadcn-classroom.css?v=weekflow1',assetBase).href;shadow.append(css,container);workspace.prepend(host);
+ const shadow=host.attachShadow({mode:'open'}),css=document.createElement('link'),container=document.createElement('section');css.rel='stylesheet';css.href=new URL('shadcn-classroom.css?v=zodiac24',assetBase).href;shadow.append(css,container);workspace.prepend(host);
  const restore=()=>{old.forEach(n=>n.style.removeProperty('display'));workspace.classList.remove('astryx-workspace','shadcn-workspace');host.remove()};
  const entry={workspace,root:null,restore};current=entry;css.onerror=restore;
  css.onload=()=>{if(current!==entry||!workspace.isConnected)return;
@@ -29,8 +29,8 @@ export function mountDashboard(assetBase){
     const task=stage.assigned(number),submission=task&&sub[task.id];
     return {number,ready:window.GraysonPractice?.done(number),missed:window.GraysonPractice?.mistakes(number)?.length||0,
       task:task?.id,status:submission?.status,feedback:submission?.feedback,voice:!!submission?.teacherVoice,
-      phrase:week.line[0],meaning:week.line[3],title:L(...week.title),a:L(...week.a),b:L(...week.b),artUrl:art?new URL(art.src,assetBase).href:'',artIndex:art?.index||0,
-      artAlt:L('第 '+number+' 周的课程绘本插画：'+week.title[0],'Week '+number+' picture-book illustration for '+week.title[1])};
+      pinyin:week.line[2],phrase:week.line[0],meaning:week.line[3],title:L(...week.title),a:L(...week.a),b:L(...week.b),artUrl:art?new URL(art.src,assetBase).href:'',artIndex:art?.index||0,
+      artAlt:art?L(...art.description):L(...week.title),prompt:art?L(...art.prompt):L(...week.check)};
   }):[];
   const weekNumber=stage?.selected()||1,currentWeek=schedule[weekNumber-1];
   const booking=window.GraysonCalendar?.next();
@@ -47,6 +47,6 @@ export function mountDashboard(assetBase){
     currentId=id;go('work');
   };
   const onWeek=(number,part)=>stage.openPart(number,part);const onNext=()=>{if(next)onOpen(next.id);else go('modules')};
-  const scene=window.GraysonIllustrations?.week(weekNumber)||window.GraysonIllustrations?.entry(window.GraysonIllustrations.pages[role]);const root=createRoot(container);entry.root=root;root.render(<DashboardBoundary restore={restore}><Dashboard model={model} onNavigate={navigate} onFilter={filterWork} onNext={onNext} onWeek={onWeek} onOpen={onOpen} artUrl={new URL(scene?.src||'illustrations/guide-storybook-r.webp?v=stories1',assetBase).href} artIndex={scene?.index||0}/></DashboardBoundary>);
+  const root=createRoot(container);entry.root=root;root.render(<DashboardBoundary restore={restore}><Dashboard model={model} onNavigate={navigate} onFilter={filterWork} onNext={onNext} onWeek={onWeek} onOpen={onOpen} play={text=>playMandarin(text)}/></DashboardBoundary>);
  };
 }

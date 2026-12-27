@@ -663,3 +663,32 @@
 .garden-dashboard .stage-week-card[data-current=true]{border-color:#2563eb;box-shadow:0 0 0 2px #2563eb20}
 @container garden (max-width:810px){.week-tabs [role=tab]{font-size:.85rem}.lesson-cta button{flex:1 1 120px}.garden-layout{gap:24px}}
 @container garden (max-width:490px){.week-tabs [role=tab]{font-size:.8125rem}.lesson-cta{gap:8px}.lesson-cta [data-slot=button]{padding-inline:10px;font-size:.9rem}.garden-dashboard .class-booking{gap:8px;padding:12px}.garden-dashboard .garden-task{gap:12px}}
+
+/* A small arched print on the dashboard opens a complete, uncropped study picture. */
+.garden-hero .garden-window .scene-artwork{background-size:202% auto}
+.garden-window .picture-trigger{
+ display:block;width:100%;margin:auto;cursor:pointer;border:0;color:#14355d;
+ --arch:50% 50% 5% 5% / 12% 12% 7% 7%;
+}
+.picture-trigger .picture-label{display:flex;align-items:center;justify-content:center;gap:.4rem;font-size:1rem;font-weight:800;line-height:1.45;padding:.5rem 0 .35rem}
+.picture-trigger:hover .picture-label{text-decoration:underline;text-underline-offset:4px}
+.garden-window .picture-trigger:focus-visible{outline:4px solid #ffce4b;outline-offset:7px}
+.garden-window .picture-dialog{position:fixed;inset:0;border:0;width:min(94vw,660px);max-width:94vw;padding:0;margin:auto;max-height:90vh;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:20px;box-shadow:0 16px 70px #071b4750;background:#fff;color:#0f2748}
+.picture-dialog:not([open]){display:none}
+.picture-dialog::backdrop{background:rgb(10 29 58 / .68)}
+.picture-content{padding:0 clamp(14px,3vw,24px) 20px}
+.picture-header{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;padding:10px 0;background:#fff;z-index:1;font-size:.96rem;line-height:1.4}
+.picture-dialog button{display:inline-flex;justify-content:center;align-items:center;cursor:pointer;min-height:44px;min-width:44px;border-radius:14px;padding:8px 14px;font:inherit;font-weight:800;background:#eaf2ff;color:#16439c}
+.picture-dialog button:focus-visible{outline:3px solid #14396b;outline-offset:2px}
+.picture-dialog button:hover{background:#dceaff}
+.picture-dialog button.picture-close{padding:0;font-size:1.7rem;line-height:1;border-radius:50%;flex-shrink:0}
+.garden-hero .garden-window .picture-dialog .scene-artwork{width:min(100%,64vh);max-width:100%;border-radius:12px;aspect-ratio:3/2;transform:none!important}
+.picture-dialog h3{font-size:clamp(1.05rem,3vw,1.28rem);font-weight:800;line-height:1.45;color:#0f2748;margin:16px 0}
+.picture-actions{display:flex;flex-wrap:wrap;gap:10px}
+.picture-actions button:first-child{background:#245bda;color:#fff}
+.picture-actions button:first-child:hover{background:#1746b2}
+#picture-line{margin-top:14px;border-top:1px solid #d9e3f6;padding-top:12px;line-height:1.55}
+#picture-line b{font-size:1.4rem}
+#picture-line p{margin:4px 0}
+#picture-line button{margin-top:8px}
+@media(max-width:760px){.garden-window:has(dialog[open]){transform:none!important}}
