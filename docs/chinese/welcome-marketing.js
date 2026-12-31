@@ -6,7 +6,7 @@ function welcomeChildren(){
  return '<img class="welcome-children welcome-storybook-hero" src="illustrations/zodiac/welcome.webp" width="1536" height="1024" fetchpriority="high" decoding="async" alt="'+esc(L('两位同学打开绘本，遇见了小龙和小兔。','Two students meet Dragon and Rabbit in a pop-up book in a Chinese garden.'))+'">';
 }
 login=function(){return `<div class="public-home"><nav class="public-links" aria-label="${L('网站导航','Website navigation')}"><a href="#welcome-learning">${L('怎么学中文','How learning works')}</a><a href="#welcome-families">${L('学生与家长','Students & families')}</a><a href="#welcome-standards">${L('课程依据','Our curriculum')}</a><a href="#code-entry" class="public-enter">${L('输入 code 进入课堂','Enter with a code')}</a></nav>
-<section class="kids-hero"><div class="kids-hero-inner"><div class="kids-hero-copy"><h1>${L('在文化探索中<br><span>学中文</span>','Learn Mandarin.<br><span>Discover culture.</span>')}</h1><p class="kids-hero-description">${L('第一阶段为初中和高中零基础学生设计。<br>用六个月的线上直播课，练习拜年、点餐和日常交流。','Stage 1 is a six-month live online course for beginners in middle and high school.<br>Exchange greetings, order dim sum and chat in Mandarin.')}</p>
+<section class="kids-hero"><div class="kids-hero-inner"><div class="kids-hero-copy"><p class="stage-line">${L('第一阶段　/　24 周　/　在线直播','STAGE 1　/　24 WEEKS　/　LIVE ONLINE')}</p><h1>${L('在文化探索中<br><span>学中文</span>','Learn Mandarin.<br><span>Discover culture.</span>')}</h1><p class="kids-hero-description">${L('从打招呼开始，点一杯珍珠奶茶，分享一个故事。和同学一起学中文，适合零基础的初高中生。','Start with a greeting. Order bubble tea. Share a story. Learn Mandarin with classmates in a live course for middle and high school beginners.')}</p>
 <form id="loginform" class="kids-code-form"><label for="code" id="code-entry">${L('已经有课堂 code？','Already have a classroom code?')}</label><div><input id="code" class="code" name="code" placeholder="${L('输入课堂 code','Enter classroom code')}" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" required aria-describedby="codehelp"><button class="btn" type="submit">${L('进入课堂','Enter classroom')} ${I('play')}</button></div><p id="loginerror" class="error" role="alert"></p></form><p id="codehelp" class="kids-code-help">${L('学生、老师、家长使用各自的 code。无需姓名、邮箱或电话。','Students, teachers and families use their own codes. No name, email or phone needed.')}</p>
 <details class="kids-demo"><summary>${L('还没有 code？先体验演示课堂','No code yet? Explore a demo classroom')}</summary><p>${L('公开 code 仅演示本机角色切换，不是正式身份验证。','Public demo codes switch roles in this browser, not production authentication.')}</p><div class="democodes">${[['student','2026'],['teacher','TEACH2026'],['parent','HOME2026']].map(([r,c])=>`<button data-act="fillcode" data-id="${r}" data-code="${c}"><span>${r==='student'?L('学生','Student'):r==='teacher'?L('老师','Teacher'):L('家长','Parent')}</span><b>${c}</b></button>`).join('')}</div></details></div>
 <div class="kids-hero-art"><div class="kids-zoom-scene">${welcomeChildren()}</div><button class="kids-expand-art" data-buddy="welcome-zoom" aria-label="${L('放大儿童课堂插画','Enlarge classroom illustration')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></button><div class="kids-sample"><span>${L('点一下，先学一句','Tap to try a little Chinese')}</span><b id="welcome-phrase" aria-live="polite">你好！</b><small id="welcome-pinyin">nǐ hǎo</small><div class="kids-topics" role="group" aria-label="${L('中文示范','Chinese examples')}"><button data-buddy="welcome-topic" data-topic="hello" aria-pressed="true">${L('问好','Hello')}</button><button data-buddy="welcome-topic" data-topic="numbers" aria-pressed="false">${L('数数','Numbers')}</button><button data-buddy="welcome-topic" data-topic="fruit" aria-pressed="false">${L('水果','Fruit')}</button>${companionControls()}</div><p id="buddy-world-status" role="status">${L('人物会随示范播放显示说话动作。','Characters respond when an example plays.')}</p></div></div></div></section>
@@ -99,4 +99,47 @@ function bind(){
 }
 document.addEventListener('grayson-render',()=>requestAnimationFrame(bind));bind();
 addEventListener('scroll',()=>{if(links.length&&!raf)raf=requestAnimationFrame(mark)},{passive:true})
+})();
+
+;(()=>{
+ const sheet=document.createElement('style');
+ sheet.textContent=`@layer graysonWelcome{
+ @media(max-width:980px){.public-home .entry-masthead nav.public-links>.langbtn{color:white!important;grid-column:1/-1!important;justify-self:center!important;background:#205bdb!important;border-radius:12px!important;padding:6px 16px!important}}
+ .public-home .entry-masthead nav.public-links{background:#123770!important;border-radius:15px!important;padding:8px 12px!important;box-shadow:0 4px 10px #12377019!important}
+ .public-home .entry-masthead nav.public-links>a:nth-child(-n+4){--tab-ink:white!important;background:transparent!important;box-shadow:none!important;border:0!important;border-radius:8px!important;position:relative;min-height:40px!important;font-weight:800!important;font-size:clamp(14px,1.15vw,17px)!important}
+ .public-home .entry-masthead nav.public-links>a:nth-child(-n+4):is(:hover,:focus-visible,[aria-current]){background:#205bdb!important}
+ .public-home .entry-masthead nav.public-links>a:nth-child(-n+4) svg{color:#84e3eb!important}
+ .public-home .entry-masthead nav.public-links>a:first-child svg{color:#ffcf59!important}
+ .public-home .entry-masthead nav.public-links>a:nth-child(-n+3)::after{content:"";position:absolute;right:-5px;top:18%;bottom:18%;width:1px;background:#ffffff42}
+ .public-home .kids-hero-copy .stage-line{color:#00626c;font-size:clamp(12px,1vw,15px);font-weight:900;letter-spacing:.09em;margin:0 0 14px}
+ .public-home .kids-hero-copy h1{font-size:clamp(40px,4.25vw,66px)!important;line-height:1.08!important;letter-spacing:-.042em!important;margin:0 0 16px!important}
+ .public-home .kids-hero-copy .kids-hero-description{font-size:clamp(17px,1.37vw,20px)!important;line-height:1.55!important;margin:0 0 22px!important}
+ .public-home .kids-hero-copy .kids-code-form:has([data-shadcn-entry]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+ .public-home .kids-code-form:has([data-shadcn-entry])::after,.public-home .kids-code-form:has([data-shadcn-entry])::before{display:none!important}
+ @media(max-width:980px){.public-home .entry-masthead nav.public-links>a:nth-child(even)::after{display:none}}
+ @media(max-width:600px){.public-home .entry-masthead nav.public-links{padding:6px!important}.public-home .entry-masthead nav.public-links>a:nth-child(-n+4){font-size:13px!important;padding:4px!important}.public-home .kids-hero-copy h1{font-size:clamp(31px,9vw,42px)!important}}
+ }`;
+ document.head.append(sheet);
+ const entry=`
+ :host{container-type:inline-size}
+ section,.code-entry-content{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+ section::after,section::before,.entry-caption{display:none!important}
+ .code-entry-content{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:10px 0!important;align-items:center!important}
+ .code-entry-content>div:nth-child(2),.code-entry-content>div:nth-child(2)>div,.entry-actions{display:contents!important}
+ label{grid-column:1/-1;grid-row:1}
+ .code-entry-content>div:nth-child(2)>div>div:has(input){grid-column:1;grid-row:2;min-width:0}
+ #classroom-code{min-width:0!important;width:100%!important;border:1px solid #abc6e7!important;border-right:none!important;background:white!important;height:56px!important;border-radius:15px 0 0 15px!important;padding:0 12px!important;font-size:16px!important}
+ .entry-actions button{grid-column:2;grid-row:2;background:#205bdb!important;color:white!important;border:4px solid white!important;border-radius:0 15px 15px 0!important;min-height:56px!important;width:auto!important;padding:0 14px!important;box-shadow:none!important}
+ .entry-actions button:hover{background:#123770!important}
+ #classroom-code-help,.student-preview,#preview-hint,[role=alert]{grid-column:1/-1}
+ .student-preview{justify-self:start!important;justify-content:start!important;background:transparent!important;color:#174cad!important;text-decoration:underline!important;text-underline-offset:4px!important;border:0!important;box-shadow:none!important;padding:0!important;font-weight:800!important;font-size:16px!important;height:44px!important}
+ #preview-hint,#classroom-code-help{font-size:14px!important;margin:0!important}
+ @container(max-width:390px){.code-entry-content{grid-template-columns:100%!important}.entry-actions button{grid-column:1;grid-row:3;border-radius:14px!important;border:none!important;min-height:46px!important}#classroom-code{border-radius:14px!important;border-right:1px solid #abc6e7!important;height:48px!important}}
+ `;
+ function enhance(){
+ const root=document.querySelector('.kids-code-form [data-shadcn-entry]')?.shadowRoot;
+ if(!root||root.querySelector('#entry-style'))return;
+ const style=document.createElement('style');style.id='entry-style';style.textContent=entry;root.append(style)
+ }
+ new MutationObserver(enhance).observe(document.body,{childList:true,subtree:true});enhance();
 })();
