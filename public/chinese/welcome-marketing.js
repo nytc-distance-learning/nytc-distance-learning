@@ -11,11 +11,11 @@ login=function(){return `<div class="public-home"><nav class="public-links" aria
 <details class="kids-demo"><summary>${L('还没有 code？先体验演示课堂','No code yet? Explore a demo classroom')}</summary><p>${L('公开 code 仅演示本机角色切换，不是正式身份验证。','Public demo codes switch roles in this browser, not production authentication.')}</p><div class="democodes">${[['student','2026'],['teacher','TEACH2026'],['parent','HOME2026']].map(([r,c])=>`<button data-act="fillcode" data-id="${r}" data-code="${c}"><span>${r==='student'?L('学生','Student'):r==='teacher'?L('老师','Teacher'):L('家长','Parent')}</span><b>${c}</b></button>`).join('')}</div></details></div>
 <div class="kids-hero-art"><div class="kids-zoom-scene">${welcomeChildren()}</div><button class="kids-expand-art" data-buddy="welcome-zoom" aria-label="${L('放大儿童课堂插画','Enlarge classroom illustration')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></button><div class="kids-sample"><span>${L('点一下，先学一句','Tap to try a little Chinese')}</span><b id="welcome-phrase" aria-live="polite">你好！</b><small id="welcome-pinyin">nǐ hǎo</small><div class="kids-topics" role="group" aria-label="${L('中文示范','Chinese examples')}"><button data-buddy="welcome-topic" data-topic="hello" aria-pressed="true">${L('问好','Hello')}</button><button data-buddy="welcome-topic" data-topic="numbers" aria-pressed="false">${L('数数','Numbers')}</button><button data-buddy="welcome-topic" data-topic="fruit" aria-pressed="false">${L('水果','Fruit')}</button>${companionControls()}</div><p id="buddy-world-status" role="status">${L('人物会随示范播放显示说话动作。','Characters respond when an example plays.')}</p></div></div></div></section>
 <style>
-section.public-film.wide-story{display:grid!important;grid-template-columns:minmax(260px,0.8fr) minmax(0,1.65fr)!important;align-items:center!important;gap:clamp(20px,3vw,48px)!important}
+section.public-film.wide-story{display:grid!important;--course-cols:minmax(260px,0.8fr) minmax(0,1.65fr)!important;align-items:center!important;gap:clamp(20px,3vw,48px)!important}
 section.public-film.wide-story .public-film-player{width:100%!important;max-width:100%!important;min-width:0!important;height:auto!important;max-height:none!important;min-height:0!important;aspect-ratio:16/9!important;object-fit:contain!important;grid-column:2!important;grid-row:1!important;align-self:center!important;margin:0!important}
 section.public-film.wide-story .learning-steps{grid-column:1/-1!important;grid-row:auto!important}
 section.public-film.wide-story .public-film-copy{grid-column:1!important;grid-row:1!important;min-width:0}
-@media(max-width:850px){section.public-film.wide-story{grid-template-columns:minmax(0,1fr)!important}section.public-film.wide-story .public-film-player{grid-column:1!important;grid-row:1!important}section.public-film.wide-story .public-film-copy{grid-row:2!important}}
+@media(max-width:850px){section.public-film.wide-story{--course-cols:minmax(0,1fr)!important}section.public-film.wide-story .public-film-player{grid-column:1!important;grid-row:1!important}section.public-film.wide-story .public-film-copy{grid-row:2!important}}
 
 section.public-film.wide-story .yun-frame{position:relative;isolation:isolate;align-self:center;grid-column:2;grid-row:1;min-width:0;width:100%;aspect-ratio:3/2}
 .yun-frame>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 5px 4px #164c632b)}
@@ -51,4 +51,52 @@ function build(){
  box.append(msg);p.append(box);
 }
 document.addEventListener('grayson-render',build);build();
+})();
+
+;(()=>{
+const paths=['M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M10 8l6 4-6 4Z','M2 6l10-4 10 4-10 5Z M5 10v6q7 6 14 0v-6M22 6v10','M12 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M1 20a7 6 0 0 1 14 0M16 4a4 4 0 0 1 0 8M17 14q5 0 6 6','M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15'];
+const css=document.createElement('style');
+css.textContent=`
+html body .entry-masthead nav:is(#course-navigation,.public-links){
+ display:grid!important;--course-cols:repeat(4,minmax(0,1fr))!important;gap:8px!important;align-items:stretch!important;width:100%!important;padding:6px 0!important}
+html body .entry-masthead nav:is(#course-navigation,.public-links)>details{display:none!important}
+html body .entry-masthead nav:is(#course-navigation,.public-links)>a:nth-child(-n+4){
+ display:flex!important;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;min-height:48px;padding:7px 10px!important;line-height:1.22!important;text-align:center;white-space:normal!important;text-decoration:none!important;font-size:15px!important;font-weight:800!important;color:#153c70!important;background:#eff6ff!important;border:1px solid #c8def8!important;border-radius:12px!important;box-shadow:0 2px 0 #c8def8!important;transition:background .18s,color .18s,translate .18s}
+html body .entry-masthead nav:is(#course-navigation,.public-links)>a:nth-child(-n+4) svg{width:20px;height:20px;flex:none;color:#2563eb}
+html body .entry-masthead nav:is(#course-navigation,.public-links)>a:nth-child(-n+4):is(:hover,:focus-visible,[aria-current]){
+ --tab-ink:white;color:white!important;background:#1e56c6!important;border-color:#16449e!important;box-shadow:0 3px 0 #143984!important}
+html body .entry-masthead nav:is(#course-navigation,.public-links)>a:is(:hover,:focus-visible,[aria-current]) svg{color:white}
+.public-links>a:focus-visible{outline:3px solid #f59e0b!important;outline-offset:2px}
+@media(max-width:980px){html body .entry-masthead nav:is(#course-navigation,.public-links){--course-cols:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:760px){
+html body .entry-masthead nav:is(#course-navigation,.public-links){--course-cols:repeat(2,minmax(0,1fr))!important}
+html body .entry-masthead nav:is(#course-navigation,.public-links)>a:nth-child(-n+4){font-size:14px!important;padding:6px!important;gap:5px}
+}
+html body .entry-masthead nav:is(#course-navigation,.public-links)>a{order:0!important;grid-column:auto!important;grid-row:auto!important;min-width:0!important;margin:0!important}
+`;
+document.head.append(css);
+let links=[],raf;
+const additions=new MutationObserver(()=>document.querySelectorAll(".entry-masthead .public-links > .public-demo-tab").forEach(a=>a.style.setProperty("display","none","important")));
+function mark(){
+ raf=0;
+ let active;
+ for(const a of links){const el=document.getElementById(a.hash.slice(1));if(el&&el.getBoundingClientRect().top<=innerHeight*.4)active=a}
+ if(scrollY>0&&scrollY+innerHeight>=document.documentElement.scrollHeight-2)active=links[3];
+ for(const a of links)if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')
+}
+function bind(){
+ links=Array.from(document.querySelectorAll('.entry-masthead .public-links>a:nth-child(-n+4)'));
+ additions.disconnect();
+ const nav=links[0]?.parentElement;
+ if(nav){
+ additions.observe(nav,{childList:true});
+ nav.querySelectorAll(":scope > .public-demo-tab,:scope > .public-enter").forEach(a=>a.style.setProperty("display","none","important"));
+ nav.style.setProperty('display','grid','important');
+ nav.style.setProperty('grid-template-columns','var(--course-cols)','important');
+ nav.style.setProperty('gap','8px','important');
+ }
+ links.forEach((a,i)=>{a.style.setProperty("color","var(--tab-ink,#153c70)","important");a.style.setProperty('display','flex','important');if(!a.querySelector('svg'))a.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/></svg>')});mark()
+}
+document.addEventListener('grayson-render',()=>requestAnimationFrame(bind));bind();
+addEventListener('scroll',()=>{if(links.length&&!raf)raf=requestAnimationFrame(mark)},{passive:true})
 })();
