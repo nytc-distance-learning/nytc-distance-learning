@@ -66,6 +66,22 @@
  @keyframes skyLift{from{transform:translateY(-12%) rotate(-5deg)}to{transform:translateY(15%) rotate(6deg)}}
  @media(max-width:700px){.yun-stream{mask-image:linear-gradient(90deg,#000b,#0002 24%,#0002 76%,#000b)}.yun-band{width:400%;animation-duration:17s}}
  `;
+ style.textContent+=`
+ html body .public-home.public-home.public-home.public-home.public-home{background-color:#eff6ff!important}
+ .public-home>.pattern-lesson{position:relative;isolation:isolate;background:linear-gradient(#eff6ff,white 32%,white 68%,#eff6ff)!important}
+ .public-home>.kids-hero{--start-sky:white} html body .public-home.public-home.public-home>.kids-hero::after{opacity:0!important}
+
+ html body .public-home.public-home.public-home.public-home>.learning-explainer{background-color:#eff6ff!important}
+ .public-home>.learning-explainer>:is([data-grayson-fog],.yun-stream){mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(90deg,#000,#0004 32%,#0004 70%,#000)!important;mask-composite:intersect}
+ .public-home .sky-blend{
+ position:absolute;inset:0;pointer-events:none;z-index:-1;display:block;
+ --a:var(--start-sky,#eff6ff);--b:var(--end-sky,#eff6ff);
+ background:linear-gradient(to bottom,var(--a),color-mix(in srgb,var(--a) 84%,transparent) 24%,color-mix(in srgb,var(--a) 28%,transparent) 64%,transparent) top/100% min(29%,148px) no-repeat,
+ linear-gradient(to top,var(--b),color-mix(in srgb,var(--b) 84%,transparent) 24%,color-mix(in srgb,var(--b) 28%,transparent) 64%,transparent) bottom/100% min(29%,148px) no-repeat}
+ .public-home .yun-band:first-child{top:clamp(30px,4vw,62px)!important}
+ .public-home .yun-band:last-child{bottom:clamp(30px,4vw,62px)!important}
+
+ `;
  document.head.append(style);
  let module,loading;
  function update(){
@@ -76,7 +92,7 @@
  if(!module){loading??=import(url).then(m=>{module=m;update()}).catch(()=>{});return}
  if(!state.stop){
  const stopFog=module.start(el);
- state.layer=decorate(el);scrollClouds();
+ state.layer=decorate(el);el.append(state.blend);scrollClouds();
  state.stop=()=>{state.layer.remove();state.layer=null;stopFog()}
  }
  }}
@@ -86,7 +102,7 @@
  });
  function scan(){
  for(const [el,state] of sections)if(!el.isConnected){io.unobserve(el);state.stop?.();sections.delete(el)}
- for(const el of document.querySelectorAll(selector))if(!sections.has(el)){sections.set(el,{visible:false});io.observe(el)}
+ for(const el of document.querySelectorAll(selector))if(!sections.has(el)){const blend=document.createElement("div");blend.className="sky-blend";blend.setAttribute("aria-hidden","true");el.append(blend);sections.set(el,{visible:false,blend});io.observe(el)}
  }
  new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
  motion.addEventListener('change',update);document.addEventListener('visibilitychange',update);scan()
