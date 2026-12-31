@@ -104,6 +104,8 @@ addEventListener('scroll',()=>{if(links.length&&!raf)raf=requestAnimationFrame(m
 ;(()=>{
  const sheet=document.createElement('style');
  sheet.textContent=`@layer graysonWelcome{
+ .public-home .kids-sample .companion-motion,.public-home .kids-sample #buddy-world-status[data-intro-hint]{display:none!important}
+
  @media(max-width:980px){.public-home .entry-masthead nav.public-links>.langbtn{color:white!important;grid-column:1/-1!important;justify-self:center!important;background:#205bdb!important;border-radius:12px!important;padding:6px 16px!important}}
  .public-home .entry-masthead nav.public-links{background:#123770!important;border-radius:15px!important;padding:8px 12px!important;box-shadow:0 4px 10px #12377019!important}
  .public-home .entry-masthead nav.public-links>a:nth-child(-n+4){--tab-ink:white!important;background:transparent!important;box-shadow:none!important;border:0!important;border-radius:8px!important;position:relative;min-height:40px!important;font-weight:800!important;font-size:clamp(14px,1.15vw,17px)!important}
@@ -122,6 +124,7 @@ addEventListener('scroll',()=>{if(links.length&&!raf)raf=requestAnimationFrame(m
  document.head.append(sheet);
  const entry=`
  :host{container-type:inline-size}
+ #preview-hint{display:none!important}
  section,.code-entry-content{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
  section::after,section::before,.entry-caption{display:none!important}
  .code-entry-content{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:10px 0!important;align-items:center!important}
@@ -142,4 +145,13 @@ addEventListener('scroll',()=>{if(links.length&&!raf)raf=requestAnimationFrame(m
  const style=document.createElement('style');style.id='entry-style';style.textContent=entry;root.append(style)
  }
  new MutationObserver(enhance).observe(document.body,{childList:true,subtree:true});enhance();
+})();
+
+;(()=>{
+ function syncHint(){
+ const status=document.querySelector('.public-home .kids-sample #buddy-world-status');
+ if(status)status.toggleAttribute('data-intro-hint',status.textContent.trim()==='Choose a topic, listen, then try saying it yourself.');
+ }
+ new MutationObserver(syncHint).observe(document.body,{subtree:true,childList:true,characterData:true});
+ syncHint();
 })();
