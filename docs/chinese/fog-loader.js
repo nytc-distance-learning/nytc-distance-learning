@@ -1,6 +1,6 @@
 (()=>{
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
- const url=new URL('grayson-clouds.mjs',document.currentScript.src).href;
+ const url=new URL('grayson-clouds.mjs?v=mist2',document.currentScript.src).href;
  let hero,visible=false,stop,mod,loading;
  function update(){
  if(!hero||!visible||document.hidden||motion.matches||navigator.connection?.saveData){
